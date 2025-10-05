@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="248b26e3-4cd9-42dc-b2e3-cf32f75597d9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/medicina.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/1_clean_csv.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/2_convert_clean_csv_json.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/3.2_convert_to_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/3.3_fixed2_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/3.3_fixed_convert_to_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/3.3_fixed_final.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/3_miguel_version.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/4.1_replace_ids_with_mapping_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/4_replace_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/5_copy_orgs_aldeia_id.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/6_generate_events.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/7_miguel_update_us.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/7_update_paratent_us.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/backup_code/3.1_convert_org_unit_json.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/backup_code/3.3_convert_to_orgs_old.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/backup_code/3_convert_to_org_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/backup_code/update_us.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/delete_orgs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/erati.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/ilha.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/lalaua.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/larde.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/liupo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/malema.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/mapping.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/mecubiri.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/mecuburi.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/memba.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/mogincual.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/mogovolas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/moma.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/monapo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/muecate.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/murrupula.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/nacaroa.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/rapale.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/backup/ribaue.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/erati.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/lalaua.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/larde.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/liupo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/malema.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/mecuuri.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/memba.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/mogincual.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/moma.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/monapo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/muecate.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/murrupula.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/nacaroa.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/rapale.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/fonte/ribaue.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/mapping/mapping.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/CONVERT_TO_JSON_MIGUEL.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/MIGUEL.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/download_unidade_sanitaria.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/org_5_final.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/replace_posto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/replace_posto3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/old/replace_posto_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/post_events.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/post_org_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/post_orgs_miguel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2_fase/unidadeSanitaria/unidadeSanitaria.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/constants.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/convert_csv_t0_json.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/unidadeSanitaria.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/generate_events.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/helpers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old/orgUnits/generate_org_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old/orgUnits/org2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old/orgUnits/org3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old/orgUnits/org4_final.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/erati.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/ilha.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/lalaua.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/larde.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/liupo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/malema.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mapping.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mecubiri.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mecuburi.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/memba.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mogincual.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mogovolas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/moma.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/monapo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/mossuril.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/muecate.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/murrupula.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/nacala.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/nacaroa.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/rapale.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/origin/ribaue.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/post_events.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/util.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="30wyOqMIRg3skoyF4JtE0QcKZo3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.1_clean_csv.executor": "Run",
+    "Python.2_convert_clean_csv_json.executor": "Run",
+    "Python.3.1_convert_org_unit_json.executor": "Run",
+    "Python.3.2_convert_to_orgs.executor": "Run",
+    "Python.3.3.3_fixed_convert_to_orgs.executor": "Run",
+    "Python.3.3_convert_to_orgs_old.executor": "Run",
+    "Python.3.3_convertt_to_orgs.executor": "Run",
+    "Python.3.3_fixed2_orgs.executor": "Run",
+    "Python.3.3_fixed_convert_to_orgs.executor": "Run",
+    "Python.3.3_fixed_final.executor": "Run",
+    "Python.3_convert_to_org_units.executor": "Run",
+    "Python.3_miguel_version.executor": "Run",
+    "Python.4.1_replace.orgs.executor": "Run",
+    "Python.4_replace_orgs.executor": "Run",
+    "Python.5_copy_orgs_aldeia_id.executor": "Run",
+    "Python.6_generate_events.executor": "Run",
+    "Python.7_miguel_update_us.executor": "Run",
+    "Python.7_update_paratent_us.executor": "Run",
+    "Python.CONVERT_TO_JSON_MIGUEL.executor": "Run",
+    "Python.MIGUEL.executor": "Run",
+    "Python.convert_clean_csv_json.executor": "Run",
+    "Python.convert_csv_t0_json.executor": "Run",
+    "Python.convert_org_units.executor": "Run",
+    "Python.convert_org_units_2.executor": "Run",
+    "Python.convert_org_units_json].executor": "Run",
+    "Python.delete_orgs.executor": "Run",
+    "Python.download_events_to_delete.executor": "Run",
+    "Python.download_unidade_sanitaria.executor": "Run",
+    "Python.generate_events.executor": "Run",
+    "Python.generate_org_units.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.org2.executor": "Run",
+    "Python.org3.executor": "Run",
+    "Python.org4_final.executor": "Run",
+    "Python.org_5_final.executor": "Run",
+    "Python.org_copia.executor": "Run",
+    "Python.post_events.executor": "Run",
+    "Python.post_org_units.executor": "Run",
+    "Python.post_orgs_miguel.executor": "Run",
+    "Python.replace_posto.executor": "Run",
+    "Python.replace_posto3.executor": "Run",
+    "Python.replace_posto_2.executor": "Run",
+    "Python.update_paratent_us.executor": "Run",
+    "Python.update_us.executor": "Run",
+    "Python.util.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/miguel/PycharmProjects/medicina/2_fase/fonte",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/2_fase/fonte" />
+      <recent name="$PROJECT_DIR$/data" />
+      <recent name="$PROJECT_DIR$/origin" />
+      <recent name="$PROJECT_DIR$/destiny" />
+      <recent name="$PROJECT_DIR$/2_fase" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/2_fase/backup_code" />
+      <recent name="$PROJECT_DIR$/2_fase/fonte/backup" />
+      <recent name="$PROJECT_DIR$/2_fase/old" />
+      <recent name="$PROJECT_DIR$/2_fase" />
+      <recent name="$PROJECT_DIR$/old/orgUnits" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-PY-252.26199.168" />
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="248b26e3-4cd9-42dc-b2e3-cf32f75597d9" name="Changes" comment="" />
+      <created>1754552900401</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754552900401</updated>
+      <workItem from="1754552901403" duration="5537000" />
+      <workItem from="1754567556620" duration="7501000" />
+      <workItem from="1755866094478" duration="2201000" />
+      <workItem from="1756116318373" duration="370000" />
+      <workItem from="1756286019068" duration="6318000" />
+      <workItem from="1756364897583" duration="6050000" />
+      <workItem from="1756890055259" duration="143000" />
+      <workItem from="1756971785556" duration="4130000" />
+      <workItem from="1757020247783" duration="146000" />
+      <workItem from="1757059182386" duration="11000" />
+      <workItem from="1757060627933" duration="3798000" />
+      <workItem from="1757500257847" duration="1577000" />
+      <workItem from="1757579177778" duration="817000" />
+      <workItem from="1757580242248" duration="3086000" />
+      <workItem from="1758008084435" duration="25000" />
+      <workItem from="1758543614139" duration="1737000" />
+      <workItem from="1758614402368" duration="3986000" />
+      <workItem from="1758702570274" duration="5799000" />
+      <workItem from="1758869925503" duration="17752000" />
+      <workItem from="1759130313353" duration="29494000" />
+      <workItem from="1759227054307" duration="4816000" />
+      <workItem from="1759303810729" duration="14378000" />
+      <workItem from="1759386772580" duration="15358000" />
+      <workItem from="1759478172560" duration="9320000" />
+      <workItem from="1759501856283" duration="691000" />
+      <workItem from="1759640344132" duration="9878000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/medicina$replace_posto.coverage" NAME="replace_posto Coverage Results" MODIFIED="1759217455798" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_fixed_final.coverage" NAME="3.3_fixed_final Coverage Results" MODIFIED="1759484112631" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$download_unidade_sanitaria.coverage" NAME="download_unidade_sanitaria Coverage Results" MODIFIED="1759227908131" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$org2.coverage" NAME="org2 Coverage Results" MODIFIED="1758873446093" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$convert_org_units_2.coverage" NAME="convert_org_units_2 Coverage Results" MODIFIED="1758619734854" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$6_generate_events.coverage" NAME="6_generate_events Coverage Results" MODIFIED="1759647110079" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_fixed2_orgs.coverage" NAME="3.3_fixed2_orgs Coverage Results" MODIFIED="1759394172396" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$4_replace_orgs.coverage" NAME="4_replace_orgs Coverage Results" MODIFIED="1759217169453" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$convert_org_units.coverage" NAME="convert_org_units Coverage Results" MODIFIED="1758615565836" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$3_convert_to_org_units.coverage" NAME="3_convert_to_org_units Coverage Results" MODIFIED="1759155316360" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$2_convert_clean_csv_json.coverage" NAME="2_convert_clean_csv_json Coverage Results" MODIFIED="1759644821927" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$3_miguel_version.coverage" NAME="3_miguel_version Coverage Results" MODIFIED="1759646446369" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$replace_posto3.coverage" NAME="replace_posto3 Coverage Results" MODIFIED="1759217300711" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_3_fixed_convert_to_orgs.coverage" NAME="3.3.3_fixed_convert_to_orgs Coverage Results" MODIFIED="1759323991722" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_fixed_convert_to_orgs.coverage" NAME="3.3_fixed_convert_to_orgs Coverage Results" MODIFIED="1759480565655" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$org_5_final.coverage" NAME="org_5_final Coverage Results" MODIFIED="1758874512515" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$3_2_convert_to_orgs.coverage" NAME="3.2_convert_to_orgs Coverage Results" MODIFIED="1759481092106" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_convertt_to_orgs.coverage" NAME="3.3_convertt_to_orgs Coverage Results" MODIFIED="1759323980762" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$convert_org_units_json_.coverage" NAME="convert_org_units_json] Coverage Results" MODIFIED="1758615639824" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$generate_events.coverage" NAME="generate_events Coverage Results" MODIFIED="1759328115010" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$post_org_units.coverage" NAME="post_org_units Coverage Results" MODIFIED="1759647308449" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$convert_clean_csv_json.coverage" NAME="convert_clean_csv_json Coverage Results" MODIFIED="1759154685000" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$4_1_replace_orgs.coverage" NAME="4.1_replace.orgs Coverage Results" MODIFIED="1759646885682" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$CONVERT_TO_JSON_MIGUEL.coverage" NAME="CONVERT_TO_JSON_MIGUEL Coverage Results" MODIFIED="1758875017874" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$convert_csv_t0_json.coverage" NAME="convert_csv_t0_json Coverage Results" MODIFIED="1759310038803" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$generate_org_units.coverage" NAME="generate_org_units Coverage Results" MODIFIED="1758872964531" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$download_events_to_delete.coverage" NAME="download_events_to_delete Coverage Results" MODIFIED="1756290141560" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$7_update_paratent_us.coverage" NAME="7_update_paratent_us Coverage Results" MODIFIED="1759649577825" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$org4_final.coverage" NAME="org4_final Coverage Results" MODIFIED="1758874319731" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$7_miguel_update_us.coverage" NAME="7_miguel_update_us Coverage Results" MODIFIED="1759651540846" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$org_copia.coverage" NAME="org_copia Coverage Results" MODIFIED="1758619767862" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$update_us.coverage" NAME="update_us Coverage Results" MODIFIED="1759236910431" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$3_1_convert_org_unit_json.coverage" NAME="3.1_convert_org_unit_json Coverage Results" MODIFIED="1759388008901" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$update_paratent_us.coverage" NAME="update_paratent_us Coverage Results" MODIFIED="1759479308742" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$replace_posto_2.coverage" NAME="replace_posto_2 Coverage Results" MODIFIED="1759217422583" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$util.coverage" NAME="util Coverage Results" MODIFIED="1756990943001" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$post_orgs_miguel.coverage" NAME="post_orgs_miguel Coverage Results" MODIFIED="1759651611722" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$post_events.coverage" NAME="post_events Coverage Results" MODIFIED="1756991032605" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$1_clean_csv.coverage" NAME="1_clean_csv Coverage Results" MODIFIED="1759643556969" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$org3.coverage" NAME="org3 Coverage Results" MODIFIED="1758873881880" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$main.coverage" NAME="main Coverage Results" MODIFIED="1754572946553" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$delete_orgs.coverage" NAME="delete_orgs Coverage Results" MODIFIED="1759396119946" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$MIGUEL.coverage" NAME="MIGUEL Coverage Results" MODIFIED="1758706385978" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/medicina$3_3_convert_to_orgs_old.coverage" NAME="3.3_convert_to_orgs_old Coverage Results" MODIFIED="1759388117491" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+    <SUITE FILE_PATH="coverage/medicina$5_copy_orgs_aldeia_id.coverage" NAME="5_copy_orgs_aldeia_id Coverage Results" MODIFIED="1759646898258" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/2_fase" />
+  </component>
+</project>

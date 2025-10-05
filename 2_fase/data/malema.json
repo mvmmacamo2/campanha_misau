@@ -1,0 +1,2892 @@
+[
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "8 Congresso",
+        "q1PlyfRCfAK": "3548",
+        "Rz7oN2rR69P": "710",
+        "KN5DojAtVj7": "1971"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Canhunha",
+        "q1PlyfRCfAK": "3382",
+        "Rz7oN2rR69P": "676",
+        "KN5DojAtVj7": "1879"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Capir",
+        "q1PlyfRCfAK": "1700",
+        "Rz7oN2rR69P": "340",
+        "KN5DojAtVj7": "944"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Come",
+        "q1PlyfRCfAK": "615",
+        "Rz7oN2rR69P": "123",
+        "KN5DojAtVj7": "342"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Manhame",
+        "q1PlyfRCfAK": "1767",
+        "Rz7oN2rR69P": "353",
+        "KN5DojAtVj7": "982"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Marrocane",
+        "q1PlyfRCfAK": "883",
+        "Rz7oN2rR69P": "177",
+        "KN5DojAtVj7": "491"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Micheche",
+        "q1PlyfRCfAK": "804",
+        "Rz7oN2rR69P": "161",
+        "KN5DojAtVj7": "447"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Milassane",
+        "q1PlyfRCfAK": "1631",
+        "Rz7oN2rR69P": "326",
+        "KN5DojAtVj7": "906"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Moline",
+        "q1PlyfRCfAK": "375",
+        "Rz7oN2rR69P": "75",
+        "KN5DojAtVj7": "208"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Morrimo",
+        "q1PlyfRCfAK": "774",
+        "Rz7oN2rR69P": "155",
+        "KN5DojAtVj7": "430"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mpeneca",
+        "q1PlyfRCfAK": "7716",
+        "Rz7oN2rR69P": "1543",
+        "KN5DojAtVj7": "4287"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mpeneca Expansao",
+        "q1PlyfRCfAK": "2498",
+        "Rz7oN2rR69P": "500",
+        "KN5DojAtVj7": "1388"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mphuto",
+        "q1PlyfRCfAK": "1002",
+        "Rz7oN2rR69P": "200",
+        "KN5DojAtVj7": "557"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mpuehi",
+        "q1PlyfRCfAK": "384",
+        "Rz7oN2rR69P": "77",
+        "KN5DojAtVj7": "213"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Muatana",
+        "q1PlyfRCfAK": "617",
+        "Rz7oN2rR69P": "123",
+        "KN5DojAtVj7": "343"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mucaci",
+        "q1PlyfRCfAK": "719",
+        "Rz7oN2rR69P": "144",
+        "KN5DojAtVj7": "399"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mucassula",
+        "q1PlyfRCfAK": "4283",
+        "Rz7oN2rR69P": "857",
+        "KN5DojAtVj7": "2379"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mucopo",
+        "q1PlyfRCfAK": "604",
+        "Rz7oN2rR69P": "121",
+        "KN5DojAtVj7": "336"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mulapano",
+        "q1PlyfRCfAK": "597",
+        "Rz7oN2rR69P": "119",
+        "KN5DojAtVj7": "332"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mupasse",
+        "q1PlyfRCfAK": "1484",
+        "Rz7oN2rR69P": "297",
+        "KN5DojAtVj7": "824"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Muthava",
+        "q1PlyfRCfAK": "314",
+        "Rz7oN2rR69P": "63",
+        "KN5DojAtVj7": "174"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mutivaze A",
+        "q1PlyfRCfAK": "6585",
+        "Rz7oN2rR69P": "1317",
+        "KN5DojAtVj7": "3658"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Mutivaze B",
+        "q1PlyfRCfAK": "4434",
+        "Rz7oN2rR69P": "887",
+        "KN5DojAtVj7": "2463"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nacaia",
+        "q1PlyfRCfAK": "415",
+        "Rz7oN2rR69P": "83",
+        "KN5DojAtVj7": "231"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nacotho",
+        "q1PlyfRCfAK": "1112",
+        "Rz7oN2rR69P": "222",
+        "KN5DojAtVj7": "618"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namathi",
+        "q1PlyfRCfAK": "704",
+        "Rz7oN2rR69P": "141",
+        "KN5DojAtVj7": "391"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namele",
+        "q1PlyfRCfAK": "4129",
+        "Rz7oN2rR69P": "826",
+        "KN5DojAtVj7": "2294"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namele B",
+        "q1PlyfRCfAK": "867",
+        "Rz7oN2rR69P": "173",
+        "KN5DojAtVj7": "482"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namiletche",
+        "q1PlyfRCfAK": "876",
+        "Rz7oN2rR69P": "175",
+        "KN5DojAtVj7": "487"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namitata",
+        "q1PlyfRCfAK": "1580",
+        "Rz7oN2rR69P": "316",
+        "KN5DojAtVj7": "878"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nampuro",
+        "q1PlyfRCfAK": "807",
+        "Rz7oN2rR69P": "161",
+        "KN5DojAtVj7": "448"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namutiro",
+        "q1PlyfRCfAK": "5999",
+        "Rz7oN2rR69P": "1200",
+        "KN5DojAtVj7": "3333"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Namutua",
+        "q1PlyfRCfAK": "4308",
+        "Rz7oN2rR69P": "862",
+        "KN5DojAtVj7": "2393"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nanari",
+        "q1PlyfRCfAK": "1530",
+        "Rz7oN2rR69P": "306",
+        "KN5DojAtVj7": "850"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Napela",
+        "q1PlyfRCfAK": "355",
+        "Rz7oN2rR69P": "71",
+        "KN5DojAtVj7": "197"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nataleia mesa",
+        "q1PlyfRCfAK": "630",
+        "Rz7oN2rR69P": "126",
+        "KN5DojAtVj7": "350"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Nivava",
+        "q1PlyfRCfAK": "516",
+        "Rz7oN2rR69P": "103",
+        "KN5DojAtVj7": "287"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Ntuiri",
+        "q1PlyfRCfAK": "945",
+        "Rz7oN2rR69P": "189",
+        "KN5DojAtVj7": "525"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Pedreira",
+        "q1PlyfRCfAK": "6477",
+        "Rz7oN2rR69P": "1295",
+        "KN5DojAtVj7": "3598"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Pessane",
+        "q1PlyfRCfAK": "419",
+        "Rz7oN2rR69P": "84",
+        "KN5DojAtVj7": "233"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Pisicina",
+        "q1PlyfRCfAK": "2446",
+        "Rz7oN2rR69P": "489",
+        "KN5DojAtVj7": "1359"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Pwiriri",
+        "q1PlyfRCfAK": "1340",
+        "Rz7oN2rR69P": "268",
+        "KN5DojAtVj7": "744"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Toma de Agua",
+        "q1PlyfRCfAK": "1942",
+        "Rz7oN2rR69P": "388",
+        "KN5DojAtVj7": "1079"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Triangulo",
+        "q1PlyfRCfAK": "2580",
+        "Rz7oN2rR69P": "516",
+        "KN5DojAtVj7": "1433"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Sana Sana",
+        "q1PlyfRCfAK": "843",
+        "Rz7oN2rR69P": "169",
+        "KN5DojAtVj7": "468"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "CANHUNHA",
+        "unidadeSanitaria": "a1ymro2d2Mg",
+        "unidadeSanitariaName": "AS1/CS Malema",
+        "aldeia": "Sana Sana",
+        "q1PlyfRCfAK": "87536",
+        "Rz7oN2rR69P": "17507",
+        "KN5DojAtVj7": "48631"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "19 de Outubro",
+        "q1PlyfRCfAK": "882",
+        "Rz7oN2rR69P": "176",
+        "KN5DojAtVj7": "490"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Ewili",
+        "q1PlyfRCfAK": "478",
+        "Rz7oN2rR69P": "96",
+        "KN5DojAtVj7": "266"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "3 de Fevereiro",
+        "q1PlyfRCfAK": "1448",
+        "Rz7oN2rR69P": "290",
+        "KN5DojAtVj7": "804"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Chipaca",
+        "q1PlyfRCfAK": "708",
+        "Rz7oN2rR69P": "142",
+        "KN5DojAtVj7": "393"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "25 de Junho",
+        "q1PlyfRCfAK": "199",
+        "Rz7oN2rR69P": "40",
+        "KN5DojAtVj7": "111"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Loci",
+        "q1PlyfRCfAK": "1934",
+        "Rz7oN2rR69P": "387",
+        "KN5DojAtVj7": "1074"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Lutuli",
+        "q1PlyfRCfAK": "162",
+        "Rz7oN2rR69P": "32",
+        "KN5DojAtVj7": "90"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Marocane",
+        "q1PlyfRCfAK": "468",
+        "Rz7oN2rR69P": "94",
+        "KN5DojAtVj7": "260"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Maziane",
+        "q1PlyfRCfAK": "884",
+        "Rz7oN2rR69P": "177",
+        "KN5DojAtVj7": "491"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Meptacue",
+        "q1PlyfRCfAK": "990",
+        "Rz7oN2rR69P": "198",
+        "KN5DojAtVj7": "550"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Moneia",
+        "q1PlyfRCfAK": "363",
+        "Rz7oN2rR69P": "73",
+        "KN5DojAtVj7": "202"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Muhirate",
+        "q1PlyfRCfAK": "296",
+        "Rz7oN2rR69P": "59",
+        "KN5DojAtVj7": "164"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Mitilili",
+        "q1PlyfRCfAK": "737",
+        "Rz7oN2rR69P": "147",
+        "KN5DojAtVj7": "409"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "4 de Outubro",
+        "q1PlyfRCfAK": "524",
+        "Rz7oN2rR69P": "105",
+        "KN5DojAtVj7": "291"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "MoedaNamilasse",
+        "q1PlyfRCfAK": "794",
+        "Rz7oN2rR69P": "159",
+        "KN5DojAtVj7": "441"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Mucuacuila",
+        "q1PlyfRCfAK": "1154",
+        "Rz7oN2rR69P": "231",
+        "KN5DojAtVj7": "641"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Napopo",
+        "q1PlyfRCfAK": "1039",
+        "Rz7oN2rR69P": "208",
+        "KN5DojAtVj7": "577"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Mueriha",
+        "q1PlyfRCfAK": "518",
+        "Rz7oN2rR69P": "104",
+        "KN5DojAtVj7": "288"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "25 de Setembro",
+        "q1PlyfRCfAK": "130",
+        "Rz7oN2rR69P": "26",
+        "KN5DojAtVj7": "72"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Murrapano",
+        "q1PlyfRCfAK": "660",
+        "Rz7oN2rR69P": "132",
+        "KN5DojAtVj7": "367"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Murrunha",
+        "q1PlyfRCfAK": "1510",
+        "Rz7oN2rR69P": "302",
+        "KN5DojAtVj7": "839"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Murucussi",
+        "q1PlyfRCfAK": "130",
+        "Rz7oN2rR69P": "26",
+        "KN5DojAtVj7": "72"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Nacuali",
+        "q1PlyfRCfAK": "1520",
+        "Rz7oN2rR69P": "304",
+        "KN5DojAtVj7": "844"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Nahetche",
+        "q1PlyfRCfAK": "583",
+        "Rz7oN2rR69P": "117",
+        "KN5DojAtVj7": "324"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "7 de Abril",
+        "q1PlyfRCfAK": "785",
+        "Rz7oN2rR69P": "157",
+        "KN5DojAtVj7": "436"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Namucolo",
+        "q1PlyfRCfAK": "601",
+        "Rz7oN2rR69P": "120",
+        "KN5DojAtVj7": "334"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Napai",
+        "q1PlyfRCfAK": "1437",
+        "Rz7oN2rR69P": "287",
+        "KN5DojAtVj7": "798"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Nihoro",
+        "q1PlyfRCfAK": "603",
+        "Rz7oN2rR69P": "121",
+        "KN5DojAtVj7": "335"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Serra Mesa",
+        "q1PlyfRCfAK": "520",
+        "Rz7oN2rR69P": "104",
+        "KN5DojAtVj7": "289"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Sissir",
+        "q1PlyfRCfAK": "2830",
+        "Rz7oN2rR69P": "566",
+        "KN5DojAtVj7": "1572"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "MURRALELO",
+        "unidadeSanitaria": "Bsvmy8SdCno",
+        "unidadeSanitariaName": "AS2/CS Murralelo",
+        "aldeia": "Sissir",
+        "q1PlyfRCfAK": "24887",
+        "Rz7oN2rR69P": "4977",
+        "KN5DojAtVj7": "13826"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Chipaca 2",
+        "q1PlyfRCfAK": "657",
+        "Rz7oN2rR69P": "131",
+        "KN5DojAtVj7": "365"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Inchawi",
+        "q1PlyfRCfAK": "627",
+        "Rz7oN2rR69P": "125",
+        "KN5DojAtVj7": "348"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Maculane",
+        "q1PlyfRCfAK": "610",
+        "Rz7oN2rR69P": "122",
+        "KN5DojAtVj7": "339"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Metote",
+        "q1PlyfRCfAK": "667",
+        "Rz7oN2rR69P": "133",
+        "KN5DojAtVj7": "371"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Monono",
+        "q1PlyfRCfAK": "653",
+        "Rz7oN2rR69P": "131",
+        "KN5DojAtVj7": "363"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Mora",
+        "q1PlyfRCfAK": "700",
+        "Rz7oN2rR69P": "140",
+        "KN5DojAtVj7": "389"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Muanlelo",
+        "q1PlyfRCfAK": "414",
+        "Rz7oN2rR69P": "83",
+        "KN5DojAtVj7": "230"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Muaquiua",
+        "q1PlyfRCfAK": "907",
+        "Rz7oN2rR69P": "181",
+        "KN5DojAtVj7": "504"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Muhissa",
+        "q1PlyfRCfAK": "1093",
+        "Rz7oN2rR69P": "219",
+        "KN5DojAtVj7": "607"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Nahavara",
+        "q1PlyfRCfAK": "905",
+        "Rz7oN2rR69P": "181",
+        "KN5DojAtVj7": "503"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namataco",
+        "q1PlyfRCfAK": "873",
+        "Rz7oN2rR69P": "175",
+        "KN5DojAtVj7": "485"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namicopa",
+        "q1PlyfRCfAK": "461",
+        "Rz7oN2rR69P": "92",
+        "KN5DojAtVj7": "256"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namipissa",
+        "q1PlyfRCfAK": "186",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "103"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namituk",
+        "q1PlyfRCfAK": "745",
+        "Rz7oN2rR69P": "149",
+        "KN5DojAtVj7": "414"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namuala",
+        "q1PlyfRCfAK": "191",
+        "Rz7oN2rR69P": "38",
+        "KN5DojAtVj7": "106"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namurchimane",
+        "q1PlyfRCfAK": "814",
+        "Rz7oN2rR69P": "163",
+        "KN5DojAtVj7": "452"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Nataleia-sede",
+        "q1PlyfRCfAK": "1090",
+        "Rz7oN2rR69P": "218",
+        "KN5DojAtVj7": "606"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Nholo",
+        "q1PlyfRCfAK": "757",
+        "Rz7oN2rR69P": "151",
+        "KN5DojAtVj7": "421"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Rucha",
+        "q1PlyfRCfAK": "438",
+        "Rz7oN2rR69P": "88",
+        "KN5DojAtVj7": "243"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Tacass",
+        "q1PlyfRCfAK": "1112",
+        "Rz7oN2rR69P": "222",
+        "KN5DojAtVj7": "618"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Morove",
+        "q1PlyfRCfAK": "222",
+        "Rz7oN2rR69P": "44",
+        "KN5DojAtVj7": "123"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Nakaka",
+        "q1PlyfRCfAK": "367",
+        "Rz7oN2rR69P": "73",
+        "KN5DojAtVj7": "204"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Maco",
+        "q1PlyfRCfAK": "143",
+        "Rz7oN2rR69P": "29",
+        "KN5DojAtVj7": "79"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Namiphaua",
+        "q1PlyfRCfAK": "130",
+        "Rz7oN2rR69P": "26",
+        "KN5DojAtVj7": "72"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Thamo",
+        "q1PlyfRCfAK": "205",
+        "Rz7oN2rR69P": "41",
+        "KN5DojAtVj7": "114"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NATALEIA",
+        "unidadeSanitaria": "un3o7AQxiKA",
+        "unidadeSanitariaName": "AS3/CS Nataleia",
+        "aldeia": "Thamo",
+        "q1PlyfRCfAK": "14967",
+        "Rz7oN2rR69P": "2993",
+        "KN5DojAtVj7": "8315"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Bloco",
+        "q1PlyfRCfAK": "1320",
+        "Rz7oN2rR69P": "264",
+        "KN5DojAtVj7": "733"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Cache",
+        "q1PlyfRCfAK": "963",
+        "Rz7oN2rR69P": "193",
+        "KN5DojAtVj7": "535"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Murripa Sede",
+        "q1PlyfRCfAK": "1187",
+        "Rz7oN2rR69P": "237",
+        "KN5DojAtVj7": "659"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Cuiava",
+        "q1PlyfRCfAK": "1306",
+        "Rz7oN2rR69P": "261",
+        "KN5DojAtVj7": "726"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Ilocui",
+        "q1PlyfRCfAK": "1006",
+        "Rz7oN2rR69P": "201",
+        "KN5DojAtVj7": "559"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Mepuhi",
+        "q1PlyfRCfAK": "3099",
+        "Rz7oN2rR69P": "620",
+        "KN5DojAtVj7": "1722"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Merige",
+        "q1PlyfRCfAK": "1007",
+        "Rz7oN2rR69P": "201",
+        "KN5DojAtVj7": "559"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Metacusse",
+        "q1PlyfRCfAK": "6009",
+        "Rz7oN2rR69P": "1202",
+        "KN5DojAtVj7": "3338"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Muavala",
+        "q1PlyfRCfAK": "1028",
+        "Rz7oN2rR69P": "206",
+        "KN5DojAtVj7": "571"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Murrapa",
+        "q1PlyfRCfAK": "1021",
+        "Rz7oN2rR69P": "204",
+        "KN5DojAtVj7": "567"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Nacophe",
+        "q1PlyfRCfAK": "537",
+        "Rz7oN2rR69P": "107",
+        "KN5DojAtVj7": "298"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Maivara",
+        "q1PlyfRCfAK": "1072",
+        "Rz7oN2rR69P": "214",
+        "KN5DojAtVj7": "596"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Mueteia",
+        "q1PlyfRCfAK": "936",
+        "Rz7oN2rR69P": "187",
+        "KN5DojAtVj7": "520"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Natete",
+        "q1PlyfRCfAK": "1666",
+        "Rz7oN2rR69P": "333",
+        "KN5DojAtVj7": "926"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "xJPokCSNoeG",
+        "unidadeSanitariaName": "AS4/CS Murripa",
+        "aldeia": "Natete",
+        "q1PlyfRCfAK": "22157",
+        "Rz7oN2rR69P": "4431",
+        "KN5DojAtVj7": "12309"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Nivata",
+        "q1PlyfRCfAK": "1300",
+        "Rz7oN2rR69P": "260",
+        "KN5DojAtVj7": "722"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Caracane",
+        "q1PlyfRCfAK": "979",
+        "Rz7oN2rR69P": "196",
+        "KN5DojAtVj7": "544"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Namurabue",
+        "q1PlyfRCfAK": "995",
+        "Rz7oN2rR69P": "199",
+        "KN5DojAtVj7": "553"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Muacane",
+        "q1PlyfRCfAK": "328",
+        "Rz7oN2rR69P": "66",
+        "KN5DojAtVj7": "182"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Barragem",
+        "q1PlyfRCfAK": "1011",
+        "Rz7oN2rR69P": "202",
+        "KN5DojAtVj7": "562"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Murucusse",
+        "q1PlyfRCfAK": "1216",
+        "Rz7oN2rR69P": "243",
+        "KN5DojAtVj7": "676"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Maiva",
+        "q1PlyfRCfAK": "1002",
+        "Rz7oN2rR69P": "200",
+        "KN5DojAtVj7": "557"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Muquissini",
+        "q1PlyfRCfAK": "577",
+        "Rz7oN2rR69P": "115",
+        "KN5DojAtVj7": "321"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Napuri",
+        "q1PlyfRCfAK": "570",
+        "Rz7oN2rR69P": "114",
+        "KN5DojAtVj7": "317"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Namipaua",
+        "q1PlyfRCfAK": "347",
+        "Rz7oN2rR69P": "69",
+        "KN5DojAtVj7": "193"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Namipaka",
+        "q1PlyfRCfAK": "246",
+        "Rz7oN2rR69P": "49",
+        "KN5DojAtVj7": "137"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Mivovosse",
+        "q1PlyfRCfAK": "183",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "102"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Retane",
+        "q1PlyfRCfAK": "1021",
+        "Rz7oN2rR69P": "204",
+        "KN5DojAtVj7": "567"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Muero",
+        "q1PlyfRCfAK": "441",
+        "Rz7oN2rR69P": "88",
+        "KN5DojAtVj7": "245"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Nacaca",
+        "q1PlyfRCfAK": "444",
+        "Rz7oN2rR69P": "89",
+        "KN5DojAtVj7": "247"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Naquessa 1",
+        "q1PlyfRCfAK": "1115",
+        "Rz7oN2rR69P": "223",
+        "KN5DojAtVj7": "619"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Murramusse",
+        "q1PlyfRCfAK": "501",
+        "Rz7oN2rR69P": "100",
+        "KN5DojAtVj7": "278"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Popue",
+        "q1PlyfRCfAK": "449",
+        "Rz7oN2rR69P": "90",
+        "KN5DojAtVj7": "249"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "GzyPS2xc6vJ",
+        "unidadeSanitariaName": "AS5/CS Murrumbo",
+        "aldeia": "Popue",
+        "q1PlyfRCfAK": "12725",
+        "Rz7oN2rR69P": "2545",
+        "KN5DojAtVj7": "7069"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Mepeto",
+        "q1PlyfRCfAK": "892",
+        "Rz7oN2rR69P": "178",
+        "KN5DojAtVj7": "496"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Mevovosse",
+        "q1PlyfRCfAK": "512",
+        "Rz7oN2rR69P": "102",
+        "KN5DojAtVj7": "284"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nrapathepo",
+        "q1PlyfRCfAK": "738",
+        "Rz7oN2rR69P": "148",
+        "KN5DojAtVj7": "410"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Muetete",
+        "q1PlyfRCfAK": "754",
+        "Rz7oN2rR69P": "151",
+        "KN5DojAtVj7": "419"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nalipo",
+        "q1PlyfRCfAK": "509",
+        "Rz7oN2rR69P": "102",
+        "KN5DojAtVj7": "283"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Mucotocoto",
+        "q1PlyfRCfAK": "2375",
+        "Rz7oN2rR69P": "475",
+        "KN5DojAtVj7": "1319"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Muavala",
+        "q1PlyfRCfAK": "1008",
+        "Rz7oN2rR69P": "202",
+        "KN5DojAtVj7": "560"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Munhete",
+        "q1PlyfRCfAK": "1241",
+        "Rz7oN2rR69P": "248",
+        "KN5DojAtVj7": "689"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Mutipa",
+        "q1PlyfRCfAK": "1460",
+        "Rz7oN2rR69P": "292",
+        "KN5DojAtVj7": "811"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Ilocue",
+        "q1PlyfRCfAK": "1685",
+        "Rz7oN2rR69P": "337",
+        "KN5DojAtVj7": "936"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nagonha",
+        "q1PlyfRCfAK": "860",
+        "Rz7oN2rR69P": "172",
+        "KN5DojAtVj7": "478"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Namilala",
+        "q1PlyfRCfAK": "1191",
+        "Rz7oN2rR69P": "238",
+        "KN5DojAtVj7": "662"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Namipaca",
+        "q1PlyfRCfAK": "589",
+        "Rz7oN2rR69P": "118",
+        "KN5DojAtVj7": "327"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nanluco",
+        "q1PlyfRCfAK": "290",
+        "Rz7oN2rR69P": "58",
+        "KN5DojAtVj7": "161"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Napila",
+        "q1PlyfRCfAK": "235",
+        "Rz7oN2rR69P": "47",
+        "KN5DojAtVj7": "131"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Naroha",
+        "q1PlyfRCfAK": "527",
+        "Rz7oN2rR69P": "105",
+        "KN5DojAtVj7": "293"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nioce-sede",
+        "q1PlyfRCfAK": "4600",
+        "Rz7oN2rR69P": "920",
+        "KN5DojAtVj7": "2556"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Nivero",
+        "q1PlyfRCfAK": "645",
+        "Rz7oN2rR69P": "129",
+        "KN5DojAtVj7": "358"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Namausse",
+        "q1PlyfRCfAK": "503",
+        "Rz7oN2rR69P": "101",
+        "KN5DojAtVj7": "279"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Paroquia",
+        "q1PlyfRCfAK": "987",
+        "Rz7oN2rR69P": "197",
+        "KN5DojAtVj7": "548"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Mucolosse",
+        "q1PlyfRCfAK": "783",
+        "Rz7oN2rR69P": "157",
+        "KN5DojAtVj7": "435"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Putula",
+        "q1PlyfRCfAK": "440",
+        "Rz7oN2rR69P": "88",
+        "KN5DojAtVj7": "244"
+    },
+    {
+        "posto": "MALEMA-SEDE",
+        "localidade": "NIOCE",
+        "unidadeSanitaria": "jpbsccSEzXe",
+        "unidadeSanitariaName": "AS6/CS Nioce",
+        "aldeia": "Putula",
+        "q1PlyfRCfAK": "22824",
+        "Rz7oN2rR69P": "4565",
+        "KN5DojAtVj7": "12680"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Chuhulo-sede",
+        "q1PlyfRCfAK": "3424",
+        "Rz7oN2rR69P": "685",
+        "KN5DojAtVj7": "1902"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Nantoco",
+        "q1PlyfRCfAK": "2351",
+        "Rz7oN2rR69P": "470",
+        "KN5DojAtVj7": "1306"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Inteter",
+        "q1PlyfRCfAK": "2666",
+        "Rz7oN2rR69P": "533",
+        "KN5DojAtVj7": "1481"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Macote",
+        "q1PlyfRCfAK": "526",
+        "Rz7oN2rR69P": "105",
+        "KN5DojAtVj7": "292"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Hawela",
+        "q1PlyfRCfAK": "630",
+        "Rz7oN2rR69P": "126",
+        "KN5DojAtVj7": "350"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Nicocopiho",
+        "q1PlyfRCfAK": "2366",
+        "Rz7oN2rR69P": "473",
+        "KN5DojAtVj7": "1314"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Palma",
+        "q1PlyfRCfAK": "1924",
+        "Rz7oN2rR69P": "385",
+        "KN5DojAtVj7": "1069"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Marrupine",
+        "q1PlyfRCfAK": "460",
+        "Rz7oN2rR69P": "92",
+        "KN5DojAtVj7": "256"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Comone",
+        "q1PlyfRCfAK": "430",
+        "Rz7oN2rR69P": "86",
+        "KN5DojAtVj7": "239"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Macasse",
+        "q1PlyfRCfAK": "602",
+        "Rz7oN2rR69P": "120",
+        "KN5DojAtVj7": "334"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Intocala",
+        "q1PlyfRCfAK": "740",
+        "Rz7oN2rR69P": "148",
+        "KN5DojAtVj7": "411"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Mongossane",
+        "q1PlyfRCfAK": "116",
+        "Rz7oN2rR69P": "23",
+        "KN5DojAtVj7": "64"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "CHUHULO-SEDE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS7/CS Chuhulo",
+        "aldeia": "Mongossane",
+        "q1PlyfRCfAK": "16235",
+        "Rz7oN2rR69P": "3247",
+        "KN5DojAtVj7": "9019"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Mululi",
+        "q1PlyfRCfAK": "1027",
+        "Rz7oN2rR69P": "205",
+        "KN5DojAtVj7": "571"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Ribaue",
+        "q1PlyfRCfAK": "320",
+        "Rz7oN2rR69P": "64",
+        "KN5DojAtVj7": "178"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Niona B",
+        "q1PlyfRCfAK": "1004",
+        "Rz7oN2rR69P": "201",
+        "KN5DojAtVj7": "558"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Maloha",
+        "q1PlyfRCfAK": "200",
+        "Rz7oN2rR69P": "40",
+        "KN5DojAtVj7": "111"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Muesse",
+        "q1PlyfRCfAK": "307",
+        "Rz7oN2rR69P": "61",
+        "KN5DojAtVj7": "171"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Namavuro",
+        "q1PlyfRCfAK": "611",
+        "Rz7oN2rR69P": "122",
+        "KN5DojAtVj7": "339"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Capuitchi",
+        "q1PlyfRCfAK": "709",
+        "Rz7oN2rR69P": "142",
+        "KN5DojAtVj7": "394"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Nauitipele",
+        "q1PlyfRCfAK": "187",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "104"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Thumane",
+        "q1PlyfRCfAK": "284",
+        "Rz7oN2rR69P": "57",
+        "KN5DojAtVj7": "158"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Napster",
+        "q1PlyfRCfAK": "201",
+        "Rz7oN2rR69P": "40",
+        "KN5DojAtVj7": "112"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Matasse",
+        "q1PlyfRCfAK": "314",
+        "Rz7oN2rR69P": "63",
+        "KN5DojAtVj7": "174"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "Rumulo",
+        "q1PlyfRCfAK": "256",
+        "Rz7oN2rR69P": "51",
+        "KN5DojAtVj7": "142"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "1o de Maio",
+        "q1PlyfRCfAK": "219",
+        "Rz7oN2rR69P": "44",
+        "KN5DojAtVj7": "122"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIONA",
+        "unidadeSanitaria": "HdNBwjAxCNn",
+        "unidadeSanitariaName": "AS8/CS Niona",
+        "aldeia": "1o de Maio",
+        "q1PlyfRCfAK": "5639",
+        "Rz7oN2rR69P": "1128",
+        "KN5DojAtVj7": "3133"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Marruacha",
+        "q1PlyfRCfAK": "747",
+        "Rz7oN2rR69P": "149",
+        "KN5DojAtVj7": "415"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Nathepo",
+        "q1PlyfRCfAK": "738",
+        "Rz7oN2rR69P": "148",
+        "KN5DojAtVj7": "410"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Mumasse",
+        "q1PlyfRCfAK": "859",
+        "Rz7oN2rR69P": "172",
+        "KN5DojAtVj7": "477"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Nacula",
+        "q1PlyfRCfAK": "1161",
+        "Rz7oN2rR69P": "232",
+        "KN5DojAtVj7": "645"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Muricahi",
+        "q1PlyfRCfAK": "863",
+        "Rz7oN2rR69P": "173",
+        "KN5DojAtVj7": "479"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Mulapaho",
+        "q1PlyfRCfAK": "559",
+        "Rz7oN2rR69P": "112",
+        "KN5DojAtVj7": "311"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Nahopa",
+        "q1PlyfRCfAK": "2122",
+        "Rz7oN2rR69P": "424",
+        "KN5DojAtVj7": "1179"
+    },
+    {
+        "posto": "CHUHULO",
+        "localidade": "NIPACUE",
+        "unidadeSanitaria": "yPXbLrFp5lo",
+        "unidadeSanitariaName": "AS9/CS Chuhulo",
+        "aldeia": "Nahopa",
+        "q1PlyfRCfAK": "7049",
+        "Rz7oN2rR69P": "1410",
+        "KN5DojAtVj7": "3916"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Lurio Control",
+        "q1PlyfRCfAK": "190",
+        "Rz7oN2rR69P": "38",
+        "KN5DojAtVj7": "106"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Mostra",
+        "q1PlyfRCfAK": "107",
+        "Rz7oN2rR69P": "21",
+        "KN5DojAtVj7": "59"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Muesse-sede",
+        "q1PlyfRCfAK": "171",
+        "Rz7oN2rR69P": "34",
+        "KN5DojAtVj7": "95"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Murrorose",
+        "q1PlyfRCfAK": "259",
+        "Rz7oN2rR69P": "52",
+        "KN5DojAtVj7": "144"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Nharucue",
+        "q1PlyfRCfAK": "205",
+        "Rz7oN2rR69P": "41",
+        "KN5DojAtVj7": "114"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Tupulasse",
+        "q1PlyfRCfAK": "197",
+        "Rz7oN2rR69P": "39",
+        "KN5DojAtVj7": "109"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Zomba A",
+        "q1PlyfRCfAK": "259",
+        "Rz7oN2rR69P": "52",
+        "KN5DojAtVj7": "144"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUESSE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS10/CS Mutuali",
+        "aldeia": "Zomba A",
+        "q1PlyfRCfAK": "1388",
+        "Rz7oN2rR69P": "278",
+        "KN5DojAtVj7": "771"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Cabaceira",
+        "q1PlyfRCfAK": "181",
+        "Rz7oN2rR69P": "36",
+        "KN5DojAtVj7": "101"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Cajueiro",
+        "q1PlyfRCfAK": "1787",
+        "Rz7oN2rR69P": "357",
+        "KN5DojAtVj7": "993"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Capeia",
+        "q1PlyfRCfAK": "188",
+        "Rz7oN2rR69P": "38",
+        "KN5DojAtVj7": "104"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Central",
+        "q1PlyfRCfAK": "828",
+        "Rz7oN2rR69P": "166",
+        "KN5DojAtVj7": "460"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Comercial",
+        "q1PlyfRCfAK": "3432",
+        "Rz7oN2rR69P": "686",
+        "KN5DojAtVj7": "1907"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Coroma",
+        "q1PlyfRCfAK": "2218",
+        "Rz7oN2rR69P": "444",
+        "KN5DojAtVj7": "1232"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Cucuteia",
+        "q1PlyfRCfAK": "1517",
+        "Rz7oN2rR69P": "303",
+        "KN5DojAtVj7": "843"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Inari",
+        "q1PlyfRCfAK": "1445",
+        "Rz7oN2rR69P": "289",
+        "KN5DojAtVj7": "803"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "invetohe",
+        "q1PlyfRCfAK": "923",
+        "Rz7oN2rR69P": "185",
+        "KN5DojAtVj7": "513"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Maloha",
+        "q1PlyfRCfAK": "850",
+        "Rz7oN2rR69P": "170",
+        "KN5DojAtVj7": "472"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Mavolone",
+        "q1PlyfRCfAK": "397",
+        "Rz7oN2rR69P": "79",
+        "KN5DojAtVj7": "221"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Memohiua",
+        "q1PlyfRCfAK": "549",
+        "Rz7oN2rR69P": "110",
+        "KN5DojAtVj7": "305"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Muassine",
+        "q1PlyfRCfAK": "580",
+        "Rz7oN2rR69P": "116",
+        "KN5DojAtVj7": "322"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Mucabo",
+        "q1PlyfRCfAK": "2081",
+        "Rz7oN2rR69P": "416",
+        "KN5DojAtVj7": "1156"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Muelela",
+        "q1PlyfRCfAK": "316",
+        "Rz7oN2rR69P": "63",
+        "KN5DojAtVj7": "176"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Muhunha",
+        "q1PlyfRCfAK": "574",
+        "Rz7oN2rR69P": "115",
+        "KN5DojAtVj7": "319"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Mungoca",
+        "q1PlyfRCfAK": "1144",
+        "Rz7oN2rR69P": "229",
+        "KN5DojAtVj7": "636"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Matipa",
+        "q1PlyfRCfAK": "1915",
+        "Rz7oN2rR69P": "383",
+        "KN5DojAtVj7": "1064"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nacarari",
+        "q1PlyfRCfAK": "118",
+        "Rz7oN2rR69P": "24",
+        "KN5DojAtVj7": "66"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nahatche",
+        "q1PlyfRCfAK": "533",
+        "Rz7oN2rR69P": "107",
+        "KN5DojAtVj7": "296"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Namicopo",
+        "q1PlyfRCfAK": "363",
+        "Rz7oN2rR69P": "73",
+        "KN5DojAtVj7": "202"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Namigonha",
+        "q1PlyfRCfAK": "1012",
+        "Rz7oN2rR69P": "202",
+        "KN5DojAtVj7": "562"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Namipawa",
+        "q1PlyfRCfAK": "2141",
+        "Rz7oN2rR69P": "428",
+        "KN5DojAtVj7": "1189"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nampaquiua",
+        "q1PlyfRCfAK": "812",
+        "Rz7oN2rR69P": "162",
+        "KN5DojAtVj7": "451"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Namualaco",
+        "q1PlyfRCfAK": "510",
+        "Rz7oN2rR69P": "102",
+        "KN5DojAtVj7": "283"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Napeto A",
+        "q1PlyfRCfAK": "1001",
+        "Rz7oN2rR69P": "200",
+        "KN5DojAtVj7": "556"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Napeto B",
+        "q1PlyfRCfAK": "1200",
+        "Rz7oN2rR69P": "240",
+        "KN5DojAtVj7": "667"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Natchanka",
+        "q1PlyfRCfAK": "402",
+        "Rz7oN2rR69P": "80",
+        "KN5DojAtVj7": "223"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nauauane",
+        "q1PlyfRCfAK": "2154",
+        "Rz7oN2rR69P": "431",
+        "KN5DojAtVj7": "1197"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nile 1",
+        "q1PlyfRCfAK": "1736",
+        "Rz7oN2rR69P": "347",
+        "KN5DojAtVj7": "964"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Nile 2",
+        "q1PlyfRCfAK": "581",
+        "Rz7oN2rR69P": "116",
+        "KN5DojAtVj7": "323"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Pacaloco",
+        "q1PlyfRCfAK": "508",
+        "Rz7oN2rR69P": "102",
+        "KN5DojAtVj7": "282"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Paue",
+        "q1PlyfRCfAK": "328",
+        "Rz7oN2rR69P": "66",
+        "KN5DojAtVj7": "182"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Pequere",
+        "q1PlyfRCfAK": "691",
+        "Rz7oN2rR69P": "138",
+        "KN5DojAtVj7": "384"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Ribaue",
+        "q1PlyfRCfAK": "1479",
+        "Rz7oN2rR69P": "296",
+        "KN5DojAtVj7": "822"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Zomba B",
+        "q1PlyfRCfAK": "2936",
+        "Rz7oN2rR69P": "587",
+        "KN5DojAtVj7": "1631"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "MUTUALI-SEDE",
+        "unidadeSanitaria": "K9xQ8qRrjU3",
+        "unidadeSanitariaName": "AS11/CS Mutuali",
+        "aldeia": "Zomba B",
+        "q1PlyfRCfAK": "39430",
+        "Rz7oN2rR69P": "7886",
+        "KN5DojAtVj7": "21906"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Cajueiro",
+        "q1PlyfRCfAK": "664",
+        "Rz7oN2rR69P": "133",
+        "KN5DojAtVj7": "369"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Lalasse",
+        "q1PlyfRCfAK": "532",
+        "Rz7oN2rR69P": "106",
+        "KN5DojAtVj7": "296"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Lotiua-sede",
+        "q1PlyfRCfAK": "1289",
+        "Rz7oN2rR69P": "258",
+        "KN5DojAtVj7": "716"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Luahe",
+        "q1PlyfRCfAK": "300",
+        "Rz7oN2rR69P": "60",
+        "KN5DojAtVj7": "167"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Maicune",
+        "q1PlyfRCfAK": "616",
+        "Rz7oN2rR69P": "123",
+        "KN5DojAtVj7": "342"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Marocane",
+        "q1PlyfRCfAK": "262",
+        "Rz7oN2rR69P": "52",
+        "KN5DojAtVj7": "146"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mavulane",
+        "q1PlyfRCfAK": "448",
+        "Rz7oN2rR69P": "90",
+        "KN5DojAtVj7": "249"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mpurusse",
+        "q1PlyfRCfAK": "165",
+        "Rz7oN2rR69P": "33",
+        "KN5DojAtVj7": "92"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mualapuca",
+        "q1PlyfRCfAK": "472",
+        "Rz7oN2rR69P": "94",
+        "KN5DojAtVj7": "262"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Muapalame",
+        "q1PlyfRCfAK": "502",
+        "Rz7oN2rR69P": "100",
+        "KN5DojAtVj7": "279"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Muape",
+        "q1PlyfRCfAK": "607",
+        "Rz7oN2rR69P": "121",
+        "KN5DojAtVj7": "337"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mucarua",
+        "q1PlyfRCfAK": "1089",
+        "Rz7oN2rR69P": "218",
+        "KN5DojAtVj7": "605"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mucucune",
+        "q1PlyfRCfAK": "298",
+        "Rz7oN2rR69P": "60",
+        "KN5DojAtVj7": "166"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Mucumane",
+        "q1PlyfRCfAK": "917",
+        "Rz7oN2rR69P": "183",
+        "KN5DojAtVj7": "509"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Muhoco",
+        "q1PlyfRCfAK": "1016",
+        "Rz7oN2rR69P": "203",
+        "KN5DojAtVj7": "564"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Muncapeo",
+        "q1PlyfRCfAK": "176",
+        "Rz7oN2rR69P": "35",
+        "KN5DojAtVj7": "98"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Murara",
+        "q1PlyfRCfAK": "414",
+        "Rz7oN2rR69P": "83",
+        "KN5DojAtVj7": "230"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Murocola",
+        "q1PlyfRCfAK": "163",
+        "Rz7oN2rR69P": "33",
+        "KN5DojAtVj7": "91"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Nacata sede",
+        "q1PlyfRCfAK": "1105",
+        "Rz7oN2rR69P": "221",
+        "KN5DojAtVj7": "614"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Namilasse",
+        "q1PlyfRCfAK": "467",
+        "Rz7oN2rR69P": "93",
+        "KN5DojAtVj7": "259"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Namuiche",
+        "q1PlyfRCfAK": "1138",
+        "Rz7oN2rR69P": "228",
+        "KN5DojAtVj7": "632"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Nicoropale",
+        "q1PlyfRCfAK": "294",
+        "Rz7oN2rR69P": "59",
+        "KN5DojAtVj7": "163"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Nomola AB",
+        "q1PlyfRCfAK": "1309",
+        "Rz7oN2rR69P": "262",
+        "KN5DojAtVj7": "727"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Nsone",
+        "q1PlyfRCfAK": "739",
+        "Rz7oN2rR69P": "148",
+        "KN5DojAtVj7": "411"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Oficina",
+        "q1PlyfRCfAK": "183",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "102"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Thecure",
+        "q1PlyfRCfAK": "845",
+        "Rz7oN2rR69P": "169",
+        "KN5DojAtVj7": "469"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Tuisede",
+        "q1PlyfRCfAK": "1013",
+        "Rz7oN2rR69P": "203",
+        "KN5DojAtVj7": "563"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "lpS7YOgTm3S",
+        "unidadeSanitariaName": "AS12/CS Nacata",
+        "aldeia": "Tuisede",
+        "q1PlyfRCfAK": "17023",
+        "Rz7oN2rR69P": "3405",
+        "KN5DojAtVj7": "9457"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Muerera",
+        "q1PlyfRCfAK": "379",
+        "Rz7oN2rR69P": "76",
+        "KN5DojAtVj7": "211"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Coriate",
+        "q1PlyfRCfAK": "495",
+        "Rz7oN2rR69P": "99",
+        "KN5DojAtVj7": "275"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Cucussi",
+        "q1PlyfRCfAK": "400",
+        "Rz7oN2rR69P": "80",
+        "KN5DojAtVj7": "222"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Epuiphe",
+        "q1PlyfRCfAK": "263",
+        "Rz7oN2rR69P": "53",
+        "KN5DojAtVj7": "146"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Munossa",
+        "q1PlyfRCfAK": "186",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "103"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Namitathari",
+        "q1PlyfRCfAK": "467",
+        "Rz7oN2rR69P": "93",
+        "KN5DojAtVj7": "259"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Luahe A",
+        "q1PlyfRCfAK": "648",
+        "Rz7oN2rR69P": "130",
+        "KN5DojAtVj7": "360"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Luahe B",
+        "q1PlyfRCfAK": "589",
+        "Rz7oN2rR69P": "118",
+        "KN5DojAtVj7": "327"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Malacuepe",
+        "q1PlyfRCfAK": "250",
+        "Rz7oN2rR69P": "50",
+        "KN5DojAtVj7": "139"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Mevova",
+        "q1PlyfRCfAK": "254",
+        "Rz7oN2rR69P": "51",
+        "KN5DojAtVj7": "141"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Mpacane",
+        "q1PlyfRCfAK": "103",
+        "Rz7oN2rR69P": "21",
+        "KN5DojAtVj7": "57"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Muape",
+        "q1PlyfRCfAK": "607",
+        "Rz7oN2rR69P": "121",
+        "KN5DojAtVj7": "337"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Nakaramo",
+        "q1PlyfRCfAK": "540",
+        "Rz7oN2rR69P": "108",
+        "KN5DojAtVj7": "300"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Namathua",
+        "q1PlyfRCfAK": "235",
+        "Rz7oN2rR69P": "47",
+        "KN5DojAtVj7": "131"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Namicora",
+        "q1PlyfRCfAK": "141",
+        "Rz7oN2rR69P": "28",
+        "KN5DojAtVj7": "78"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Napala",
+        "q1PlyfRCfAK": "2025",
+        "Rz7oN2rR69P": "405",
+        "KN5DojAtVj7": "1125"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Nihiracue",
+        "q1PlyfRCfAK": "289",
+        "Rz7oN2rR69P": "58",
+        "KN5DojAtVj7": "161"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Tipeliwa",
+        "q1PlyfRCfAK": "268",
+        "Rz7oN2rR69P": "54",
+        "KN5DojAtVj7": "149"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Virevire",
+        "q1PlyfRCfAK": "243",
+        "Rz7oN2rR69P": "49",
+        "KN5DojAtVj7": "135"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Catahodje",
+        "q1PlyfRCfAK": "185",
+        "Rz7oN2rR69P": "37",
+        "KN5DojAtVj7": "103"
+    },
+    {
+        "posto": "MUTUALI",
+        "localidade": "NAKATA",
+        "unidadeSanitaria": "fw8WhHTlN2W",
+        "unidadeSanitariaName": "AS13/PS Cunvare",
+        "aldeia": "Catahodje",
+        "q1PlyfRCfAK": "8567",
+        "Rz7oN2rR69P": "1713",
+        "KN5DojAtVj7": "4759"
+    }
+]

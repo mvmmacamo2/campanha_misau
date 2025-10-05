@@ -1,0 +1,2819 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "message": "Import was successful.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "SUCCESS",
+        "imported": 198,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00001",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00002",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00003",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00004",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00005",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00006",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00007",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00008",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00009",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00010",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00011",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00012",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00013",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00014",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00015",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00016",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00017",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00018",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00019",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00020",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00021",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00022",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00023",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00024",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00025",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00026",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00027",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00028",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00029",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00030",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00031",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00032",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00033",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00034",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00035",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00036",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00037",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00038",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00039",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00040",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00041",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00042",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00043",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00044",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00045",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00046",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00047",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00048",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00049",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00050",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00051",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00052",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00053",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00053"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00054",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00054"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00055",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00055"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00056",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00056"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00057",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00057"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00058",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00058"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00059",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00059"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00060",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00060"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00061",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00061"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00062",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00062"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00063",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00063"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00064",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00064"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00065",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00065"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00066",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00066"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00067",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00067"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00068",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00068"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00069",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00069"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00070",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00070"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00071",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00071"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00072",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00072"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00073",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00073"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00074",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00074"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00075",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00075"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00076",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00076"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00077",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00077"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00078",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00078"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00079",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00079"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00080",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00080"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00081",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00081"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00082",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00082"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00083",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00083"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00084",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00084"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00085",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00085"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00086",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00086"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00087",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00087"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00088",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00088"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00089",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00089"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00090",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00090"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00091",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00091"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00092",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00092"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00093",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00093"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00094",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00094"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00095",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00095"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00096",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00096"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00097",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00097"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00098",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00098"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00099",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00099"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00100",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00100"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00101",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00101"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00102",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00102"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00103",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00103"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00104",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00104"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00105",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00105"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00106",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00106"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00107",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00107"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00108",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00108"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00109",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00109"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00110",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00110"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00111",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00111"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00112",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00112"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00113",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00113"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00114",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00114"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00115",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00115"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00116",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00116"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00117",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00117"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00118",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00118"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00119",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00119"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00120",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00120"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00121",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00121"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00122",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00122"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00123",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00123"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00124",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00124"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00125",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00125"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00126",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00126"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00127",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00127"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00128",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00128"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00129",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00129"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00130",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00130"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00131",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00131"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00132",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00132"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00133",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00133"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00134",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00134"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00135",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00135"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00136",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00136"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00137",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00137"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00138",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00138"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00139",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00139"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00140",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00140"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00141",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00141"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00142",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00142"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00143",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00143"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00144",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00144"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00145",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00145"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00146",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00146"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00147",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00147"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00148",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00148"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00149",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00149"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00150",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00150"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00151",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00151"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00152",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00152"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00153",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00153"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00154",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00154"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00155",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00155"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00156",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00156"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00157",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00157"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00158",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00158"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00159",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00159"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00160",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00160"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00161",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00161"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00162",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00162"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00163",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00163"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00164",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00164"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00165",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00165"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00166",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00166"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00167",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00167"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00168",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00168"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00169",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00169"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00170",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00170"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00171",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00171"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00172",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00172"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00173",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00173"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00174",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00174"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00175",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00175"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00176",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00176"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00177",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00177"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00178",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00178"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00179",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00179"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00180",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00180"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00181",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00181"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00182",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00182"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00183",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00183"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00184",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00184"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00185",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00185"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00186",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00186"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00187",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00187"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00188",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00188"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00189",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00189"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00190",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00190"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00191",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00191"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00192",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00192"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00193",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00193"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00194",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00194"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00195",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00195"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00196",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00196"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00197",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00197"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dwmmus00198",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dwmmus00198"
+            }
+        ],
+        "total": 198
+    }
+}

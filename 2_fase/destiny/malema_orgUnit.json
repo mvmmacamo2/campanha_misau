@@ -1,0 +1,3320 @@
+{
+  "organisationUnits": [
+    {
+      "id": "MAL00000001",
+      "name": "MALEMA",
+      "shortName": "MALEMA",
+      "parent": null,
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 4
+    },
+    {
+      "id": "MAL00000002",
+      "name": "CANHUNHA",
+      "shortName": "CANHUNHA",
+      "parent": {
+        "id": "MAL00000001"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000003",
+      "name": "AS1/CS Malema",
+      "shortName": "AS1/CS Malema",
+      "parent": {
+        "id": "MAL00000002"
+      },
+      "openingDate": "2025-10-05",
+      "code": "a1ymro2d2Mg",
+      "level": 6
+    },
+    {
+      "id": "MAL00000004",
+      "name": "8 Congresso",
+      "shortName": "8 Congresso",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000005",
+      "name": "Canhunha",
+      "shortName": "Canhunha",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000006",
+      "name": "Capir",
+      "shortName": "Capir",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000007",
+      "name": "Come",
+      "shortName": "Come",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000008",
+      "name": "Manhame",
+      "shortName": "Manhame",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000009",
+      "name": "Marrocane",
+      "shortName": "Marrocane",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000010",
+      "name": "Micheche",
+      "shortName": "Micheche",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000011",
+      "name": "Milassane",
+      "shortName": "Milassane",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000012",
+      "name": "Moline",
+      "shortName": "Moline",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000013",
+      "name": "Morrimo",
+      "shortName": "Morrimo",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000014",
+      "name": "Mpeneca",
+      "shortName": "Mpeneca",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000015",
+      "name": "Mpeneca Expansao",
+      "shortName": "Mpeneca Expansao",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000016",
+      "name": "Mphuto",
+      "shortName": "Mphuto",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000017",
+      "name": "Mpuehi",
+      "shortName": "Mpuehi",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000018",
+      "name": "Muatana",
+      "shortName": "Muatana",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000019",
+      "name": "Mucaci",
+      "shortName": "Mucaci",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000020",
+      "name": "Mucassula",
+      "shortName": "Mucassula",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000021",
+      "name": "Mucopo",
+      "shortName": "Mucopo",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000022",
+      "name": "Mulapano",
+      "shortName": "Mulapano",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000023",
+      "name": "Mupasse",
+      "shortName": "Mupasse",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000024",
+      "name": "Muthava",
+      "shortName": "Muthava",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000025",
+      "name": "Mutivaze A",
+      "shortName": "Mutivaze A",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000026",
+      "name": "Mutivaze B",
+      "shortName": "Mutivaze B",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000027",
+      "name": "Nacaia",
+      "shortName": "Nacaia",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000028",
+      "name": "Nacotho",
+      "shortName": "Nacotho",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000029",
+      "name": "Namathi",
+      "shortName": "Namathi",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000030",
+      "name": "Namele",
+      "shortName": "Namele",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000031",
+      "name": "Namele B",
+      "shortName": "Namele B",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000032",
+      "name": "Namiletche",
+      "shortName": "Namiletche",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000033",
+      "name": "Namitata",
+      "shortName": "Namitata",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000034",
+      "name": "Nampuro",
+      "shortName": "Nampuro",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000035",
+      "name": "Namutiro",
+      "shortName": "Namutiro",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000036",
+      "name": "Namutua",
+      "shortName": "Namutua",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000037",
+      "name": "Nanari",
+      "shortName": "Nanari",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000038",
+      "name": "Napela",
+      "shortName": "Napela",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000039",
+      "name": "Nataleia mesa",
+      "shortName": "Nataleia mesa",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000040",
+      "name": "Nivava",
+      "shortName": "Nivava",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000041",
+      "name": "Ntuiri",
+      "shortName": "Ntuiri",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000042",
+      "name": "Pedreira",
+      "shortName": "Pedreira",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000043",
+      "name": "Pessane",
+      "shortName": "Pessane",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000044",
+      "name": "Pisicina",
+      "shortName": "Pisicina",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000045",
+      "name": "Pwiriri",
+      "shortName": "Pwiriri",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000046",
+      "name": "Toma de Agua",
+      "shortName": "Toma de Agua",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000047",
+      "name": "Triangulo",
+      "shortName": "Triangulo",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000048",
+      "name": "Sana Sana",
+      "shortName": "Sana Sana",
+      "parent": {
+        "id": "MAL00000003"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000049",
+      "name": "MURRALELO",
+      "shortName": "MURRALELO",
+      "parent": {
+        "id": "MAL00000001"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000050",
+      "name": "AS2/CS Murralelo",
+      "shortName": "AS2/CS Murralelo",
+      "parent": {
+        "id": "MAL00000049"
+      },
+      "openingDate": "2025-10-05",
+      "code": "Bsvmy8SdCno",
+      "level": 6
+    },
+    {
+      "id": "MAL00000051",
+      "name": "19 de Outubro",
+      "shortName": "19 de Outubro",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000052",
+      "name": "Ewili",
+      "shortName": "Ewili",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000053",
+      "name": "3 de Fevereiro",
+      "shortName": "3 de Fevereiro",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000054",
+      "name": "Chipaca",
+      "shortName": "Chipaca",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000055",
+      "name": "25 de Junho",
+      "shortName": "25 de Junho",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000056",
+      "name": "Loci",
+      "shortName": "Loci",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000057",
+      "name": "Lutuli",
+      "shortName": "Lutuli",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000058",
+      "name": "Marocane",
+      "shortName": "Marocane",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000059",
+      "name": "Maziane",
+      "shortName": "Maziane",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000060",
+      "name": "Meptacue",
+      "shortName": "Meptacue",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000061",
+      "name": "Moneia",
+      "shortName": "Moneia",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000062",
+      "name": "Muhirate",
+      "shortName": "Muhirate",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000063",
+      "name": "Mitilili",
+      "shortName": "Mitilili",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000064",
+      "name": "4 de Outubro",
+      "shortName": "4 de Outubro",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000065",
+      "name": "MoedaNamilasse",
+      "shortName": "MoedaNamilasse",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000066",
+      "name": "Mucuacuila",
+      "shortName": "Mucuacuila",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000067",
+      "name": "Napopo",
+      "shortName": "Napopo",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000068",
+      "name": "Mueriha",
+      "shortName": "Mueriha",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000069",
+      "name": "25 de Setembro",
+      "shortName": "25 de Setembro",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000070",
+      "name": "Murrapano",
+      "shortName": "Murrapano",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000071",
+      "name": "Murrunha",
+      "shortName": "Murrunha",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000072",
+      "name": "Murucussi",
+      "shortName": "Murucussi",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000073",
+      "name": "Nacuali",
+      "shortName": "Nacuali",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000074",
+      "name": "Nahetche",
+      "shortName": "Nahetche",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000075",
+      "name": "7 de Abril",
+      "shortName": "7 de Abril",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000076",
+      "name": "Namucolo",
+      "shortName": "Namucolo",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000077",
+      "name": "Napai",
+      "shortName": "Napai",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000078",
+      "name": "Nihoro",
+      "shortName": "Nihoro",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000079",
+      "name": "Serra Mesa",
+      "shortName": "Serra Mesa",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000080",
+      "name": "Sissir",
+      "shortName": "Sissir",
+      "parent": {
+        "id": "MAL00000050"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000081",
+      "name": "NATALEIA",
+      "shortName": "NATALEIA",
+      "parent": {
+        "id": "MAL00000001"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000082",
+      "name": "AS3/CS Nataleia",
+      "shortName": "AS3/CS Nataleia",
+      "parent": {
+        "id": "MAL00000081"
+      },
+      "openingDate": "2025-10-05",
+      "code": "un3o7AQxiKA",
+      "level": 6
+    },
+    {
+      "id": "MAL00000083",
+      "name": "Chipaca 2",
+      "shortName": "Chipaca 2",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000084",
+      "name": "Inchawi",
+      "shortName": "Inchawi",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000085",
+      "name": "Maculane",
+      "shortName": "Maculane",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000086",
+      "name": "Metote",
+      "shortName": "Metote",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000087",
+      "name": "Monono",
+      "shortName": "Monono",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000088",
+      "name": "Mora",
+      "shortName": "Mora",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000089",
+      "name": "Muanlelo",
+      "shortName": "Muanlelo",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000090",
+      "name": "Muaquiua",
+      "shortName": "Muaquiua",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000091",
+      "name": "Muhissa",
+      "shortName": "Muhissa",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000092",
+      "name": "Nahavara",
+      "shortName": "Nahavara",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000093",
+      "name": "Namataco",
+      "shortName": "Namataco",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000094",
+      "name": "Namicopa",
+      "shortName": "Namicopa",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000095",
+      "name": "Namipissa",
+      "shortName": "Namipissa",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000096",
+      "name": "Namituk",
+      "shortName": "Namituk",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000097",
+      "name": "Namuala",
+      "shortName": "Namuala",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000098",
+      "name": "Namurchimane",
+      "shortName": "Namurchimane",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000099",
+      "name": "Nataleia-sede",
+      "shortName": "Nataleia-sede",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000100",
+      "name": "Nholo",
+      "shortName": "Nholo",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000101",
+      "name": "Rucha",
+      "shortName": "Rucha",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000102",
+      "name": "Tacass",
+      "shortName": "Tacass",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000103",
+      "name": "Morove",
+      "shortName": "Morove",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000104",
+      "name": "Nakaka",
+      "shortName": "Nakaka",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000105",
+      "name": "Maco",
+      "shortName": "Maco",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000106",
+      "name": "Namiphaua",
+      "shortName": "Namiphaua",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000107",
+      "name": "Thamo",
+      "shortName": "Thamo",
+      "parent": {
+        "id": "MAL00000082"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000108",
+      "name": "NIOCE",
+      "shortName": "NIOCE",
+      "parent": {
+        "id": "MAL00000001"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000109",
+      "name": "AS4/CS Murripa",
+      "shortName": "AS4/CS Murripa",
+      "parent": {
+        "id": "MAL00000108"
+      },
+      "openingDate": "2025-10-05",
+      "code": "xJPokCSNoeG",
+      "level": 6
+    },
+    {
+      "id": "MAL00000110",
+      "name": "Bloco",
+      "shortName": "Bloco",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000111",
+      "name": "Cache",
+      "shortName": "Cache",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000112",
+      "name": "Murripa Sede",
+      "shortName": "Murripa Sede",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000113",
+      "name": "Cuiava",
+      "shortName": "Cuiava",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000114",
+      "name": "Ilocui",
+      "shortName": "Ilocui",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000115",
+      "name": "Mepuhi",
+      "shortName": "Mepuhi",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000116",
+      "name": "Merige",
+      "shortName": "Merige",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000117",
+      "name": "Metacusse",
+      "shortName": "Metacusse",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000118",
+      "name": "Muavala",
+      "shortName": "Muavala",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000119",
+      "name": "Murrapa",
+      "shortName": "Murrapa",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000120",
+      "name": "Nacophe",
+      "shortName": "Nacophe",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000121",
+      "name": "Maivara",
+      "shortName": "Maivara",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000122",
+      "name": "Mueteia",
+      "shortName": "Mueteia",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000123",
+      "name": "Natete",
+      "shortName": "Natete",
+      "parent": {
+        "id": "MAL00000109"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000124",
+      "name": "AS5/CS Murrumbo",
+      "shortName": "AS5/CS Murrumbo",
+      "parent": {
+        "id": "MAL00000108"
+      },
+      "openingDate": "2025-10-05",
+      "code": "GzyPS2xc6vJ",
+      "level": 6
+    },
+    {
+      "id": "MAL00000125",
+      "name": "Nivata",
+      "shortName": "Nivata",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000126",
+      "name": "Caracane",
+      "shortName": "Caracane",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000127",
+      "name": "Namurabue",
+      "shortName": "Namurabue",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000128",
+      "name": "Muacane",
+      "shortName": "Muacane",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000129",
+      "name": "Barragem",
+      "shortName": "Barragem",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000130",
+      "name": "Murucusse",
+      "shortName": "Murucusse",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000131",
+      "name": "Maiva",
+      "shortName": "Maiva",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000132",
+      "name": "Muquissini",
+      "shortName": "Muquissini",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000133",
+      "name": "Napuri",
+      "shortName": "Napuri",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000134",
+      "name": "Namipaua",
+      "shortName": "Namipaua",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000135",
+      "name": "Namipaka",
+      "shortName": "Namipaka",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000136",
+      "name": "Mivovosse",
+      "shortName": "Mivovosse",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000137",
+      "name": "Retane",
+      "shortName": "Retane",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000138",
+      "name": "Muero",
+      "shortName": "Muero",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000139",
+      "name": "Nacaca",
+      "shortName": "Nacaca",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000140",
+      "name": "Naquessa 1",
+      "shortName": "Naquessa 1",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000141",
+      "name": "Murramusse",
+      "shortName": "Murramusse",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000142",
+      "name": "Popue",
+      "shortName": "Popue",
+      "parent": {
+        "id": "MAL00000124"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000143",
+      "name": "AS6/CS Nioce",
+      "shortName": "AS6/CS Nioce",
+      "parent": {
+        "id": "MAL00000108"
+      },
+      "openingDate": "2025-10-05",
+      "code": "jpbsccSEzXe",
+      "level": 6
+    },
+    {
+      "id": "MAL00000144",
+      "name": "Mepeto",
+      "shortName": "Mepeto",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000145",
+      "name": "Mevovosse",
+      "shortName": "Mevovosse",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000146",
+      "name": "Nrapathepo",
+      "shortName": "Nrapathepo",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000147",
+      "name": "Muetete",
+      "shortName": "Muetete",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000148",
+      "name": "Nalipo",
+      "shortName": "Nalipo",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000149",
+      "name": "Mucotocoto",
+      "shortName": "Mucotocoto",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000150",
+      "name": "Muavala",
+      "shortName": "Muavala",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000151",
+      "name": "Munhete",
+      "shortName": "Munhete",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000152",
+      "name": "Mutipa",
+      "shortName": "Mutipa",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000153",
+      "name": "Ilocue",
+      "shortName": "Ilocue",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000154",
+      "name": "Nagonha",
+      "shortName": "Nagonha",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000155",
+      "name": "Namilala",
+      "shortName": "Namilala",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000156",
+      "name": "Namipaca",
+      "shortName": "Namipaca",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000157",
+      "name": "Nanluco",
+      "shortName": "Nanluco",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000158",
+      "name": "Napila",
+      "shortName": "Napila",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000159",
+      "name": "Naroha",
+      "shortName": "Naroha",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000160",
+      "name": "Nioce-sede",
+      "shortName": "Nioce-sede",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000161",
+      "name": "Nivero",
+      "shortName": "Nivero",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000162",
+      "name": "Namausse",
+      "shortName": "Namausse",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000163",
+      "name": "Paroquia",
+      "shortName": "Paroquia",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000164",
+      "name": "Mucolosse",
+      "shortName": "Mucolosse",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000165",
+      "name": "Putula",
+      "shortName": "Putula",
+      "parent": {
+        "id": "MAL00000143"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000166",
+      "name": "CHUHULO",
+      "shortName": "CHUHULO",
+      "parent": null,
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 4
+    },
+    {
+      "id": "MAL00000167",
+      "name": "CHUHULO-SEDE",
+      "shortName": "CHUHULO-SEDE",
+      "parent": {
+        "id": "MAL00000166"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000168",
+      "name": "AS7/CS Chuhulo",
+      "shortName": "AS7/CS Chuhulo",
+      "parent": {
+        "id": "MAL00000167"
+      },
+      "openingDate": "2025-10-05",
+      "code": "yPXbLrFp5lo",
+      "level": 6
+    },
+    {
+      "id": "MAL00000169",
+      "name": "Chuhulo-sede",
+      "shortName": "Chuhulo-sede",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000170",
+      "name": "Nantoco",
+      "shortName": "Nantoco",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000171",
+      "name": "Inteter",
+      "shortName": "Inteter",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000172",
+      "name": "Macote",
+      "shortName": "Macote",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000173",
+      "name": "Hawela",
+      "shortName": "Hawela",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000174",
+      "name": "Nicocopiho",
+      "shortName": "Nicocopiho",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000175",
+      "name": "Palma",
+      "shortName": "Palma",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000176",
+      "name": "Marrupine",
+      "shortName": "Marrupine",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000177",
+      "name": "Comone",
+      "shortName": "Comone",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000178",
+      "name": "Macasse",
+      "shortName": "Macasse",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000179",
+      "name": "Intocala",
+      "shortName": "Intocala",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000180",
+      "name": "Mongossane",
+      "shortName": "Mongossane",
+      "parent": {
+        "id": "MAL00000168"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000181",
+      "name": "NIONA",
+      "shortName": "NIONA",
+      "parent": {
+        "id": "MAL00000166"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000182",
+      "name": "AS8/CS Niona",
+      "shortName": "AS8/CS Niona",
+      "parent": {
+        "id": "MAL00000181"
+      },
+      "openingDate": "2025-10-05",
+      "code": "HdNBwjAxCNn",
+      "level": 6
+    },
+    {
+      "id": "MAL00000183",
+      "name": "Mululi",
+      "shortName": "Mululi",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000184",
+      "name": "Ribaue",
+      "shortName": "Ribaue",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000185",
+      "name": "Niona B",
+      "shortName": "Niona B",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000186",
+      "name": "Maloha",
+      "shortName": "Maloha",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000187",
+      "name": "Muesse",
+      "shortName": "Muesse",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000188",
+      "name": "Namavuro",
+      "shortName": "Namavuro",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000189",
+      "name": "Capuitchi",
+      "shortName": "Capuitchi",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000190",
+      "name": "Nauitipele",
+      "shortName": "Nauitipele",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000191",
+      "name": "Thumane",
+      "shortName": "Thumane",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000192",
+      "name": "Napster",
+      "shortName": "Napster",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000193",
+      "name": "Matasse",
+      "shortName": "Matasse",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000194",
+      "name": "Rumulo",
+      "shortName": "Rumulo",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000195",
+      "name": "1o de Maio",
+      "shortName": "1o de Maio",
+      "parent": {
+        "id": "MAL00000182"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000196",
+      "name": "NIPACUE",
+      "shortName": "NIPACUE",
+      "parent": {
+        "id": "MAL00000166"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000197",
+      "name": "AS9/CS Chuhulo",
+      "shortName": "AS9/CS Chuhulo",
+      "parent": {
+        "id": "MAL00000196"
+      },
+      "openingDate": "2025-10-05",
+      "code": "yPXbLrFp5lo",
+      "level": 6
+    },
+    {
+      "id": "MAL00000198",
+      "name": "Marruacha",
+      "shortName": "Marruacha",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000199",
+      "name": "Nathepo",
+      "shortName": "Nathepo",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000200",
+      "name": "Mumasse",
+      "shortName": "Mumasse",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000201",
+      "name": "Nacula",
+      "shortName": "Nacula",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000202",
+      "name": "Muricahi",
+      "shortName": "Muricahi",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000203",
+      "name": "Mulapaho",
+      "shortName": "Mulapaho",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000204",
+      "name": "Nahopa",
+      "shortName": "Nahopa",
+      "parent": {
+        "id": "MAL00000197"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000205",
+      "name": "MUTUALI",
+      "shortName": "MUTUALI",
+      "parent": null,
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 4
+    },
+    {
+      "id": "MAL00000206",
+      "name": "MUESSE",
+      "shortName": "MUESSE",
+      "parent": {
+        "id": "MAL00000205"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000207",
+      "name": "AS10/CS Mutuali",
+      "shortName": "AS10/CS Mutuali",
+      "parent": {
+        "id": "MAL00000206"
+      },
+      "openingDate": "2025-10-05",
+      "code": "K9xQ8qRrjU3",
+      "level": 6
+    },
+    {
+      "id": "MAL00000208",
+      "name": "Lurio Control",
+      "shortName": "Lurio Control",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000209",
+      "name": "Mostra",
+      "shortName": "Mostra",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000210",
+      "name": "Muesse-sede",
+      "shortName": "Muesse-sede",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000211",
+      "name": "Murrorose",
+      "shortName": "Murrorose",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000212",
+      "name": "Nharucue",
+      "shortName": "Nharucue",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000213",
+      "name": "Tupulasse",
+      "shortName": "Tupulasse",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000214",
+      "name": "Zomba A",
+      "shortName": "Zomba A",
+      "parent": {
+        "id": "MAL00000207"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000215",
+      "name": "MUTUALI-SEDE",
+      "shortName": "MUTUALI-SEDE",
+      "parent": {
+        "id": "MAL00000205"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000216",
+      "name": "AS11/CS Mutuali",
+      "shortName": "AS11/CS Mutuali",
+      "parent": {
+        "id": "MAL00000215"
+      },
+      "openingDate": "2025-10-05",
+      "code": "K9xQ8qRrjU3",
+      "level": 6
+    },
+    {
+      "id": "MAL00000217",
+      "name": "Cabaceira",
+      "shortName": "Cabaceira",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000218",
+      "name": "Cajueiro",
+      "shortName": "Cajueiro",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000219",
+      "name": "Capeia",
+      "shortName": "Capeia",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000220",
+      "name": "Central",
+      "shortName": "Central",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000221",
+      "name": "Comercial",
+      "shortName": "Comercial",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000222",
+      "name": "Coroma",
+      "shortName": "Coroma",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000223",
+      "name": "Cucuteia",
+      "shortName": "Cucuteia",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000224",
+      "name": "Inari",
+      "shortName": "Inari",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000225",
+      "name": "invetohe",
+      "shortName": "invetohe",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000226",
+      "name": "Maloha",
+      "shortName": "Maloha",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000227",
+      "name": "Mavolone",
+      "shortName": "Mavolone",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000228",
+      "name": "Memohiua",
+      "shortName": "Memohiua",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000229",
+      "name": "Muassine",
+      "shortName": "Muassine",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000230",
+      "name": "Mucabo",
+      "shortName": "Mucabo",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000231",
+      "name": "Muelela",
+      "shortName": "Muelela",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000232",
+      "name": "Muhunha",
+      "shortName": "Muhunha",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000233",
+      "name": "Mungoca",
+      "shortName": "Mungoca",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000234",
+      "name": "Matipa",
+      "shortName": "Matipa",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000235",
+      "name": "Nacarari",
+      "shortName": "Nacarari",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000236",
+      "name": "Nahatche",
+      "shortName": "Nahatche",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000237",
+      "name": "Namicopo",
+      "shortName": "Namicopo",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000238",
+      "name": "Namigonha",
+      "shortName": "Namigonha",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000239",
+      "name": "Namipawa",
+      "shortName": "Namipawa",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000240",
+      "name": "Nampaquiua",
+      "shortName": "Nampaquiua",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000241",
+      "name": "Namualaco",
+      "shortName": "Namualaco",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000242",
+      "name": "Napeto A",
+      "shortName": "Napeto A",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000243",
+      "name": "Napeto B",
+      "shortName": "Napeto B",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000244",
+      "name": "Natchanka",
+      "shortName": "Natchanka",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000245",
+      "name": "Nauauane",
+      "shortName": "Nauauane",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000246",
+      "name": "Nile 1",
+      "shortName": "Nile 1",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000247",
+      "name": "Nile 2",
+      "shortName": "Nile 2",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000248",
+      "name": "Pacaloco",
+      "shortName": "Pacaloco",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000249",
+      "name": "Paue",
+      "shortName": "Paue",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000250",
+      "name": "Pequere",
+      "shortName": "Pequere",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000251",
+      "name": "Ribaue",
+      "shortName": "Ribaue",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000252",
+      "name": "Zomba B",
+      "shortName": "Zomba B",
+      "parent": {
+        "id": "MAL00000216"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000253",
+      "name": "NAKATA",
+      "shortName": "NAKATA",
+      "parent": {
+        "id": "MAL00000205"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 5
+    },
+    {
+      "id": "MAL00000254",
+      "name": "AS12/CS Nacata",
+      "shortName": "AS12/CS Nacata",
+      "parent": {
+        "id": "MAL00000253"
+      },
+      "openingDate": "2025-10-05",
+      "code": "lpS7YOgTm3S",
+      "level": 6
+    },
+    {
+      "id": "MAL00000255",
+      "name": "Cajueiro",
+      "shortName": "Cajueiro",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000256",
+      "name": "Lalasse",
+      "shortName": "Lalasse",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000257",
+      "name": "Lotiua-sede",
+      "shortName": "Lotiua-sede",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000258",
+      "name": "Luahe",
+      "shortName": "Luahe",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000259",
+      "name": "Maicune",
+      "shortName": "Maicune",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000260",
+      "name": "Marocane",
+      "shortName": "Marocane",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000261",
+      "name": "Mavulane",
+      "shortName": "Mavulane",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000262",
+      "name": "Mpurusse",
+      "shortName": "Mpurusse",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000263",
+      "name": "Mualapuca",
+      "shortName": "Mualapuca",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000264",
+      "name": "Muapalame",
+      "shortName": "Muapalame",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000265",
+      "name": "Muape",
+      "shortName": "Muape",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000266",
+      "name": "Mucarua",
+      "shortName": "Mucarua",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000267",
+      "name": "Mucucune",
+      "shortName": "Mucucune",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000268",
+      "name": "Mucumane",
+      "shortName": "Mucumane",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000269",
+      "name": "Muhoco",
+      "shortName": "Muhoco",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000270",
+      "name": "Muncapeo",
+      "shortName": "Muncapeo",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000271",
+      "name": "Murara",
+      "shortName": "Murara",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000272",
+      "name": "Murocola",
+      "shortName": "Murocola",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000273",
+      "name": "Nacata sede",
+      "shortName": "Nacata sede",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000274",
+      "name": "Namilasse",
+      "shortName": "Namilasse",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000275",
+      "name": "Namuiche",
+      "shortName": "Namuiche",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000276",
+      "name": "Nicoropale",
+      "shortName": "Nicoropale",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000277",
+      "name": "Nomola AB",
+      "shortName": "Nomola AB",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000278",
+      "name": "Nsone",
+      "shortName": "Nsone",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000279",
+      "name": "Oficina",
+      "shortName": "Oficina",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000280",
+      "name": "Thecure",
+      "shortName": "Thecure",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000281",
+      "name": "Tuisede",
+      "shortName": "Tuisede",
+      "parent": {
+        "id": "MAL00000254"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000282",
+      "name": "AS13/PS Cunvare",
+      "shortName": "AS13/PS Cunvare",
+      "parent": {
+        "id": "MAL00000253"
+      },
+      "openingDate": "2025-10-05",
+      "code": "fw8WhHTlN2W",
+      "level": 6
+    },
+    {
+      "id": "MAL00000283",
+      "name": "Muerera",
+      "shortName": "Muerera",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000284",
+      "name": "Coriate",
+      "shortName": "Coriate",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000285",
+      "name": "Cucussi",
+      "shortName": "Cucussi",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000286",
+      "name": "Epuiphe",
+      "shortName": "Epuiphe",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000287",
+      "name": "Munossa",
+      "shortName": "Munossa",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000288",
+      "name": "Namitathari",
+      "shortName": "Namitathari",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000289",
+      "name": "Luahe A",
+      "shortName": "Luahe A",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000290",
+      "name": "Luahe B",
+      "shortName": "Luahe B",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000291",
+      "name": "Malacuepe",
+      "shortName": "Malacuepe",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000292",
+      "name": "Mevova",
+      "shortName": "Mevova",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000293",
+      "name": "Mpacane",
+      "shortName": "Mpacane",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000294",
+      "name": "Muape",
+      "shortName": "Muape",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000295",
+      "name": "Nakaramo",
+      "shortName": "Nakaramo",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000296",
+      "name": "Namathua",
+      "shortName": "Namathua",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000297",
+      "name": "Namicora",
+      "shortName": "Namicora",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000298",
+      "name": "Napala",
+      "shortName": "Napala",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000299",
+      "name": "Nihiracue",
+      "shortName": "Nihiracue",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000300",
+      "name": "Tipeliwa",
+      "shortName": "Tipeliwa",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000301",
+      "name": "Virevire",
+      "shortName": "Virevire",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    },
+    {
+      "id": "MAL00000302",
+      "name": "Catahodje",
+      "shortName": "Catahodje",
+      "parent": {
+        "id": "MAL00000282"
+      },
+      "openingDate": "2025-10-05",
+      "code": "",
+      "level": 7
+    }
+  ]
+}

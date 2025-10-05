@@ -1,0 +1,3161 @@
+{
+    "organisationUnits": [
+        {
+            "id": "RAP00000001",
+            "name": "RAPALE",
+            "shortName": "RAPALE",
+            "parent": {
+                "id": "aLI4Nf8bNuF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "RAP00000002",
+            "name": "RAPALE-SEDE",
+            "shortName": "RAPALE-SEDE",
+            "parent": {
+                "id": "RAP00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "KXuDpfkBJ09",
+            "name": "CS Rapale",
+            "shortName": "CS Rapale",
+            "parent": {
+                "id": "RAP00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032006",
+            "level": 6
+        },
+        {
+            "id": "RAP00000004",
+            "name": "Namiraua A",
+            "shortName": "Namiraua A",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000005",
+            "name": "Namiraua B",
+            "shortName": "Namiraua B",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000006",
+            "name": "Cuhari",
+            "shortName": "Cuhari",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000007",
+            "name": "Namuali",
+            "shortName": "Namuali",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000008",
+            "name": "Muassiquissa",
+            "shortName": "Muassiquissa",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000009",
+            "name": "Muassiua",
+            "shortName": "Muassiua",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000010",
+            "name": "Minicua",
+            "shortName": "Minicua",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000011",
+            "name": "Rapale",
+            "shortName": "Rapale",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000012",
+            "name": "Combatentes",
+            "shortName": "Combatentes",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000013",
+            "name": "Namitatari",
+            "shortName": "Namitatari",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000014",
+            "name": "Nalama",
+            "shortName": "Nalama",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000015",
+            "name": "Topene",
+            "shortName": "Topene",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000016",
+            "name": "Lokone",
+            "shortName": "Lokone",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000017",
+            "name": "Muitho",
+            "shortName": "Muitho",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000018",
+            "name": "Namilasse",
+            "shortName": "Namilasse",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000019",
+            "name": "Makassa",
+            "shortName": "Makassa",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000020",
+            "name": "Muaco bomba",
+            "shortName": "Muaco bomba",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000021",
+            "name": "Roya",
+            "shortName": "Roya",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000022",
+            "name": "zona dos Deslocados",
+            "shortName": "zona dos Deslocados",
+            "parent": {
+                "id": "KXuDpfkBJ09"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000023",
+            "name": "NACUIA",
+            "shortName": "NACUIA",
+            "parent": {
+                "id": "RAP00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "CJ3X7dYMEwF",
+            "name": "CS Nacuia",
+            "shortName": "CS Nacuia",
+            "parent": {
+                "id": "RAP00000023"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032023",
+            "level": 6
+        },
+        {
+            "id": "RAP00000025",
+            "name": "Passala A",
+            "shortName": "Passala A",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000026",
+            "name": "Passala B",
+            "shortName": "Passala B",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000027",
+            "name": "Nacuia Expansao",
+            "shortName": "Nacuia Expansao",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000028",
+            "name": "Maheta",
+            "shortName": "Maheta",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000029",
+            "name": "Naphaco",
+            "shortName": "Naphaco",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000030",
+            "name": "Malate",
+            "shortName": "Malate",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000031",
+            "name": "Monapo",
+            "shortName": "Monapo",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000032",
+            "name": "Raliha",
+            "shortName": "Raliha",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000033",
+            "name": "Mitcheca",
+            "shortName": "Mitcheca",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000034",
+            "name": "Moneia",
+            "shortName": "Moneia",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000035",
+            "name": "Mavotho",
+            "shortName": "Mavotho",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000036",
+            "name": "Palaco",
+            "shortName": "Palaco",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000037",
+            "name": "Mueteia",
+            "shortName": "Mueteia",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000038",
+            "name": "Mathene",
+            "shortName": "Mathene",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000039",
+            "name": "Matucunhane",
+            "shortName": "Matucunhane",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000040",
+            "name": "Nacopa",
+            "shortName": "Nacopa",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000041",
+            "name": "Nathove",
+            "shortName": "Nathove",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000042",
+            "name": "Nahavara",
+            "shortName": "Nahavara",
+            "parent": {
+                "id": "CJ3X7dYMEwF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000043",
+            "name": "NAPHOME",
+            "shortName": "NAPHOME",
+            "parent": {
+                "id": "RAP00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "xXousU8Yw5Z",
+            "name": "CS Caramaja",
+            "shortName": "CS Caramaja",
+            "parent": {
+                "id": "RAP00000043"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032009",
+            "level": 6
+        },
+        {
+            "id": "RAP00000045",
+            "name": "Muite A",
+            "shortName": "Muite A",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000046",
+            "name": "Muite B",
+            "shortName": "Muite B",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000047",
+            "name": "Chacomua",
+            "shortName": "Chacomua",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000048",
+            "name": "Centro",
+            "shortName": "Centro",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000049",
+            "name": "Nayocone",
+            "shortName": "Nayocone",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000050",
+            "name": "Meluli",
+            "shortName": "Meluli",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000051",
+            "name": "Ratane B",
+            "shortName": "Ratane B",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000052",
+            "name": "Mulapane",
+            "shortName": "Mulapane",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000053",
+            "name": "Namoro",
+            "shortName": "Namoro",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000054",
+            "name": "Therela",
+            "shortName": "Therela",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000055",
+            "name": "Midjeca",
+            "shortName": "Midjeca",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000056",
+            "name": "Tocolo",
+            "shortName": "Tocolo",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000057",
+            "name": "Mucuriane",
+            "shortName": "Mucuriane",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000058",
+            "name": "Namutequeliwa",
+            "shortName": "Namutequeliwa",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000059",
+            "name": "Mutivaze",
+            "shortName": "Mutivaze",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000060",
+            "name": "Quiripelele",
+            "shortName": "Quiripelele",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000061",
+            "name": "Napepesso",
+            "shortName": "Napepesso",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000062",
+            "name": "Mitemane",
+            "shortName": "Mitemane",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000063",
+            "name": "Naivava",
+            "shortName": "Naivava",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000064",
+            "name": "Nacotoco",
+            "shortName": "Nacotoco",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000065",
+            "name": "Navevene",
+            "shortName": "Navevene",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000066",
+            "name": "Quixaxe",
+            "shortName": "Quixaxe",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000067",
+            "name": "Namawetho",
+            "shortName": "Namawetho",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000068",
+            "name": "Nahipa",
+            "shortName": "Nahipa",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000069",
+            "name": "Locone",
+            "shortName": "Locone",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000070",
+            "name": "Monapo",
+            "shortName": "Monapo",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000071",
+            "name": "Rantha",
+            "shortName": "Rantha",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000072",
+            "name": "Mutiana",
+            "shortName": "Mutiana",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000073",
+            "name": "Tupio",
+            "shortName": "Tupio",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000074",
+            "name": "Rere",
+            "shortName": "Rere",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000075",
+            "name": "Imperatique",
+            "shortName": "Imperatique",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000076",
+            "name": "Miao",
+            "shortName": "Miao",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000077",
+            "name": "Cavo",
+            "shortName": "Cavo",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000078",
+            "name": "Nathove",
+            "shortName": "Nathove",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000079",
+            "name": "namahissi",
+            "shortName": "namahissi",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000080",
+            "name": "mualamoko",
+            "shortName": "mualamoko",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000081",
+            "name": "mucocola",
+            "shortName": "mucocola",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000082",
+            "name": "namicopo",
+            "shortName": "namicopo",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000083",
+            "name": "nimisso",
+            "shortName": "nimisso",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000084",
+            "name": "naheco",
+            "shortName": "naheco",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000085",
+            "name": "nahavara",
+            "shortName": "nahavara",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000086",
+            "name": "comaculo",
+            "shortName": "comaculo",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000087",
+            "name": "mussope",
+            "shortName": "mussope",
+            "parent": {
+                "id": "xXousU8Yw5Z"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000088",
+            "name": "NAMAITA",
+            "shortName": "NAMAITA",
+            "parent": {
+                "id": "aLI4Nf8bNuF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "RAP00000089",
+            "name": "NAMAITA-SEDE",
+            "shortName": "NAMAITA-SEDE",
+            "parent": {
+                "id": "RAP00000088"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "NZDdLAn0PH7",
+            "name": "CS Namaita",
+            "shortName": "CS Namaita",
+            "parent": {
+                "id": "RAP00000089"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032008",
+            "level": 6
+        },
+        {
+            "id": "RAP00000091",
+            "name": "Nalama A",
+            "shortName": "Nalama A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000092",
+            "name": "Namuatho",
+            "shortName": "Namuatho",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000093",
+            "name": "Nalama B",
+            "shortName": "Nalama B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000094",
+            "name": "Naicala A",
+            "shortName": "Naicala A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000095",
+            "name": "Naicala B",
+            "shortName": "Naicala B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000096",
+            "name": "Nanlepa A",
+            "shortName": "Nanlepa A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000097",
+            "name": "Nanlepa B",
+            "shortName": "Nanlepa B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000098",
+            "name": "Nanlepa C",
+            "shortName": "Nanlepa C",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000099",
+            "name": "Napacala 1",
+            "shortName": "Napacala 1",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000100",
+            "name": "Napacala 2",
+            "shortName": "Napacala 2",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000101",
+            "name": "Napacala 3",
+            "shortName": "Napacala 3",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000102",
+            "name": "Talalane",
+            "shortName": "Talalane",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000103",
+            "name": "Chamuhuro A",
+            "shortName": "Chamuhuro A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000104",
+            "name": "Chamuhuro B",
+            "shortName": "Chamuhuro B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000105",
+            "name": "Mucororo A",
+            "shortName": "Mucororo A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000106",
+            "name": "Mucororo B",
+            "shortName": "Mucororo B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000107",
+            "name": "Mucororo C",
+            "shortName": "Mucororo C",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000108",
+            "name": "Murothone A",
+            "shortName": "Murothone A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000109",
+            "name": "Murothone B",
+            "shortName": "Murothone B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000110",
+            "name": "Mutepo",
+            "shortName": "Mutepo",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000111",
+            "name": "Gil",
+            "shortName": "Gil",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000112",
+            "name": "Incomate A",
+            "shortName": "Incomate A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000113",
+            "name": "Incomate B",
+            "shortName": "Incomate B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000114",
+            "name": "Incomate C",
+            "shortName": "Incomate C",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000115",
+            "name": "Incomate D",
+            "shortName": "Incomate D",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000116",
+            "name": "Incomate E",
+            "shortName": "Incomate E",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000117",
+            "name": "Incomate F",
+            "shortName": "Incomate F",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000118",
+            "name": "Sae A",
+            "shortName": "Sae A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000119",
+            "name": "Sae B",
+            "shortName": "Sae B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000120",
+            "name": "Sae C",
+            "shortName": "Sae C",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000121",
+            "name": "Sae D",
+            "shortName": "Sae D",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000122",
+            "name": "Sae E",
+            "shortName": "Sae E",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000123",
+            "name": "Sae F",
+            "shortName": "Sae F",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000124",
+            "name": "Carera Tiro",
+            "shortName": "Carera Tiro",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000125",
+            "name": "Namicope A",
+            "shortName": "Namicope A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000126",
+            "name": "Namicope B",
+            "shortName": "Namicope B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000127",
+            "name": "Namicope C",
+            "shortName": "Namicope C",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000128",
+            "name": "Namicope D",
+            "shortName": "Namicope D",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000129",
+            "name": "Namicope E",
+            "shortName": "Namicope E",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000130",
+            "name": "Naiculo A",
+            "shortName": "Naiculo A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000131",
+            "name": "Naiculo B",
+            "shortName": "Naiculo B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000132",
+            "name": "Nacuahu A",
+            "shortName": "Nacuahu A",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000133",
+            "name": "Nacuahu B",
+            "shortName": "Nacuahu B",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000134",
+            "name": "Naconha",
+            "shortName": "Naconha",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000135",
+            "name": "Namacuva",
+            "shortName": "Namacuva",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000136",
+            "name": "Muachana",
+            "shortName": "Muachana",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000137",
+            "name": "natchetche",
+            "shortName": "natchetche",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000138",
+            "name": "nhopera",
+            "shortName": "nhopera",
+            "parent": {
+                "id": "NZDdLAn0PH7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000139",
+            "name": "NICOLOMUA",
+            "shortName": "NICOLOMUA",
+            "parent": {
+                "id": "RAP00000088"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ZqeiHyiaQa7",
+            "name": "CS Namucaua",
+            "shortName": "CS Namucaua",
+            "parent": {
+                "id": "RAP00000139"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032017",
+            "level": 6
+        },
+        {
+            "id": "RAP00000141",
+            "name": "Turula",
+            "shortName": "Turula",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000142",
+            "name": "Cororoni",
+            "shortName": "Cororoni",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000143",
+            "name": "Namulhelhe",
+            "shortName": "Namulhelhe",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000144",
+            "name": "Macossine",
+            "shortName": "Macossine",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000145",
+            "name": "Irucurire",
+            "shortName": "Irucurire",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000146",
+            "name": "Naviraco",
+            "shortName": "Naviraco",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000147",
+            "name": "Nagonha",
+            "shortName": "Nagonha",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000148",
+            "name": "Muthilini",
+            "shortName": "Muthilini",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000149",
+            "name": "Muepelume",
+            "shortName": "Muepelume",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000150",
+            "name": "Muripothana",
+            "shortName": "Muripothana",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000151",
+            "name": "Namucaua",
+            "shortName": "Namucaua",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000152",
+            "name": "Nicolomua",
+            "shortName": "Nicolomua",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000153",
+            "name": "Nphepuni",
+            "shortName": "Nphepuni",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000154",
+            "name": "Naivelo",
+            "shortName": "Naivelo",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000155",
+            "name": "Mutia",
+            "shortName": "Mutia",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000156",
+            "name": "Balcao",
+            "shortName": "Balcao",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000157",
+            "name": "Macuithi",
+            "shortName": "Macuithi",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000158",
+            "name": "Napacala2",
+            "shortName": "Napacala2",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000159",
+            "name": "Nihumana",
+            "shortName": "Nihumana",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000160",
+            "name": "Cecito",
+            "shortName": "Cecito",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000161",
+            "name": "Nathethea",
+            "shortName": "Nathethea",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000162",
+            "name": "Nalama",
+            "shortName": "Nalama",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000163",
+            "name": "Napacala1",
+            "shortName": "Napacala1",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000164",
+            "name": "napari A",
+            "shortName": "napari A",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000165",
+            "name": "napari B",
+            "shortName": "napari B",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000166",
+            "name": "naholoko A",
+            "shortName": "naholoko A",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000167",
+            "name": "naholoko B",
+            "shortName": "naholoko B",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000168",
+            "name": "naholoko C",
+            "shortName": "naholoko C",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000169",
+            "name": "mphivine",
+            "shortName": "mphivine",
+            "parent": {
+                "id": "ZqeiHyiaQa7"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000170",
+            "name": "MUTOLO",
+            "shortName": "MUTOLO",
+            "parent": {
+                "id": "RAP00000088"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "fJbPpRquPc9",
+            "name": "CS Mutolo",
+            "shortName": "CS Mutolo",
+            "parent": {
+                "id": "RAP00000170"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032012",
+            "level": 6
+        },
+        {
+            "id": "RAP00000172",
+            "name": "Mutolo A",
+            "shortName": "Mutolo A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000173",
+            "name": "Mutolo B",
+            "shortName": "Mutolo B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000174",
+            "name": "Mutolo C",
+            "shortName": "Mutolo C",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000175",
+            "name": "Nanyalane A",
+            "shortName": "Nanyalane A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000176",
+            "name": "Nanyalane B",
+            "shortName": "Nanyalane B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000177",
+            "name": "Inthithe A",
+            "shortName": "Inthithe A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000178",
+            "name": "Inthithe B",
+            "shortName": "Inthithe B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000179",
+            "name": "Nassupa A",
+            "shortName": "Nassupa A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000180",
+            "name": "Chalaua A",
+            "shortName": "Chalaua A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000181",
+            "name": "Chalaua B",
+            "shortName": "Chalaua B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000182",
+            "name": "Chalaua C",
+            "shortName": "Chalaua C",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000183",
+            "name": "Vulua A",
+            "shortName": "Vulua A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000184",
+            "name": "Vulua B",
+            "shortName": "Vulua B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000185",
+            "name": "Matxorrone A",
+            "shortName": "Matxorrone A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000186",
+            "name": "Matxorrone B",
+            "shortName": "Matxorrone B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000187",
+            "name": "Matxorrone C",
+            "shortName": "Matxorrone C",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000188",
+            "name": "Naputxa A",
+            "shortName": "Naputxa A",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000189",
+            "name": "Naputxa B",
+            "shortName": "Naputxa B",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000190",
+            "name": "nanylane c",
+            "shortName": "nanylane c",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000191",
+            "name": "nthitxe c",
+            "shortName": "nthitxe c",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000192",
+            "name": "nassupa b",
+            "shortName": "nassupa b",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000193",
+            "name": "mucuna a",
+            "shortName": "mucuna a",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000194",
+            "name": "mucuna b",
+            "shortName": "mucuna b",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000195",
+            "name": "naputxa c",
+            "shortName": "naputxa c",
+            "parent": {
+                "id": "fJbPpRquPc9"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000196",
+            "name": "PHEONE",
+            "shortName": "PHEONE",
+            "parent": {
+                "id": "RAP00000088"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "uH7Cmw8kYJb",
+            "name": "CS Muleheia",
+            "shortName": "CS Muleheia",
+            "parent": {
+                "id": "RAP00000196"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032022",
+            "level": 6
+        },
+        {
+            "id": "RAP00000198",
+            "name": "Gil",
+            "shortName": "Gil",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000199",
+            "name": "Calima",
+            "shortName": "Calima",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000200",
+            "name": "Pheone Sede",
+            "shortName": "Pheone Sede",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000201",
+            "name": "Nathema",
+            "shortName": "Nathema",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000202",
+            "name": "Mucomua",
+            "shortName": "Mucomua",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000203",
+            "name": "Thuco",
+            "shortName": "Thuco",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000204",
+            "name": "Namixoro",
+            "shortName": "Namixoro",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000205",
+            "name": "Nalama Zezito",
+            "shortName": "Nalama Zezito",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000206",
+            "name": "Niheia",
+            "shortName": "Niheia",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000207",
+            "name": "Natete",
+            "shortName": "Natete",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000208",
+            "name": "Namiraua",
+            "shortName": "Namiraua",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000209",
+            "name": "Therene",
+            "shortName": "Therene",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000210",
+            "name": "Maruha",
+            "shortName": "Maruha",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000211",
+            "name": "Amuane",
+            "shortName": "Amuane",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000212",
+            "name": "Bloco 2",
+            "shortName": "Bloco 2",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000213",
+            "name": "Liline",
+            "shortName": "Liline",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000214",
+            "name": "Mpuechacopo",
+            "shortName": "Mpuechacopo",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000215",
+            "name": "Napacala",
+            "shortName": "Napacala",
+            "parent": {
+                "id": "uH7Cmw8kYJb"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000216",
+            "name": "MUTIVAZE",
+            "shortName": "MUTIVAZE",
+            "parent": {
+                "id": "aLI4Nf8bNuF"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "RAP00000217",
+            "name": "MUTIVAZE-SEDE",
+            "shortName": "MUTIVAZE-SEDE",
+            "parent": {
+                "id": "RAP00000216"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "byGajrXfga3",
+            "name": "CS Mutivaze",
+            "shortName": "CS Mutivaze",
+            "parent": {
+                "id": "RAP00000217"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1032011",
+            "level": 6
+        },
+        {
+            "id": "RAP00000219",
+            "name": "Nampataquela",
+            "shortName": "Nampataquela",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000220",
+            "name": "Passagem de Nivel",
+            "shortName": "Passagem de Nivel",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000221",
+            "name": "Miolene",
+            "shortName": "Miolene",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000222",
+            "name": "Chaca A",
+            "shortName": "Chaca A",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000223",
+            "name": "Malate",
+            "shortName": "Malate",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000224",
+            "name": "Mutipa A",
+            "shortName": "Mutipa A",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000225",
+            "name": "Muchirima",
+            "shortName": "Muchirima",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000226",
+            "name": "Niwirianama",
+            "shortName": "Niwirianama",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000227",
+            "name": "Namucona",
+            "shortName": "Namucona",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000228",
+            "name": "Namicopo A",
+            "shortName": "Namicopo A",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000229",
+            "name": "Telamassi A",
+            "shortName": "Telamassi A",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000230",
+            "name": "Nanlepa",
+            "shortName": "Nanlepa",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000231",
+            "name": "Taquinha",
+            "shortName": "Taquinha",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000232",
+            "name": "Henene",
+            "shortName": "Henene",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000233",
+            "name": "Nanvuca",
+            "shortName": "Nanvuca",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000234",
+            "name": "Tanuno",
+            "shortName": "Tanuno",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000235",
+            "name": "Santiago",
+            "shortName": "Santiago",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000236",
+            "name": "Mutipa B",
+            "shortName": "Mutipa B",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000237",
+            "name": "Chaca B",
+            "shortName": "Chaca B",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000238",
+            "name": "Namicopo B",
+            "shortName": "Namicopo B",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000239",
+            "name": "Telamassi B",
+            "shortName": "Telamassi B",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000240",
+            "name": "Telamassi C",
+            "shortName": "Telamassi C",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000241",
+            "name": "NAVEVENE",
+            "shortName": "NAVEVENE",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000242",
+            "name": "MACUNAPANE",
+            "shortName": "MACUNAPANE",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000243",
+            "name": "4 CAMINHOS",
+            "shortName": "4 CAMINHOS",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000244",
+            "name": "IDISSINE",
+            "shortName": "IDISSINE",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000245",
+            "name": "NAMARATA",
+            "shortName": "NAMARATA",
+            "parent": {
+                "id": "byGajrXfga3"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000246",
+            "name": "NACUCA",
+            "shortName": "NACUCA",
+            "parent": {
+                "id": "RAP00000216"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "RAP00000247",
+            "name": "NACUCA",
+            "shortName": "NACUCA",
+            "parent": {
+                "id": "RAP00000246"
+            },
+            "openingDate": "2025-10-05",
+            "code": "CJ3X7dYMEwF",
+            "level": 6
+        },
+        {
+            "id": "RAP00000248",
+            "name": "Nacuca A",
+            "shortName": "Nacuca A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000249",
+            "name": "Nacuca B",
+            "shortName": "Nacuca B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000250",
+            "name": "Namatuco A",
+            "shortName": "Namatuco A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000251",
+            "name": "Namatuco B",
+            "shortName": "Namatuco B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000252",
+            "name": "Trato A",
+            "shortName": "Trato A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000253",
+            "name": "Trato B",
+            "shortName": "Trato B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000254",
+            "name": "Nteamualy A",
+            "shortName": "Nteamualy A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000255",
+            "name": "Chalaua A",
+            "shortName": "Chalaua A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000256",
+            "name": "Chalaua B",
+            "shortName": "Chalaua B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000257",
+            "name": "Pedreira A",
+            "shortName": "Pedreira A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000258",
+            "name": "Mpacane A",
+            "shortName": "Mpacane A",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000259",
+            "name": "Mpancane B",
+            "shortName": "Mpancane B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000260",
+            "name": "Miolene",
+            "shortName": "Miolene",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000261",
+            "name": "50 Casa",
+            "shortName": "50 Casa",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000262",
+            "name": "Napasso",
+            "shortName": "Napasso",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000263",
+            "name": "Trato C",
+            "shortName": "Trato C",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000264",
+            "name": "Nteamualy B",
+            "shortName": "Nteamualy B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000265",
+            "name": "Nteamualy C",
+            "shortName": "Nteamualy C",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000266",
+            "name": "Pedreira B",
+            "shortName": "Pedreira B",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000267",
+            "name": "Pedreira C",
+            "shortName": "Pedreira C",
+            "parent": {
+                "id": "RAP00000247"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000268",
+            "name": "TCHAIANE",
+            "shortName": "TCHAIANE",
+            "parent": {
+                "id": "RAP00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "CJ3X7dYMEwF",
+            "level": 6
+        },
+        {
+            "id": "RAP00000269",
+            "name": "Mutita",
+            "shortName": "Mutita",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000270",
+            "name": "Nathuko",
+            "shortName": "Nathuko",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000271",
+            "name": "Namiconha",
+            "shortName": "Namiconha",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000272",
+            "name": "Nthapuela",
+            "shortName": "Nthapuela",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000273",
+            "name": "Napasso",
+            "shortName": "Napasso",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000274",
+            "name": "Tchaiane sede",
+            "shortName": "Tchaiane sede",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000275",
+            "name": "Nathove",
+            "shortName": "Nathove",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000276",
+            "name": "Niwoma",
+            "shortName": "Niwoma",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000277",
+            "name": "Muachere",
+            "shortName": "Muachere",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000278",
+            "name": "Namiave",
+            "shortName": "Namiave",
+            "parent": {
+                "id": "RAP00000268"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000279",
+            "name": "MUTERUA",
+            "shortName": "MUTERUA",
+            "parent": {
+                "id": "RAP00000216"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "RAP00000280",
+            "name": "MUTIVAZE",
+            "shortName": "MUTIVAZE",
+            "parent": {
+                "id": "RAP00000279"
+            },
+            "openingDate": "2025-10-05",
+            "code": "byGajrXfga3",
+            "level": 6
+        },
+        {
+            "id": "RAP00000281",
+            "name": "ALDINA",
+            "shortName": "ALDINA",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000282",
+            "name": "Mpape",
+            "shortName": "Mpape",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000283",
+            "name": "Napalaca",
+            "shortName": "Napalaca",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000284",
+            "name": "Namaquete",
+            "shortName": "Namaquete",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000285",
+            "name": "Minicua",
+            "shortName": "Minicua",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000286",
+            "name": "Murita",
+            "shortName": "Murita",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "RAP00000287",
+            "name": "Nacahe",
+            "shortName": "Nacahe",
+            "parent": {
+                "id": "RAP00000280"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        }
+    ]
+}

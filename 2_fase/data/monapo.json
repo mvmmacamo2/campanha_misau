@@ -1,0 +1,3422 @@
+[
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Ampapa",
+        "q1PlyfRCfAK": "476",
+        "Rz7oN2rR69P": "95",
+        "KN5DojAtVj7": "264"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Bairro Cimento",
+        "q1PlyfRCfAK": "4028",
+        "Rz7oN2rR69P": "806",
+        "KN5DojAtVj7": "2238"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Topelane A",
+        "q1PlyfRCfAK": "4465",
+        "Rz7oN2rR69P": "893",
+        "KN5DojAtVj7": "2481"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Topelane B",
+        "q1PlyfRCfAK": "4757",
+        "Rz7oN2rR69P": "951",
+        "KN5DojAtVj7": "2643"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Topelane Expansao",
+        "q1PlyfRCfAK": "8170",
+        "Rz7oN2rR69P": "1634",
+        "KN5DojAtVj7": "4539"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "28 de Setembro A",
+        "q1PlyfRCfAK": "4719",
+        "Rz7oN2rR69P": "944",
+        "KN5DojAtVj7": "2622"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "28 de Setembro B",
+        "q1PlyfRCfAK": "3714",
+        "Rz7oN2rR69P": "743",
+        "KN5DojAtVj7": "2063"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "28 setembro Expansao",
+        "q1PlyfRCfAK": "4133",
+        "Rz7oN2rR69P": "827",
+        "KN5DojAtVj7": "2296"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Boa Viagem A",
+        "q1PlyfRCfAK": "3747",
+        "Rz7oN2rR69P": "749",
+        "KN5DojAtVj7": "2082"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Namacozi",
+        "q1PlyfRCfAK": "2207",
+        "Rz7oN2rR69P": "441",
+        "KN5DojAtVj7": "1226"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Moagem",
+        "q1PlyfRCfAK": "5279",
+        "Rz7oN2rR69P": "1056",
+        "KN5DojAtVj7": "2933"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mucaca A",
+        "q1PlyfRCfAK": "4586",
+        "Rz7oN2rR69P": "917",
+        "KN5DojAtVj7": "2548"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mucaca B",
+        "q1PlyfRCfAK": "3235",
+        "Rz7oN2rR69P": "647",
+        "KN5DojAtVj7": "1797"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Micolene",
+        "q1PlyfRCfAK": "7928",
+        "Rz7oN2rR69P": "1586",
+        "KN5DojAtVj7": "4404"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mecutane A",
+        "q1PlyfRCfAK": "4895",
+        "Rz7oN2rR69P": "979",
+        "KN5DojAtVj7": "2719"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mecutane B",
+        "q1PlyfRCfAK": "4219",
+        "Rz7oN2rR69P": "844",
+        "KN5DojAtVj7": "2344"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mecutane C",
+        "q1PlyfRCfAK": "1348",
+        "Rz7oN2rR69P": "270",
+        "KN5DojAtVj7": "749"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Ionae",
+        "q1PlyfRCfAK": "1787",
+        "Rz7oN2rR69P": "357",
+        "KN5DojAtVj7": "993"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Napai",
+        "q1PlyfRCfAK": "1063",
+        "Rz7oN2rR69P": "213",
+        "KN5DojAtVj7": "591"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Napakala A",
+        "q1PlyfRCfAK": "9496",
+        "Rz7oN2rR69P": "1899",
+        "KN5DojAtVj7": "5276"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mitoprine",
+        "q1PlyfRCfAK": "2047",
+        "Rz7oN2rR69P": "409",
+        "KN5DojAtVj7": "1137"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Mulutine",
+        "q1PlyfRCfAK": "3681",
+        "Rz7oN2rR69P": "736",
+        "KN5DojAtVj7": "2045"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Rio Ponte",
+        "q1PlyfRCfAK": "1653",
+        "Rz7oN2rR69P": "331",
+        "KN5DojAtVj7": "918"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Popotio",
+        "q1PlyfRCfAK": "2967",
+        "Rz7oN2rR69P": "593",
+        "KN5DojAtVj7": "1648"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Otati",
+        "q1PlyfRCfAK": "774",
+        "Rz7oN2rR69P": "155",
+        "KN5DojAtVj7": "430"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "py1cEZtl6wI",
+        "unidadeSanitariaName": "CS de Monapo",
+        "aldeia": "Otati",
+        "q1PlyfRCfAK": "95374",
+        "Rz7oN2rR69P": "19075",
+        "KN5DojAtVj7": "52986"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Pedreira",
+        "q1PlyfRCfAK": "2013",
+        "Rz7oN2rR69P": "403",
+        "KN5DojAtVj7": "1118"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Naririe",
+        "q1PlyfRCfAK": "3329",
+        "Rz7oN2rR69P": "666",
+        "KN5DojAtVj7": "1849"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Napalave A",
+        "q1PlyfRCfAK": "1165",
+        "Rz7oN2rR69P": "233",
+        "KN5DojAtVj7": "647"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Napalave B",
+        "q1PlyfRCfAK": "506",
+        "Rz7oN2rR69P": "101",
+        "KN5DojAtVj7": "281"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Namatato",
+        "q1PlyfRCfAK": "1399",
+        "Rz7oN2rR69P": "280",
+        "KN5DojAtVj7": "777"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Nacoropa",
+        "q1PlyfRCfAK": "537",
+        "Rz7oN2rR69P": "107",
+        "KN5DojAtVj7": "298"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Mecuazua A",
+        "q1PlyfRCfAK": "2185",
+        "Rz7oN2rR69P": "437",
+        "KN5DojAtVj7": "1214"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Mecuazua B",
+        "q1PlyfRCfAK": "832",
+        "Rz7oN2rR69P": "166",
+        "KN5DojAtVj7": "462"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Mutrawatane",
+        "q1PlyfRCfAK": "1458",
+        "Rz7oN2rR69P": "292",
+        "KN5DojAtVj7": "810"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Nancruvene",
+        "q1PlyfRCfAK": "25",
+        "Rz7oN2rR69P": "5",
+        "KN5DojAtVj7": "14"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Micolene",
+        "q1PlyfRCfAK": "2047",
+        "Rz7oN2rR69P": "409",
+        "KN5DojAtVj7": "1137"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Micolene B",
+        "q1PlyfRCfAK": "119",
+        "Rz7oN2rR69P": "24",
+        "KN5DojAtVj7": "66"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Antacaze A e B",
+        "q1PlyfRCfAK": "1214",
+        "Rz7oN2rR69P": "243",
+        "KN5DojAtVj7": "674"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Antacaze C e D",
+        "q1PlyfRCfAK": "1023",
+        "Rz7oN2rR69P": "205",
+        "KN5DojAtVj7": "568"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Mangar",
+        "q1PlyfRCfAK": "910",
+        "Rz7oN2rR69P": "182",
+        "KN5DojAtVj7": "506"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Sanhote",
+        "q1PlyfRCfAK": "777",
+        "Rz7oN2rR69P": "155",
+        "KN5DojAtVj7": "432"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Munhunha",
+        "q1PlyfRCfAK": "660",
+        "Rz7oN2rR69P": "132",
+        "KN5DojAtVj7": "367"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Mutawanha",
+        "q1PlyfRCfAK": "1050",
+        "Rz7oN2rR69P": "210",
+        "KN5DojAtVj7": "583"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Muatala Igreja",
+        "q1PlyfRCfAK": "2613",
+        "Rz7oN2rR69P": "523",
+        "KN5DojAtVj7": "1452"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Muatala Escola",
+        "q1PlyfRCfAK": "1300",
+        "Rz7oN2rR69P": "260",
+        "KN5DojAtVj7": "722"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "1o de Maio",
+        "q1PlyfRCfAK": "4890",
+        "Rz7oN2rR69P": "978",
+        "KN5DojAtVj7": "2717"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Nacololo",
+        "q1PlyfRCfAK": "1254",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "697"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Anticuane",
+        "q1PlyfRCfAK": "3206",
+        "Rz7oN2rR69P": "641",
+        "KN5DojAtVj7": "1781"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Murila",
+        "q1PlyfRCfAK": "2555",
+        "Rz7oN2rR69P": "511",
+        "KN5DojAtVj7": "1419"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "B4ke2NbcqxU",
+        "unidadeSanitariaName": "CS de Carapira",
+        "aldeia": "Murila",
+        "q1PlyfRCfAK": "37067",
+        "Rz7oN2rR69P": "7413",
+        "KN5DojAtVj7": "20593"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Malema",
+        "q1PlyfRCfAK": "4380",
+        "Rz7oN2rR69P": "876",
+        "KN5DojAtVj7": "2433"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Sanhote",
+        "q1PlyfRCfAK": "1563",
+        "Rz7oN2rR69P": "313",
+        "KN5DojAtVj7": "868"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Murromone",
+        "q1PlyfRCfAK": "3718",
+        "Rz7oN2rR69P": "744",
+        "KN5DojAtVj7": "2066"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Nagonha",
+        "q1PlyfRCfAK": "1890",
+        "Rz7oN2rR69P": "378",
+        "KN5DojAtVj7": "1050"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Naherengue",
+        "q1PlyfRCfAK": "2919",
+        "Rz7oN2rR69P": "584",
+        "KN5DojAtVj7": "1622"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Nachicuva",
+        "q1PlyfRCfAK": "1910",
+        "Rz7oN2rR69P": "382",
+        "KN5DojAtVj7": "1061"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Nova  Cuamba",
+        "q1PlyfRCfAK": "2733",
+        "Rz7oN2rR69P": "547",
+        "KN5DojAtVj7": "1518"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Jardim",
+        "q1PlyfRCfAK": "4662",
+        "Rz7oN2rR69P": "932",
+        "KN5DojAtVj7": "2590"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Namaluco",
+        "q1PlyfRCfAK": "4573",
+        "Rz7oN2rR69P": "915",
+        "KN5DojAtVj7": "2541"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Naquite",
+        "q1PlyfRCfAK": "1425",
+        "Rz7oN2rR69P": "285",
+        "KN5DojAtVj7": "792"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Anjojone",
+        "q1PlyfRCfAK": "516",
+        "Rz7oN2rR69P": "103",
+        "KN5DojAtVj7": "287"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Mantanha",
+        "q1PlyfRCfAK": "1616",
+        "Rz7oN2rR69P": "323",
+        "KN5DojAtVj7": "898"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Mutoconi",
+        "q1PlyfRCfAK": "1630",
+        "Rz7oN2rR69P": "326",
+        "KN5DojAtVj7": "906"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Namirucuruco",
+        "q1PlyfRCfAK": "1611",
+        "Rz7oN2rR69P": "322",
+        "KN5DojAtVj7": "895"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "cRkt686vcyE",
+        "unidadeSanitariaName": "CS de Monapo Rio",
+        "aldeia": "Namirucuruco",
+        "q1PlyfRCfAK": "35146",
+        "Rz7oN2rR69P": "7029",
+        "KN5DojAtVj7": "19526"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Muripotana",
+        "q1PlyfRCfAK": "3488",
+        "Rz7oN2rR69P": "698",
+        "KN5DojAtVj7": "1938"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nacapa",
+        "q1PlyfRCfAK": "1034",
+        "Rz7oN2rR69P": "207",
+        "KN5DojAtVj7": "574"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nehata",
+        "q1PlyfRCfAK": "997",
+        "Rz7oN2rR69P": "199",
+        "KN5DojAtVj7": "554"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Muralene",
+        "q1PlyfRCfAK": "1622",
+        "Rz7oN2rR69P": "324",
+        "KN5DojAtVj7": "901"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Meria",
+        "q1PlyfRCfAK": "1421",
+        "Rz7oN2rR69P": "284",
+        "KN5DojAtVj7": "789"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Namaita",
+        "q1PlyfRCfAK": "847",
+        "Rz7oN2rR69P": "169",
+        "KN5DojAtVj7": "471"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Micolene A",
+        "q1PlyfRCfAK": "1108",
+        "Rz7oN2rR69P": "222",
+        "KN5DojAtVj7": "616"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Macoza",
+        "q1PlyfRCfAK": "448",
+        "Rz7oN2rR69P": "90",
+        "KN5DojAtVj7": "249"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Namoja",
+        "q1PlyfRCfAK": "1055",
+        "Rz7oN2rR69P": "211",
+        "KN5DojAtVj7": "586"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Vieira",
+        "q1PlyfRCfAK": "567",
+        "Rz7oN2rR69P": "113",
+        "KN5DojAtVj7": "315"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nametil",
+        "q1PlyfRCfAK": "383",
+        "Rz7oN2rR69P": "77",
+        "KN5DojAtVj7": "213"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Rosa",
+        "q1PlyfRCfAK": "544",
+        "Rz7oN2rR69P": "109",
+        "KN5DojAtVj7": "302"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Mulela",
+        "q1PlyfRCfAK": "515",
+        "Rz7oN2rR69P": "103",
+        "KN5DojAtVj7": "286"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nicupa",
+        "q1PlyfRCfAK": "943",
+        "Rz7oN2rR69P": "189",
+        "KN5DojAtVj7": "524"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Namoja",
+        "q1PlyfRCfAK": "1201",
+        "Rz7oN2rR69P": "240",
+        "KN5DojAtVj7": "667"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Muralene",
+        "q1PlyfRCfAK": "2105",
+        "Rz7oN2rR69P": "421",
+        "KN5DojAtVj7": "1169"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Quitica",
+        "q1PlyfRCfAK": "974",
+        "Rz7oN2rR69P": "195",
+        "KN5DojAtVj7": "541"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Sinhote",
+        "q1PlyfRCfAK": "1206",
+        "Rz7oN2rR69P": "241",
+        "KN5DojAtVj7": "670"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nahele",
+        "q1PlyfRCfAK": "1144",
+        "Rz7oN2rR69P": "229",
+        "KN5DojAtVj7": "636"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "z3fWjHl6Qg5",
+        "unidadeSanitariaName": "CS de Muripotana",
+        "aldeia": "Nahele",
+        "q1PlyfRCfAK": "21602",
+        "Rz7oN2rR69P": "4320",
+        "KN5DojAtVj7": "12001"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Pera",
+        "q1PlyfRCfAK": "1469",
+        "Rz7oN2rR69P": "294",
+        "KN5DojAtVj7": "816"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Asnur",
+        "q1PlyfRCfAK": "1634",
+        "Rz7oN2rR69P": "327",
+        "KN5DojAtVj7": "908"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Tapalala",
+        "q1PlyfRCfAK": "1528",
+        "Rz7oN2rR69P": "306",
+        "KN5DojAtVj7": "849"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "25 de Junho",
+        "q1PlyfRCfAK": "987",
+        "Rz7oN2rR69P": "197",
+        "KN5DojAtVj7": "548"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Natoa",
+        "q1PlyfRCfAK": "1120",
+        "Rz7oN2rR69P": "224",
+        "KN5DojAtVj7": "622"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Potiro",
+        "q1PlyfRCfAK": "1860",
+        "Rz7oN2rR69P": "372",
+        "KN5DojAtVj7": "1033"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Nacuca",
+        "q1PlyfRCfAK": "925",
+        "Rz7oN2rR69P": "185",
+        "KN5DojAtVj7": "514"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Mauca",
+        "q1PlyfRCfAK": "1834",
+        "Rz7oN2rR69P": "367",
+        "KN5DojAtVj7": "1019"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Mutaveia",
+        "q1PlyfRCfAK": "1078",
+        "Rz7oN2rR69P": "216",
+        "KN5DojAtVj7": "599"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Neiculo",
+        "q1PlyfRCfAK": "1411",
+        "Rz7oN2rR69P": "282",
+        "KN5DojAtVj7": "784"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Napala sede",
+        "q1PlyfRCfAK": "836",
+        "Rz7oN2rR69P": "167",
+        "KN5DojAtVj7": "464"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Nauauane",
+        "q1PlyfRCfAK": "1202",
+        "Rz7oN2rR69P": "240",
+        "KN5DojAtVj7": "668"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Sapaterone",
+        "q1PlyfRCfAK": "1731",
+        "Rz7oN2rR69P": "346",
+        "KN5DojAtVj7": "962"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Mueri",
+        "q1PlyfRCfAK": "2174",
+        "Rz7oN2rR69P": "435",
+        "KN5DojAtVj7": "1208"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Napila",
+        "q1PlyfRCfAK": "1642",
+        "Rz7oN2rR69P": "328",
+        "KN5DojAtVj7": "912"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Mutrawatane",
+        "q1PlyfRCfAK": "935",
+        "Rz7oN2rR69P": "187",
+        "KN5DojAtVj7": "519"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Muaminia",
+        "q1PlyfRCfAK": "892",
+        "Rz7oN2rR69P": "178",
+        "KN5DojAtVj7": "496"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Area Municipal",
+        "unidadeSanitaria": "A0SSZxR8V5z",
+        "unidadeSanitariaName": "CS de Napala",
+        "aldeia": "Muaminia",
+        "q1PlyfRCfAK": "23258",
+        "Rz7oN2rR69P": "4652",
+        "KN5DojAtVj7": "12921"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Linha Ferea",
+        "q1PlyfRCfAK": "2452",
+        "Rz7oN2rR69P": "490",
+        "KN5DojAtVj7": "1362"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Muhala",
+        "q1PlyfRCfAK": "1934",
+        "Rz7oN2rR69P": "387",
+        "KN5DojAtVj7": "1074"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Metocheria Vila",
+        "q1PlyfRCfAK": "2125",
+        "Rz7oN2rR69P": "425",
+        "KN5DojAtVj7": "1181"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Namirica",
+        "q1PlyfRCfAK": "2013",
+        "Rz7oN2rR69P": "403",
+        "KN5DojAtVj7": "1118"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Muchaleque1",
+        "q1PlyfRCfAK": "2330",
+        "Rz7oN2rR69P": "466",
+        "KN5DojAtVj7": "1294"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Muchaleque2",
+        "q1PlyfRCfAK": "1948",
+        "Rz7oN2rR69P": "390",
+        "KN5DojAtVj7": "1082"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Nacuculo",
+        "q1PlyfRCfAK": "1557",
+        "Rz7oN2rR69P": "311",
+        "KN5DojAtVj7": "865"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Caline 1",
+        "q1PlyfRCfAK": "1756",
+        "Rz7oN2rR69P": "351",
+        "KN5DojAtVj7": "976"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Caline2",
+        "q1PlyfRCfAK": "985",
+        "Rz7oN2rR69P": "197",
+        "KN5DojAtVj7": "547"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Cazerna",
+        "q1PlyfRCfAK": "1278",
+        "Rz7oN2rR69P": "256",
+        "KN5DojAtVj7": "710"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Napothe",
+        "q1PlyfRCfAK": "840",
+        "Rz7oN2rR69P": "168",
+        "KN5DojAtVj7": "467"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "h1kVNe6XYd2",
+        "unidadeSanitariaName": "CS de Metocheria",
+        "aldeia": "Napothe",
+        "q1PlyfRCfAK": "19218",
+        "Rz7oN2rR69P": "3844",
+        "KN5DojAtVj7": "10677"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Terrone",
+        "q1PlyfRCfAK": "2952",
+        "Rz7oN2rR69P": "590",
+        "KN5DojAtVj7": "1640"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Munhavara",
+        "q1PlyfRCfAK": "2141",
+        "Rz7oN2rR69P": "428",
+        "KN5DojAtVj7": "1189"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Jagaia Loja",
+        "q1PlyfRCfAK": "1904",
+        "Rz7oN2rR69P": "381",
+        "KN5DojAtVj7": "1058"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Namachaca",
+        "q1PlyfRCfAK": "2331",
+        "Rz7oN2rR69P": "466",
+        "KN5DojAtVj7": "1295"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Najal",
+        "q1PlyfRCfAK": "3420",
+        "Rz7oN2rR69P": "684",
+        "KN5DojAtVj7": "1900"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Murioze",
+        "q1PlyfRCfAK": "2509",
+        "Rz7oN2rR69P": "502",
+        "KN5DojAtVj7": "1394"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Ampacane",
+        "q1PlyfRCfAK": "1854",
+        "Rz7oN2rR69P": "371",
+        "KN5DojAtVj7": "1030"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Erope",
+        "q1PlyfRCfAK": "1786",
+        "Rz7oN2rR69P": "357",
+        "KN5DojAtVj7": "992"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Jagaia Plantacao",
+        "q1PlyfRCfAK": "2023",
+        "Rz7oN2rR69P": "405",
+        "KN5DojAtVj7": "1124"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Malupanha",
+        "q1PlyfRCfAK": "914",
+        "Rz7oN2rR69P": "183",
+        "KN5DojAtVj7": "508"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "PREaQwBzfNz",
+        "unidadeSanitariaName": "CS de Jagaia",
+        "aldeia": "Malupanha",
+        "q1PlyfRCfAK": "21834",
+        "Rz7oN2rR69P": "4367",
+        "KN5DojAtVj7": "12130"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Natuco",
+        "q1PlyfRCfAK": "1253",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "696"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Beira",
+        "q1PlyfRCfAK": "985",
+        "Rz7oN2rR69P": "197",
+        "KN5DojAtVj7": "547"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Nacoropa",
+        "q1PlyfRCfAK": "2152",
+        "Rz7oN2rR69P": "430",
+        "KN5DojAtVj7": "1196"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Chautte",
+        "q1PlyfRCfAK": "788",
+        "Rz7oN2rR69P": "158",
+        "KN5DojAtVj7": "438"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Naputha A",
+        "q1PlyfRCfAK": "633",
+        "Rz7oN2rR69P": "127",
+        "KN5DojAtVj7": "352"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Naputha B",
+        "q1PlyfRCfAK": "1251",
+        "Rz7oN2rR69P": "250",
+        "KN5DojAtVj7": "695"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Nova Familia",
+        "q1PlyfRCfAK": "911",
+        "Rz7oN2rR69P": "182",
+        "KN5DojAtVj7": "506"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "1Deg de Maio",
+        "q1PlyfRCfAK": "754",
+        "Rz7oN2rR69P": "151",
+        "KN5DojAtVj7": "419"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Casa Branca",
+        "q1PlyfRCfAK": "577",
+        "Rz7oN2rR69P": "115",
+        "KN5DojAtVj7": "321"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Naplupua",
+        "q1PlyfRCfAK": "982",
+        "Rz7oN2rR69P": "196",
+        "KN5DojAtVj7": "546"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Namareco",
+        "q1PlyfRCfAK": "360",
+        "Rz7oN2rR69P": "72",
+        "KN5DojAtVj7": "200"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Munhunha",
+        "q1PlyfRCfAK": "1204",
+        "Rz7oN2rR69P": "241",
+        "KN5DojAtVj7": "669"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Picatane",
+        "q1PlyfRCfAK": "1253",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "696"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Muchope",
+        "q1PlyfRCfAK": "896",
+        "Rz7oN2rR69P": "179",
+        "KN5DojAtVj7": "498"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Namitatari",
+        "q1PlyfRCfAK": "707",
+        "Rz7oN2rR69P": "141",
+        "KN5DojAtVj7": "393"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Muriria",
+        "q1PlyfRCfAK": "487",
+        "Rz7oN2rR69P": "97",
+        "KN5DojAtVj7": "271"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Nacahi",
+        "q1PlyfRCfAK": "1235",
+        "Rz7oN2rR69P": "247",
+        "KN5DojAtVj7": "686"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "7 de casas",
+        "q1PlyfRCfAK": "785",
+        "Rz7oN2rR69P": "157",
+        "KN5DojAtVj7": "436"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Palacio",
+        "q1PlyfRCfAK": "461",
+        "Rz7oN2rR69P": "92",
+        "KN5DojAtVj7": "256"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Cotocuane",
+        "q1PlyfRCfAK": "797",
+        "Rz7oN2rR69P": "159",
+        "KN5DojAtVj7": "443"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Namitaca",
+        "q1PlyfRCfAK": "455",
+        "Rz7oN2rR69P": "91",
+        "KN5DojAtVj7": "253"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Napuri",
+        "q1PlyfRCfAK": "1940",
+        "Rz7oN2rR69P": "388",
+        "KN5DojAtVj7": "1078"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Nacololo",
+        "unidadeSanitaria": "mYIUzjR6gy2",
+        "unidadeSanitariaName": "CS de Meserepane",
+        "aldeia": "Napuri",
+        "q1PlyfRCfAK": "20866",
+        "Rz7oN2rR69P": "4173",
+        "KN5DojAtVj7": "11592"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Mucujua sede",
+        "q1PlyfRCfAK": "4215",
+        "Rz7oN2rR69P": "843",
+        "KN5DojAtVj7": "2342"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Riva  Riva",
+        "q1PlyfRCfAK": "1436",
+        "Rz7oN2rR69P": "287",
+        "KN5DojAtVj7": "798"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Muezia",
+        "q1PlyfRCfAK": "977",
+        "Rz7oN2rR69P": "195",
+        "KN5DojAtVj7": "543"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Patanu",
+        "q1PlyfRCfAK": "823",
+        "Rz7oN2rR69P": "165",
+        "KN5DojAtVj7": "457"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Havela",
+        "q1PlyfRCfAK": "592",
+        "Rz7oN2rR69P": "118",
+        "KN5DojAtVj7": "329"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Muleveleve",
+        "q1PlyfRCfAK": "3681",
+        "Rz7oN2rR69P": "736",
+        "KN5DojAtVj7": "2045"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Mutomonho",
+        "q1PlyfRCfAK": "1749",
+        "Rz7oN2rR69P": "350",
+        "KN5DojAtVj7": "972"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Namaquete",
+        "q1PlyfRCfAK": "1063",
+        "Rz7oN2rR69P": "213",
+        "KN5DojAtVj7": "591"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Canacue",
+        "q1PlyfRCfAK": "1217",
+        "Rz7oN2rR69P": "243",
+        "KN5DojAtVj7": "676"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Namacula",
+        "q1PlyfRCfAK": "1053",
+        "Rz7oN2rR69P": "211",
+        "KN5DojAtVj7": "585"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Navil",
+        "q1PlyfRCfAK": "695",
+        "Rz7oN2rR69P": "139",
+        "KN5DojAtVj7": "386"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Namirupa",
+        "q1PlyfRCfAK": "408",
+        "Rz7oN2rR69P": "82",
+        "KN5DojAtVj7": "227"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Ciapra",
+        "q1PlyfRCfAK": "874",
+        "Rz7oN2rR69P": "175",
+        "KN5DojAtVj7": "486"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Patacue",
+        "q1PlyfRCfAK": "1259",
+        "Rz7oN2rR69P": "252",
+        "KN5DojAtVj7": "699"
+    },
+    {
+        "posto": "Monapo Sede",
+        "localidade": "Mucujua",
+        "unidadeSanitaria": "HDtCGsErBiG",
+        "unidadeSanitariaName": "CS de Mucujua",
+        "aldeia": "Patacue",
+        "q1PlyfRCfAK": "20042",
+        "Rz7oN2rR69P": "4008",
+        "KN5DojAtVj7": "11134"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMIRIO",
+        "q1PlyfRCfAK": "3254",
+        "Rz7oN2rR69P": "651",
+        "KN5DojAtVj7": "1808"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MICAJUNE",
+        "q1PlyfRCfAK": "1175",
+        "Rz7oN2rR69P": "235",
+        "KN5DojAtVj7": "653"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MURITILANE",
+        "q1PlyfRCfAK": "1043",
+        "Rz7oN2rR69P": "209",
+        "KN5DojAtVj7": "579"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "PHACONE",
+        "q1PlyfRCfAK": "1041",
+        "Rz7oN2rR69P": "208",
+        "KN5DojAtVj7": "578"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMIRO NOVO",
+        "q1PlyfRCfAK": "1479",
+        "Rz7oN2rR69P": "296",
+        "KN5DojAtVj7": "822"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "WILLIAM FILIPE",
+        "q1PlyfRCfAK": "2878",
+        "Rz7oN2rR69P": "576",
+        "KN5DojAtVj7": "1599"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMPILI",
+        "q1PlyfRCfAK": "1055",
+        "Rz7oN2rR69P": "211",
+        "KN5DojAtVj7": "586"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MUTHIAPUA",
+        "q1PlyfRCfAK": "911",
+        "Rz7oN2rR69P": "182",
+        "KN5DojAtVj7": "506"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MUTHIAPUA SEDE",
+        "q1PlyfRCfAK": "1783",
+        "Rz7oN2rR69P": "357",
+        "KN5DojAtVj7": "991"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NIHEQUEHI",
+        "q1PlyfRCfAK": "1146",
+        "Rz7oN2rR69P": "229",
+        "KN5DojAtVj7": "637"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMUATA",
+        "q1PlyfRCfAK": "545",
+        "Rz7oN2rR69P": "109",
+        "KN5DojAtVj7": "303"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "PHAPANE",
+        "q1PlyfRCfAK": "675",
+        "Rz7oN2rR69P": "135",
+        "KN5DojAtVj7": "375"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MANCANE",
+        "q1PlyfRCfAK": "783",
+        "Rz7oN2rR69P": "157",
+        "KN5DojAtVj7": "435"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "HOLOKO",
+        "q1PlyfRCfAK": "1114",
+        "Rz7oN2rR69P": "223",
+        "KN5DojAtVj7": "619"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MARRECO",
+        "q1PlyfRCfAK": "758",
+        "Rz7oN2rR69P": "152",
+        "KN5DojAtVj7": "421"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "TEQUELA",
+        "q1PlyfRCfAK": "1334",
+        "Rz7oN2rR69P": "267",
+        "KN5DojAtVj7": "741"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NIVIRIA",
+        "q1PlyfRCfAK": "1457",
+        "Rz7oN2rR69P": "291",
+        "KN5DojAtVj7": "809"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "ITOCULOsede",
+        "q1PlyfRCfAK": "957",
+        "Rz7oN2rR69P": "191",
+        "KN5DojAtVj7": "532"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "SANHOTE A",
+        "q1PlyfRCfAK": "1029",
+        "Rz7oN2rR69P": "206",
+        "KN5DojAtVj7": "572"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "SANHOTE B",
+        "q1PlyfRCfAK": "958",
+        "Rz7oN2rR69P": "192",
+        "KN5DojAtVj7": "532"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "TALALANE",
+        "q1PlyfRCfAK": "865",
+        "Rz7oN2rR69P": "173",
+        "KN5DojAtVj7": "481"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "TALALANE Rio",
+        "q1PlyfRCfAK": "1520",
+        "Rz7oN2rR69P": "304",
+        "KN5DojAtVj7": "844"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NIVAHACA",
+        "q1PlyfRCfAK": "1100",
+        "Rz7oN2rR69P": "220",
+        "KN5DojAtVj7": "611"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMACA",
+        "q1PlyfRCfAK": "965",
+        "Rz7oN2rR69P": "193",
+        "KN5DojAtVj7": "536"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NAMALIMA",
+        "q1PlyfRCfAK": "980",
+        "Rz7oN2rR69P": "196",
+        "KN5DojAtVj7": "544"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "NATARE",
+        "q1PlyfRCfAK": "1237",
+        "Rz7oN2rR69P": "247",
+        "KN5DojAtVj7": "687"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MULHAUWE",
+        "q1PlyfRCfAK": "759",
+        "Rz7oN2rR69P": "152",
+        "KN5DojAtVj7": "422"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "qFPtM7hXGal",
+        "unidadeSanitariaName": "CS de Itocculo",
+        "aldeia": "MULHAUWE",
+        "q1PlyfRCfAK": "32801",
+        "Rz7oN2rR69P": "6560",
+        "KN5DojAtVj7": "18223"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Ramiane",
+        "q1PlyfRCfAK": "5186",
+        "Rz7oN2rR69P": "1037",
+        "KN5DojAtVj7": "2881"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "25 de Setembro",
+        "q1PlyfRCfAK": "2680",
+        "Rz7oN2rR69P": "536",
+        "KN5DojAtVj7": "1489"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Nampiza",
+        "q1PlyfRCfAK": "2067",
+        "Rz7oN2rR69P": "413",
+        "KN5DojAtVj7": "1148"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Muelege",
+        "q1PlyfRCfAK": "2690",
+        "Rz7oN2rR69P": "538",
+        "KN5DojAtVj7": "1494"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Nicane",
+        "q1PlyfRCfAK": "1568",
+        "Rz7oN2rR69P": "314",
+        "KN5DojAtVj7": "871"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Marrene",
+        "q1PlyfRCfAK": "2850",
+        "Rz7oN2rR69P": "570",
+        "KN5DojAtVj7": "1583"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Naworo",
+        "q1PlyfRCfAK": "1620",
+        "Rz7oN2rR69P": "324",
+        "KN5DojAtVj7": "900"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Pajo",
+        "q1PlyfRCfAK": "3668",
+        "Rz7oN2rR69P": "734",
+        "KN5DojAtVj7": "2038"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "3 de Fevereiro",
+        "q1PlyfRCfAK": "1524",
+        "Rz7oN2rR69P": "305",
+        "KN5DojAtVj7": "847"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Namina",
+        "q1PlyfRCfAK": "1201",
+        "Rz7oN2rR69P": "240",
+        "KN5DojAtVj7": "667"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Mucopo",
+        "q1PlyfRCfAK": "1125",
+        "Rz7oN2rR69P": "225",
+        "KN5DojAtVj7": "625"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Ed Mondlane",
+        "q1PlyfRCfAK": "1366",
+        "Rz7oN2rR69P": "273",
+        "KN5DojAtVj7": "759"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Macupe",
+        "q1PlyfRCfAK": "1154",
+        "Rz7oN2rR69P": "231",
+        "KN5DojAtVj7": "641"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Nivanaca",
+        "q1PlyfRCfAK": "1551",
+        "Rz7oN2rR69P": "310",
+        "KN5DojAtVj7": "862"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Quinambone",
+        "q1PlyfRCfAK": "1180",
+        "Rz7oN2rR69P": "236",
+        "KN5DojAtVj7": "656"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Vida  Nova",
+        "q1PlyfRCfAK": "1237",
+        "Rz7oN2rR69P": "247",
+        "KN5DojAtVj7": "687"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Itoculo",
+        "unidadeSanitaria": "jG8tvky1KEh",
+        "unidadeSanitariaName": "CS de Ramiane",
+        "aldeia": "Vida  Nova",
+        "q1PlyfRCfAK": "32667",
+        "Rz7oN2rR69P": "6533",
+        "KN5DojAtVj7": "18148"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "1o de Maio",
+        "q1PlyfRCfAK": "2314",
+        "Rz7oN2rR69P": "463",
+        "KN5DojAtVj7": "1286"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Muapatia",
+        "q1PlyfRCfAK": "1975",
+        "Rz7oN2rR69P": "395",
+        "KN5DojAtVj7": "1097"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Zacazacane",
+        "q1PlyfRCfAK": "1976",
+        "Rz7oN2rR69P": "395",
+        "KN5DojAtVj7": "1098"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Murrarangene",
+        "q1PlyfRCfAK": "2634",
+        "Rz7oN2rR69P": "527",
+        "KN5DojAtVj7": "1463"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Reno",
+        "q1PlyfRCfAK": "1687",
+        "Rz7oN2rR69P": "337",
+        "KN5DojAtVj7": "937"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Thamela",
+        "q1PlyfRCfAK": "995",
+        "Rz7oN2rR69P": "199",
+        "KN5DojAtVj7": "553"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Micolene",
+        "q1PlyfRCfAK": "2454",
+        "Rz7oN2rR69P": "491",
+        "KN5DojAtVj7": "1363"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Vida  Nova",
+        "q1PlyfRCfAK": "2447",
+        "Rz7oN2rR69P": "489",
+        "KN5DojAtVj7": "1359"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Muhula",
+        "q1PlyfRCfAK": "1475",
+        "Rz7oN2rR69P": "295",
+        "KN5DojAtVj7": "819"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Gipui",
+        "q1PlyfRCfAK": "954",
+        "Rz7oN2rR69P": "191",
+        "KN5DojAtVj7": "530"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Ofensiva",
+        "q1PlyfRCfAK": "869",
+        "Rz7oN2rR69P": "174",
+        "KN5DojAtVj7": "483"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Namituco",
+        "q1PlyfRCfAK": "2476",
+        "Rz7oN2rR69P": "495",
+        "KN5DojAtVj7": "1376"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Jagaia",
+        "q1PlyfRCfAK": "776",
+        "Rz7oN2rR69P": "155",
+        "KN5DojAtVj7": "431"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Namialo",
+        "q1PlyfRCfAK": "708",
+        "Rz7oN2rR69P": "142",
+        "KN5DojAtVj7": "393"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Muhiquiniquine",
+        "q1PlyfRCfAK": "1772",
+        "Rz7oN2rR69P": "354",
+        "KN5DojAtVj7": "984"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Namacopa",
+        "q1PlyfRCfAK": "2070",
+        "Rz7oN2rR69P": "414",
+        "KN5DojAtVj7": "1150"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Napala",
+        "q1PlyfRCfAK": "581",
+        "Rz7oN2rR69P": "116",
+        "KN5DojAtVj7": "323"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Nahipa",
+        "q1PlyfRCfAK": "1628",
+        "Rz7oN2rR69P": "326",
+        "KN5DojAtVj7": "904"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Napepele",
+        "q1PlyfRCfAK": "789",
+        "Rz7oN2rR69P": "158",
+        "KN5DojAtVj7": "438"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Tura",
+        "q1PlyfRCfAK": "1109",
+        "Rz7oN2rR69P": "222",
+        "KN5DojAtVj7": "616"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Nacurage",
+        "q1PlyfRCfAK": "643",
+        "Rz7oN2rR69P": "129",
+        "KN5DojAtVj7": "357"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Murruto",
+        "unidadeSanitaria": "CeUz5tz4G1f",
+        "unidadeSanitariaName": "CS de Murruto",
+        "aldeia": "Nacurage",
+        "q1PlyfRCfAK": "32332",
+        "Rz7oN2rR69P": "6466",
+        "KN5DojAtVj7": "17962"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Namuhache",
+        "q1PlyfRCfAK": "954",
+        "Rz7oN2rR69P": "191",
+        "KN5DojAtVj7": "530"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Mavule",
+        "q1PlyfRCfAK": "1352",
+        "Rz7oN2rR69P": "270",
+        "KN5DojAtVj7": "751"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Nacololo",
+        "q1PlyfRCfAK": "1719",
+        "Rz7oN2rR69P": "344",
+        "KN5DojAtVj7": "955"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Marerene",
+        "q1PlyfRCfAK": "1538",
+        "Rz7oN2rR69P": "308",
+        "KN5DojAtVj7": "854"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Mulane",
+        "q1PlyfRCfAK": "742",
+        "Rz7oN2rR69P": "148",
+        "KN5DojAtVj7": "412"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Namatite",
+        "q1PlyfRCfAK": "795",
+        "Rz7oN2rR69P": "159",
+        "KN5DojAtVj7": "442"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Mepira",
+        "q1PlyfRCfAK": "1536",
+        "Rz7oN2rR69P": "307",
+        "KN5DojAtVj7": "853"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Nizae",
+        "q1PlyfRCfAK": "592",
+        "Rz7oN2rR69P": "118",
+        "KN5DojAtVj7": "329"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Rupuzine",
+        "q1PlyfRCfAK": "2684",
+        "Rz7oN2rR69P": "537",
+        "KN5DojAtVj7": "1491"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Namirama",
+        "q1PlyfRCfAK": "964",
+        "Rz7oN2rR69P": "193",
+        "KN5DojAtVj7": "536"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Napalaca",
+        "q1PlyfRCfAK": "1106",
+        "Rz7oN2rR69P": "221",
+        "KN5DojAtVj7": "614"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Armazem A",
+        "q1PlyfRCfAK": "657",
+        "Rz7oN2rR69P": "131",
+        "KN5DojAtVj7": "365"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Armazem B",
+        "q1PlyfRCfAK": "578",
+        "Rz7oN2rR69P": "116",
+        "KN5DojAtVj7": "321"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Hatawe",
+        "q1PlyfRCfAK": "1253",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "696"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Muthequerequeni",
+        "q1PlyfRCfAK": "596",
+        "Rz7oN2rR69P": "119",
+        "KN5DojAtVj7": "331"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Itacone",
+        "q1PlyfRCfAK": "454",
+        "Rz7oN2rR69P": "91",
+        "KN5DojAtVj7": "252"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Ilocone",
+        "q1PlyfRCfAK": "895",
+        "Rz7oN2rR69P": "179",
+        "KN5DojAtVj7": "497"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Namicopo",
+        "q1PlyfRCfAK": "485",
+        "Rz7oN2rR69P": "97",
+        "KN5DojAtVj7": "269"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Murucurucune",
+        "q1PlyfRCfAK": "1607",
+        "Rz7oN2rR69P": "321",
+        "KN5DojAtVj7": "893"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Nayopa",
+        "q1PlyfRCfAK": "892",
+        "Rz7oN2rR69P": "178",
+        "KN5DojAtVj7": "496"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Namicopue",
+        "q1PlyfRCfAK": "1548",
+        "Rz7oN2rR69P": "310",
+        "KN5DojAtVj7": "860"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Mariri",
+        "q1PlyfRCfAK": "447",
+        "Rz7oN2rR69P": "89",
+        "KN5DojAtVj7": "248"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Munta",
+        "q1PlyfRCfAK": "523",
+        "Rz7oN2rR69P": "105",
+        "KN5DojAtVj7": "291"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Natuto",
+        "q1PlyfRCfAK": "661",
+        "Rz7oN2rR69P": "132",
+        "KN5DojAtVj7": "367"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Napalaca1",
+        "q1PlyfRCfAK": "1343",
+        "Rz7oN2rR69P": "269",
+        "KN5DojAtVj7": "746"
+    },
+    {
+        "posto": "Itoculo",
+        "localidade": "Chihiri",
+        "unidadeSanitaria": "k9xzMmwjXdT",
+        "unidadeSanitariaName": "CS de Chihiri",
+        "aldeia": "Napalaca1",
+        "q1PlyfRCfAK": "25921",
+        "Rz7oN2rR69P": "5184",
+        "KN5DojAtVj7": "14401"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Celula",
+        "q1PlyfRCfAK": "912",
+        "Rz7oN2rR69P": "182",
+        "KN5DojAtVj7": "507"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Metalela",
+        "q1PlyfRCfAK": "2140",
+        "Rz7oN2rR69P": "428",
+        "KN5DojAtVj7": "1189"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Macassela",
+        "q1PlyfRCfAK": "1410",
+        "Rz7oN2rR69P": "282",
+        "KN5DojAtVj7": "783"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mejamua",
+        "q1PlyfRCfAK": "2293",
+        "Rz7oN2rR69P": "459",
+        "KN5DojAtVj7": "1274"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Metarua",
+        "q1PlyfRCfAK": "3350",
+        "Rz7oN2rR69P": "670",
+        "KN5DojAtVj7": "1861"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Triangulo",
+        "q1PlyfRCfAK": "1250",
+        "Rz7oN2rR69P": "250",
+        "KN5DojAtVj7": "694"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mepera",
+        "q1PlyfRCfAK": "3027",
+        "Rz7oN2rR69P": "605",
+        "KN5DojAtVj7": "1682"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Napila",
+        "q1PlyfRCfAK": "1388",
+        "Rz7oN2rR69P": "278",
+        "KN5DojAtVj7": "771"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Chequeche",
+        "q1PlyfRCfAK": "1914",
+        "Rz7oN2rR69P": "383",
+        "KN5DojAtVj7": "1063"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mulolo",
+        "q1PlyfRCfAK": "4333",
+        "Rz7oN2rR69P": "867",
+        "KN5DojAtVj7": "2407"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Ntonhane",
+        "q1PlyfRCfAK": "1459",
+        "Rz7oN2rR69P": "292",
+        "KN5DojAtVj7": "811"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Netia Regulo",
+        "q1PlyfRCfAK": "5634",
+        "Rz7oN2rR69P": "1127",
+        "KN5DojAtVj7": "3130"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Tutua",
+        "q1PlyfRCfAK": "1438",
+        "Rz7oN2rR69P": "288",
+        "KN5DojAtVj7": "799"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Naholoco",
+        "q1PlyfRCfAK": "898",
+        "Rz7oN2rR69P": "180",
+        "KN5DojAtVj7": "499"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mutiline",
+        "q1PlyfRCfAK": "2022",
+        "Rz7oN2rR69P": "404",
+        "KN5DojAtVj7": "1123"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Inveveve",
+        "q1PlyfRCfAK": "1452",
+        "Rz7oN2rR69P": "290",
+        "KN5DojAtVj7": "807"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Bairro A",
+        "q1PlyfRCfAK": "2853",
+        "Rz7oN2rR69P": "571",
+        "KN5DojAtVj7": "1585"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Bairro B",
+        "q1PlyfRCfAK": "3187",
+        "Rz7oN2rR69P": "637",
+        "KN5DojAtVj7": "1771"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Bairro C",
+        "q1PlyfRCfAK": "2712",
+        "Rz7oN2rR69P": "542",
+        "KN5DojAtVj7": "1507"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Bairro D",
+        "q1PlyfRCfAK": "1593",
+        "Rz7oN2rR69P": "319",
+        "KN5DojAtVj7": "885"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Bairro Novo",
+        "q1PlyfRCfAK": "1120",
+        "Rz7oN2rR69P": "224",
+        "KN5DojAtVj7": "622"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Namunhomane",
+        "q1PlyfRCfAK": "2425",
+        "Rz7oN2rR69P": "485",
+        "KN5DojAtVj7": "1347"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Napai",
+        "q1PlyfRCfAK": "1256",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "698"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mulapane",
+        "q1PlyfRCfAK": "3741",
+        "Rz7oN2rR69P": "748",
+        "KN5DojAtVj7": "2078"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Netia Sede",
+        "unidadeSanitaria": "BIQPm4NrRUO",
+        "unidadeSanitariaName": "CS de Netia",
+        "aldeia": "Mulapane",
+        "q1PlyfRCfAK": "53807",
+        "Rz7oN2rR69P": "10761",
+        "KN5DojAtVj7": "29893"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Naculue sede",
+        "q1PlyfRCfAK": "3256",
+        "Rz7oN2rR69P": "651",
+        "KN5DojAtVj7": "1809"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Namicona",
+        "q1PlyfRCfAK": "2404",
+        "Rz7oN2rR69P": "481",
+        "KN5DojAtVj7": "1336"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Meta",
+        "q1PlyfRCfAK": "1985",
+        "Rz7oN2rR69P": "397",
+        "KN5DojAtVj7": "1103"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Pita A",
+        "q1PlyfRCfAK": "977",
+        "Rz7oN2rR69P": "195",
+        "KN5DojAtVj7": "543"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Pita B",
+        "q1PlyfRCfAK": "1842",
+        "Rz7oN2rR69P": "368",
+        "KN5DojAtVj7": "1023"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Pita C",
+        "q1PlyfRCfAK": "1668",
+        "Rz7oN2rR69P": "334",
+        "KN5DojAtVj7": "927"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Mucuvele",
+        "q1PlyfRCfAK": "2971",
+        "Rz7oN2rR69P": "594",
+        "KN5DojAtVj7": "1651"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Mecomua",
+        "q1PlyfRCfAK": "1047",
+        "Rz7oN2rR69P": "209",
+        "KN5DojAtVj7": "582"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "1o de Maio  Perere",
+        "q1PlyfRCfAK": "2395",
+        "Rz7oN2rR69P": "479",
+        "KN5DojAtVj7": "1331"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Namaquethe",
+        "q1PlyfRCfAK": "1254",
+        "Rz7oN2rR69P": "251",
+        "KN5DojAtVj7": "697"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Nlovo",
+        "q1PlyfRCfAK": "1058",
+        "Rz7oN2rR69P": "212",
+        "KN5DojAtVj7": "588"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Cahiva",
+        "q1PlyfRCfAK": "1980",
+        "Rz7oN2rR69P": "396",
+        "KN5DojAtVj7": "1100"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Nacoco",
+        "q1PlyfRCfAK": "2744",
+        "Rz7oN2rR69P": "549",
+        "KN5DojAtVj7": "1524"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Namanapir",
+        "q1PlyfRCfAK": "1966",
+        "Rz7oN2rR69P": "393",
+        "KN5DojAtVj7": "1092"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Namageco",
+        "q1PlyfRCfAK": "942",
+        "Rz7oN2rR69P": "188",
+        "KN5DojAtVj7": "523"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Manhapua",
+        "q1PlyfRCfAK": "2504",
+        "Rz7oN2rR69P": "501",
+        "KN5DojAtVj7": "1391"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Muthepue",
+        "q1PlyfRCfAK": "1064",
+        "Rz7oN2rR69P": "213",
+        "KN5DojAtVj7": "591"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Cotho",
+        "q1PlyfRCfAK": "2026",
+        "Rz7oN2rR69P": "405",
+        "KN5DojAtVj7": "1126"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "7 de Abril",
+        "q1PlyfRCfAK": "820",
+        "Rz7oN2rR69P": "164",
+        "KN5DojAtVj7": "456"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Munlelia",
+        "q1PlyfRCfAK": "2143",
+        "Rz7oN2rR69P": "429",
+        "KN5DojAtVj7": "1191"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Muthela",
+        "q1PlyfRCfAK": "1890",
+        "Rz7oN2rR69P": "378",
+        "KN5DojAtVj7": "1050"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Naclue",
+        "unidadeSanitaria": "sCTVmxLU0LP",
+        "unidadeSanitariaName": "CS de Mecuco",
+        "aldeia": "Muthela",
+        "q1PlyfRCfAK": "38936",
+        "Rz7oN2rR69P": "7787",
+        "KN5DojAtVj7": "21631"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Irripele",
+        "q1PlyfRCfAK": "2130",
+        "Rz7oN2rR69P": "426",
+        "KN5DojAtVj7": "1183"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Moneia",
+        "q1PlyfRCfAK": "2325",
+        "Rz7oN2rR69P": "465",
+        "KN5DojAtVj7": "1292"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Marrocane",
+        "q1PlyfRCfAK": "3562",
+        "Rz7oN2rR69P": "712",
+        "KN5DojAtVj7": "1979"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Nagonha",
+        "q1PlyfRCfAK": "2543",
+        "Rz7oN2rR69P": "509",
+        "KN5DojAtVj7": "1413"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Nicoa",
+        "q1PlyfRCfAK": "1458",
+        "Rz7oN2rR69P": "292",
+        "KN5DojAtVj7": "810"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mpitocuir",
+        "q1PlyfRCfAK": "2197",
+        "Rz7oN2rR69P": "439",
+        "KN5DojAtVj7": "1221"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mademo B",
+        "q1PlyfRCfAK": "2177",
+        "Rz7oN2rR69P": "435",
+        "KN5DojAtVj7": "1209"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Morreno",
+        "q1PlyfRCfAK": "1859",
+        "Rz7oN2rR69P": "372",
+        "KN5DojAtVj7": "1033"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Caviria",
+        "q1PlyfRCfAK": "2554",
+        "Rz7oN2rR69P": "511",
+        "KN5DojAtVj7": "1419"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mademo A",
+        "q1PlyfRCfAK": "1894",
+        "Rz7oN2rR69P": "379",
+        "KN5DojAtVj7": "1052"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mpatha",
+        "q1PlyfRCfAK": "1226",
+        "Rz7oN2rR69P": "245",
+        "KN5DojAtVj7": "681"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Natete A",
+        "q1PlyfRCfAK": "1584",
+        "Rz7oN2rR69P": "317",
+        "KN5DojAtVj7": "880"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Natete B",
+        "q1PlyfRCfAK": "3256",
+        "Rz7oN2rR69P": "651",
+        "KN5DojAtVj7": "1809"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mpuato",
+        "q1PlyfRCfAK": "1534",
+        "Rz7oN2rR69P": "307",
+        "KN5DojAtVj7": "852"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Mugica",
+        "q1PlyfRCfAK": "1217",
+        "Rz7oN2rR69P": "243",
+        "KN5DojAtVj7": "676"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Nampaua",
+        "q1PlyfRCfAK": "3021",
+        "Rz7oN2rR69P": "604",
+        "KN5DojAtVj7": "1678"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Motoa",
+        "q1PlyfRCfAK": "3012",
+        "Rz7oN2rR69P": "602",
+        "KN5DojAtVj7": "1673"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Cajual",
+        "q1PlyfRCfAK": "2365",
+        "Rz7oN2rR69P": "473",
+        "KN5DojAtVj7": "1314"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Nacololo 2",
+        "q1PlyfRCfAK": "2487",
+        "Rz7oN2rR69P": "497",
+        "KN5DojAtVj7": "1382"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Murapaniua",
+        "q1PlyfRCfAK": "3119",
+        "Rz7oN2rR69P": "624",
+        "KN5DojAtVj7": "1733"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "NIxI3Pvsuxm",
+        "unidadeSanitariaName": "CS de Natete",
+        "aldeia": "Murapaniua",
+        "q1PlyfRCfAK": "45520",
+        "Rz7oN2rR69P": "9104",
+        "KN5DojAtVj7": "25289"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Nametho",
+        "q1PlyfRCfAK": "5362",
+        "Rz7oN2rR69P": "1072",
+        "KN5DojAtVj7": "2979"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Niwitha",
+        "q1PlyfRCfAK": "1845",
+        "Rz7oN2rR69P": "369",
+        "KN5DojAtVj7": "1025"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Muapala",
+        "q1PlyfRCfAK": "2037",
+        "Rz7oN2rR69P": "407",
+        "KN5DojAtVj7": "1132"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Napuia",
+        "q1PlyfRCfAK": "961",
+        "Rz7oN2rR69P": "192",
+        "KN5DojAtVj7": "534"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Roroge",
+        "q1PlyfRCfAK": "1596",
+        "Rz7oN2rR69P": "319",
+        "KN5DojAtVj7": "887"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Cotela",
+        "q1PlyfRCfAK": "1354",
+        "Rz7oN2rR69P": "271",
+        "KN5DojAtVj7": "752"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Nhauela",
+        "q1PlyfRCfAK": "986",
+        "Rz7oN2rR69P": "197",
+        "KN5DojAtVj7": "548"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Nahucula",
+        "q1PlyfRCfAK": "2839",
+        "Rz7oN2rR69P": "568",
+        "KN5DojAtVj7": "1577"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Therene",
+        "q1PlyfRCfAK": "685",
+        "Rz7oN2rR69P": "137",
+        "KN5DojAtVj7": "381"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Muatuca sede",
+        "q1PlyfRCfAK": "1202",
+        "Rz7oN2rR69P": "240",
+        "KN5DojAtVj7": "668"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Mulimone",
+        "q1PlyfRCfAK": "2625",
+        "Rz7oN2rR69P": "525",
+        "KN5DojAtVj7": "1458"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Namachilo",
+        "q1PlyfRCfAK": "1439",
+        "Rz7oN2rR69P": "288",
+        "KN5DojAtVj7": "799"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Nacoma",
+        "q1PlyfRCfAK": "1357",
+        "Rz7oN2rR69P": "271",
+        "KN5DojAtVj7": "754"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Namonhomane",
+        "q1PlyfRCfAK": "758",
+        "Rz7oN2rR69P": "152",
+        "KN5DojAtVj7": "421"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Npiripiri",
+        "q1PlyfRCfAK": "1549",
+        "Rz7oN2rR69P": "310",
+        "KN5DojAtVj7": "861"
+    },
+    {
+        "posto": "Netia",
+        "localidade": "Muatuca",
+        "unidadeSanitaria": "OXMgRcc3tfL",
+        "unidadeSanitariaName": "CS de Muatuca",
+        "aldeia": "Npiripiri",
+        "q1PlyfRCfAK": "26595",
+        "Rz7oN2rR69P": "5319",
+        "KN5DojAtVj7": "14775"
+    }
+]

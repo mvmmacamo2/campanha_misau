@@ -1,0 +1,3540 @@
+{
+    "organisationUnits": [
+        {
+            "id": "posto000001",
+            "name": "Namapa",
+            "shortName": "Namapa",
+            "parent": null,
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "loc00000001",
+            "name": "Namapa Sede",
+            "shortName": "Namapa Sede",
+            "parent": {
+                "id": "posto000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000001",
+            "name": "HD Namapa",
+            "shortName": "HD Namapa",
+            "parent": {
+                "id": "loc00000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00001",
+            "name": "Mualangonha",
+            "shortName": "Mualangonha",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00002",
+            "name": "Cimento",
+            "shortName": "Cimento",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00003",
+            "name": "Chuvar",
+            "shortName": "Chuvar",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00004",
+            "name": "Nanhotho",
+            "shortName": "Nanhotho",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00005",
+            "name": "Mucuegera",
+            "shortName": "Mucuegera",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00006",
+            "name": "Nakhoro",
+            "shortName": "Nakhoro",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00007",
+            "name": "Muanona III",
+            "shortName": "Muanona III",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00008",
+            "name": "Ponte Lurio",
+            "shortName": "Ponte Lurio",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00009",
+            "name": "Central lurio",
+            "shortName": "Central lurio",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00010",
+            "name": "Retiro",
+            "shortName": "Retiro",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00011",
+            "name": "Namitil",
+            "shortName": "Namitil",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00012",
+            "name": "Fabrica",
+            "shortName": "Fabrica",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00013",
+            "name": "Metangura",
+            "shortName": "Metangura",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00014",
+            "name": "Nacucha",
+            "shortName": "Nacucha",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00015",
+            "name": "Nequeza",
+            "shortName": "Nequeza",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00016",
+            "name": "Munhacucu",
+            "shortName": "Munhacucu",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00017",
+            "name": "Nihawia",
+            "shortName": "Nihawia",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00018",
+            "name": "Muepane",
+            "shortName": "Muepane",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00019",
+            "name": "Nakaraca",
+            "shortName": "Nakaraca",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00020",
+            "name": "Nantaca",
+            "shortName": "Nantaca",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00021",
+            "name": "Namige",
+            "shortName": "Namige",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00022",
+            "name": "Impoge",
+            "shortName": "Impoge",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00023",
+            "name": "Cluvi",
+            "shortName": "Cluvi",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00024",
+            "name": "Mecuba",
+            "shortName": "Mecuba",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00025",
+            "name": "Namuathacania",
+            "shortName": "Namuathacania",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00026",
+            "name": "Marapala",
+            "shortName": "Marapala",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00027",
+            "name": "Zulume",
+            "shortName": "Zulume",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00028",
+            "name": "Salaue",
+            "shortName": "Salaue",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00029",
+            "name": "Nanhassa",
+            "shortName": "Nanhassa",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00030",
+            "name": "Cataia",
+            "shortName": "Cataia",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00031",
+            "name": "Mutakuiri",
+            "shortName": "Mutakuiri",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00032",
+            "name": "Nakhole",
+            "shortName": "Nakhole",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00033",
+            "name": "Mphotho",
+            "shortName": "Mphotho",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00034",
+            "name": "Mussabina",
+            "shortName": "Mussabina",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00035",
+            "name": "Nacussangirini",
+            "shortName": "Nacussangirini",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00036",
+            "name": "Muthatta",
+            "shortName": "Muthatta",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00037",
+            "name": "Mizele",
+            "shortName": "Mizele",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00038",
+            "name": "Mugequeleni",
+            "shortName": "Mugequeleni",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000002",
+            "name": "Nahopa",
+            "shortName": "Nahopa",
+            "parent": {
+                "id": "posto000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "aldeia00039",
+            "name": "Mutocororone",
+            "shortName": "Mutocororone",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00040",
+            "name": "Napera",
+            "shortName": "Napera",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00041",
+            "name": "Namahele",
+            "shortName": "Namahele",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00042",
+            "name": "Tocoli",
+            "shortName": "Tocoli",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00043",
+            "name": "Aerodromo",
+            "shortName": "Aerodromo",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00044",
+            "name": "Napila",
+            "shortName": "Napila",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00045",
+            "name": "Nimeia",
+            "shortName": "Nimeia",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00046",
+            "name": "Micolene",
+            "shortName": "Micolene",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00047",
+            "name": "Namaralo",
+            "shortName": "Namaralo",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00048",
+            "name": "Nahopa",
+            "shortName": "Nahopa",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00049",
+            "name": "Phequere",
+            "shortName": "Phequere",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00050",
+            "name": "Mequita",
+            "shortName": "Mequita",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00051",
+            "name": "Naphela",
+            "shortName": "Naphela",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00052",
+            "name": "Naphage",
+            "shortName": "Naphage",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00053",
+            "name": "Ripiha",
+            "shortName": "Ripiha",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00054",
+            "name": "Amphime",
+            "shortName": "Amphime",
+            "parent": {
+                "id": "us000000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000003",
+            "name": "Odinepa",
+            "shortName": "Odinepa",
+            "parent": {
+                "id": "posto000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000002",
+            "name": "CS de Odinepa",
+            "shortName": "CS de Odinepa",
+            "parent": {
+                "id": "loc00000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00055",
+            "name": "Muanona",
+            "shortName": "Muanona",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00056",
+            "name": "Muethelia",
+            "shortName": "Muethelia",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00057",
+            "name": "Naparari",
+            "shortName": "Naparari",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00058",
+            "name": "Muphepuni",
+            "shortName": "Muphepuni",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00059",
+            "name": "Napala",
+            "shortName": "Napala",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00060",
+            "name": "Sodua",
+            "shortName": "Sodua",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00061",
+            "name": "Naherengue",
+            "shortName": "Naherengue",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00062",
+            "name": "Nipilili",
+            "shortName": "Nipilili",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00063",
+            "name": "Imala",
+            "shortName": "Imala",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00064",
+            "name": "Mucuthu",
+            "shortName": "Mucuthu",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00065",
+            "name": "Nakhapa",
+            "shortName": "Nakhapa",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00066",
+            "name": "Mucumanha",
+            "shortName": "Mucumanha",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00067",
+            "name": "Nakhove",
+            "shortName": "Nakhove",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00068",
+            "name": "Namitithar",
+            "shortName": "Namitithar",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00069",
+            "name": "Milema",
+            "shortName": "Milema",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00070",
+            "name": "Mauia",
+            "shortName": "Mauia",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00071",
+            "name": "Muatala",
+            "shortName": "Muatala",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00072",
+            "name": "Navaia",
+            "shortName": "Navaia",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00073",
+            "name": "Naculue",
+            "shortName": "Naculue",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00074",
+            "name": "Central",
+            "shortName": "Central",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00075",
+            "name": "Horta",
+            "shortName": "Horta",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00076",
+            "name": "Napricila",
+            "shortName": "Napricila",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00077",
+            "name": "Muwere",
+            "shortName": "Muwere",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00078",
+            "name": "Mathutha",
+            "shortName": "Mathutha",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00079",
+            "name": "Josina Machel",
+            "shortName": "Josina Machel",
+            "parent": {
+                "id": "us000000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "us000000003",
+            "name": "CS de Kutua",
+            "shortName": "CS de Kutua",
+            "parent": {
+                "id": "loc00000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00080",
+            "name": "Kutua",
+            "shortName": "Kutua",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00081",
+            "name": "Nacolola",
+            "shortName": "Nacolola",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00082",
+            "name": "Tequethia",
+            "shortName": "Tequethia",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00083",
+            "name": "Nassua",
+            "shortName": "Nassua",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00084",
+            "name": "Namalassi",
+            "shortName": "Namalassi",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00085",
+            "name": "Manica",
+            "shortName": "Manica",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00086",
+            "name": "Nihanihani",
+            "shortName": "Nihanihani",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00087",
+            "name": "Mithaca",
+            "shortName": "Mithaca",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00088",
+            "name": "Napepere",
+            "shortName": "Napepere",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00089",
+            "name": "Nahuluma",
+            "shortName": "Nahuluma",
+            "parent": {
+                "id": "us000000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000004",
+            "name": "Negoro",
+            "shortName": "Negoro",
+            "parent": {
+                "id": "posto000001"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000004",
+            "name": "CS Jacoco",
+            "shortName": "CS Jacoco",
+            "parent": {
+                "id": "loc00000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00090",
+            "name": "Negoro Sede",
+            "shortName": "Negoro Sede",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00091",
+            "name": "Jacotto",
+            "shortName": "Jacotto",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00092",
+            "name": "Nantevo",
+            "shortName": "Nantevo",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00093",
+            "name": "Ratane",
+            "shortName": "Ratane",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00094",
+            "name": "Ipatule",
+            "shortName": "Ipatule",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00095",
+            "name": "Liquitini",
+            "shortName": "Liquitini",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00096",
+            "name": "Nancomane",
+            "shortName": "Nancomane",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00097",
+            "name": "Macera",
+            "shortName": "Macera",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00098",
+            "name": "Mahipa",
+            "shortName": "Mahipa",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00099",
+            "name": "Mucumbe",
+            "shortName": "Mucumbe",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00100",
+            "name": "Noiele",
+            "shortName": "Noiele",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00101",
+            "name": "Melege",
+            "shortName": "Melege",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00102",
+            "name": "Naholoco",
+            "shortName": "Naholoco",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00103",
+            "name": "Jacoco",
+            "shortName": "Jacoco",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00104",
+            "name": "Pave1",
+            "shortName": "Pave1",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00105",
+            "name": "Pave2",
+            "shortName": "Pave2",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00106",
+            "name": "Namihuro",
+            "shortName": "Namihuro",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00107",
+            "name": "Saua Saua",
+            "shortName": "Saua Saua",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00108",
+            "name": "Namachilo",
+            "shortName": "Namachilo",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00109",
+            "name": "9º Congresso",
+            "shortName": "9º Congresso",
+            "parent": {
+                "id": "us000000004"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "posto000002",
+            "name": "Alua",
+            "shortName": "Alua",
+            "parent": null,
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "loc00000005",
+            "name": "Alua Sede",
+            "shortName": "Alua Sede",
+            "parent": {
+                "id": "posto000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000005",
+            "name": "CS de Alua",
+            "shortName": "CS de Alua",
+            "parent": {
+                "id": "loc00000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00110",
+            "name": "Alua Sede",
+            "shortName": "Alua Sede",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00111",
+            "name": "Alua Centro",
+            "shortName": "Alua Centro",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00112",
+            "name": "Minheueni",
+            "shortName": "Minheueni",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00113",
+            "name": "Agricom",
+            "shortName": "Agricom",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00114",
+            "name": "Mutahano",
+            "shortName": "Mutahano",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00115",
+            "name": "Mualamacoze",
+            "shortName": "Mualamacoze",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00116",
+            "name": "Saua-saua",
+            "shortName": "Saua-saua",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00117",
+            "name": "Napaco",
+            "shortName": "Napaco",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00118",
+            "name": "Nawirimo",
+            "shortName": "Nawirimo",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00119",
+            "name": "Nevila",
+            "shortName": "Nevila",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00120",
+            "name": "Mualampaca",
+            "shortName": "Mualampaca",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00121",
+            "name": "Nacuphi",
+            "shortName": "Nacuphi",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00122",
+            "name": "Mitucone",
+            "shortName": "Mitucone",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00123",
+            "name": "Namirujo",
+            "shortName": "Namirujo",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00124",
+            "name": "Chilapane",
+            "shortName": "Chilapane",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00125",
+            "name": "Napacage",
+            "shortName": "Napacage",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00126",
+            "name": "Pavala",
+            "shortName": "Pavala",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00127",
+            "name": "Movia",
+            "shortName": "Movia",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00128",
+            "name": "Mureravai",
+            "shortName": "Mureravai",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00129",
+            "name": "Namacoe",
+            "shortName": "Namacoe",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00130",
+            "name": "Mucatia",
+            "shortName": "Mucatia",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00131",
+            "name": "Namicori",
+            "shortName": "Namicori",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00132",
+            "name": "Nanthotho",
+            "shortName": "Nanthotho",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00133",
+            "name": "Mutotia 1",
+            "shortName": "Mutotia 1",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00134",
+            "name": "Chiripo",
+            "shortName": "Chiripo",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00135",
+            "name": "Namacutho",
+            "shortName": "Namacutho",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00136",
+            "name": "Namige 1",
+            "shortName": "Namige 1",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00137",
+            "name": "Mucluveni",
+            "shortName": "Mucluveni",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00138",
+            "name": "Muhavani",
+            "shortName": "Muhavani",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00139",
+            "name": "Piticula",
+            "shortName": "Piticula",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00140",
+            "name": "Mulavula",
+            "shortName": "Mulavula",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00141",
+            "name": "Nahomua",
+            "shortName": "Nahomua",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00142",
+            "name": "Munawa",
+            "shortName": "Munawa",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00143",
+            "name": "Natuvi",
+            "shortName": "Natuvi",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00144",
+            "name": "Carero",
+            "shortName": "Carero",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00145",
+            "name": "Mutuconi",
+            "shortName": "Mutuconi",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00146",
+            "name": "Ualala",
+            "shortName": "Ualala",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000006",
+            "name": "Meliva",
+            "shortName": "Meliva",
+            "parent": {
+                "id": "posto000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "aldeia00147",
+            "name": "Meliva Sede",
+            "shortName": "Meliva Sede",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00148",
+            "name": "Mutotia 2",
+            "shortName": "Mutotia 2",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00149",
+            "name": "Mepacala",
+            "shortName": "Mepacala",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00150",
+            "name": "Namige II",
+            "shortName": "Namige II",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00151",
+            "name": "Metage",
+            "shortName": "Metage",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00152",
+            "name": "Metanua",
+            "shortName": "Metanua",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00153",
+            "name": "Nampeue",
+            "shortName": "Nampeue",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00154",
+            "name": "Namphathe",
+            "shortName": "Namphathe",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00155",
+            "name": "Gigagigane",
+            "shortName": "Gigagigane",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00156",
+            "name": "Mpuehi",
+            "shortName": "Mpuehi",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00157",
+            "name": "Muarapo",
+            "shortName": "Muarapo",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00158",
+            "name": "Muanona II",
+            "shortName": "Muanona II",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00159",
+            "name": "Munheia",
+            "shortName": "Munheia",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00160",
+            "name": "Mureviha",
+            "shortName": "Mureviha",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00161",
+            "name": "Maconkha",
+            "shortName": "Maconkha",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00162",
+            "name": "Maruha",
+            "shortName": "Maruha",
+            "parent": {
+                "id": "us000000005"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "us000000006",
+            "name": "CS  de Intuto",
+            "shortName": "CS  de Intuto",
+            "parent": {
+                "id": "loc00000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00163",
+            "name": "Tiquiniha",
+            "shortName": "Tiquiniha",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00164",
+            "name": "Neval",
+            "shortName": "Neval",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00165",
+            "name": "Menha",
+            "shortName": "Menha",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00166",
+            "name": "Trapassa",
+            "shortName": "Trapassa",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00167",
+            "name": "Mecubure Ponte",
+            "shortName": "Mecubure Ponte",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00168",
+            "name": "Namueia",
+            "shortName": "Namueia",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00169",
+            "name": "Nacopo",
+            "shortName": "Nacopo",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00170",
+            "name": "Muthapanuni",
+            "shortName": "Muthapanuni",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00171",
+            "name": "Mahuphe",
+            "shortName": "Mahuphe",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00172",
+            "name": "Muerimo",
+            "shortName": "Muerimo",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00173",
+            "name": "Thocoloa",
+            "shortName": "Thocoloa",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00174",
+            "name": "Namiololo",
+            "shortName": "Namiololo",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00175",
+            "name": "Tibane",
+            "shortName": "Tibane",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00176",
+            "name": "Intuto",
+            "shortName": "Intuto",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00177",
+            "name": "Munequele",
+            "shortName": "Munequele",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00178",
+            "name": "Nacocoa",
+            "shortName": "Nacocoa",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00179",
+            "name": "Namele",
+            "shortName": "Namele",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00180",
+            "name": "Nachilala",
+            "shortName": "Nachilala",
+            "parent": {
+                "id": "us000000006"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000007",
+            "name": "Samlra Machel",
+            "shortName": "Samlra Machel",
+            "parent": {
+                "id": "posto000002"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000007",
+            "name": "C.S. Samora Machel",
+            "shortName": "C.S. Samora Machel",
+            "parent": {
+                "id": "loc00000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00181",
+            "name": "Namijamua",
+            "shortName": "Namijamua",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00182",
+            "name": "Comala",
+            "shortName": "Comala",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00183",
+            "name": "Maluma",
+            "shortName": "Maluma",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00184",
+            "name": "Mujoumera",
+            "shortName": "Mujoumera",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00185",
+            "name": "Namiphaca",
+            "shortName": "Namiphaca",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00186",
+            "name": "Nathithi",
+            "shortName": "Nathithi",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00187",
+            "name": "Namango",
+            "shortName": "Namango",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00188",
+            "name": "Napueia",
+            "shortName": "Napueia",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00189",
+            "name": "Mualala",
+            "shortName": "Mualala",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00190",
+            "name": "Pacala",
+            "shortName": "Pacala",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00191",
+            "name": "1º de Maio",
+            "shortName": "1º de Maio",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00192",
+            "name": "Muapaza",
+            "shortName": "Muapaza",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00193",
+            "name": "Mphovo",
+            "shortName": "Mphovo",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00194",
+            "name": "Muinama",
+            "shortName": "Muinama",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00195",
+            "name": "Mugama",
+            "shortName": "Mugama",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00196",
+            "name": "Mucarupia",
+            "shortName": "Mucarupia",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00197",
+            "name": "Namulima",
+            "shortName": "Namulima",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00198",
+            "name": "Napai",
+            "shortName": "Napai",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00199",
+            "name": "Sipria",
+            "shortName": "Sipria",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00200",
+            "name": "Lonkhoni",
+            "shortName": "Lonkhoni",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00201",
+            "name": "Nikhope",
+            "shortName": "Nikhope",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00202",
+            "name": "Zona Verde",
+            "shortName": "Zona Verde",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00203",
+            "name": "Samora Machel",
+            "shortName": "Samora Machel",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00204",
+            "name": "Niove",
+            "shortName": "Niove",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00205",
+            "name": "Mariphi",
+            "shortName": "Mariphi",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00206",
+            "name": "Naquittatta",
+            "shortName": "Naquittatta",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00207",
+            "name": "Nacokhola",
+            "shortName": "Nacokhola",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00208",
+            "name": "Nahala",
+            "shortName": "Nahala",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00209",
+            "name": "Cucuttuco",
+            "shortName": "Cucuttuco",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00210",
+            "name": "Namiluco",
+            "shortName": "Namiluco",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00211",
+            "name": "Napheo",
+            "shortName": "Napheo",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00212",
+            "name": "Mattoro",
+            "shortName": "Mattoro",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00213",
+            "name": "Namirotto",
+            "shortName": "Namirotto",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00214",
+            "name": "Nahavara",
+            "shortName": "Nahavara",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00215",
+            "name": "Niwaro",
+            "shortName": "Niwaro",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00216",
+            "name": "Pakala",
+            "shortName": "Pakala",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00217",
+            "name": "Magoma",
+            "shortName": "Magoma",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00218",
+            "name": "Phirira",
+            "shortName": "Phirira",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00219",
+            "name": "Nihequehi",
+            "shortName": "Nihequehi",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00220",
+            "name": "Mujavunha",
+            "shortName": "Mujavunha",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00221",
+            "name": "Mulovola",
+            "shortName": "Mulovola",
+            "parent": {
+                "id": "us000000007"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "posto000003",
+            "name": "Namiroa",
+            "shortName": "Namiroa",
+            "parent": null,
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "loc00000008",
+            "name": "Namiroa Sede",
+            "shortName": "Namiroa Sede",
+            "parent": {
+                "id": "posto000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000008",
+            "name": "C.S de Namiroa",
+            "shortName": "C.S de Namiroa",
+            "parent": {
+                "id": "loc00000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00222",
+            "name": "7 de Abril",
+            "shortName": "7 de Abril",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00223",
+            "name": "Abaixo exploracao",
+            "shortName": "Abaixo exploracao",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00224",
+            "name": "Barone",
+            "shortName": "Barone",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00225",
+            "name": "Mavil",
+            "shortName": "Mavil",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00226",
+            "name": "Nipatha",
+            "shortName": "Nipatha",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00227",
+            "name": "Nahajar",
+            "shortName": "Nahajar",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00228",
+            "name": "Nassabao",
+            "shortName": "Nassabao",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00229",
+            "name": "Moneia",
+            "shortName": "Moneia",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00230",
+            "name": "Nampuethe",
+            "shortName": "Nampuethe",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00231",
+            "name": "Parapatho",
+            "shortName": "Parapatho",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00232",
+            "name": "Muache",
+            "shortName": "Muache",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00233",
+            "name": "Namacaca",
+            "shortName": "Namacaca",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00234",
+            "name": "Mulhanama",
+            "shortName": "Mulhanama",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00235",
+            "name": "Muape",
+            "shortName": "Muape",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00236",
+            "name": "Mpuitia",
+            "shortName": "Mpuitia",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00237",
+            "name": "Muanajupa",
+            "shortName": "Muanajupa",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00238",
+            "name": "Itiquina",
+            "shortName": "Itiquina",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00239",
+            "name": "Mucoboa",
+            "shortName": "Mucoboa",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00240",
+            "name": "Caicua",
+            "shortName": "Caicua",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00241",
+            "name": "Nacurapi",
+            "shortName": "Nacurapi",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00242",
+            "name": "Nanhupo Rio",
+            "shortName": "Nanhupo Rio",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00243",
+            "name": "Campo",
+            "shortName": "Campo",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00244",
+            "name": "Ligonha",
+            "shortName": "Ligonha",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00245",
+            "name": "Namicor",
+            "shortName": "Namicor",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00246",
+            "name": "Ribaue",
+            "shortName": "Ribaue",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00247",
+            "name": "Aldeia Nova",
+            "shortName": "Aldeia Nova",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00248",
+            "name": "Namahalane",
+            "shortName": "Namahalane",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00249",
+            "name": "Curvane",
+            "shortName": "Curvane",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00250",
+            "name": "Mpapica",
+            "shortName": "Mpapica",
+            "parent": {
+                "id": "us000000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "us000000009",
+            "name": "C.S. 25 de Junho",
+            "shortName": "C.S. 25 de Junho",
+            "parent": {
+                "id": "loc00000008"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00251",
+            "name": "25 de Junho",
+            "shortName": "25 de Junho",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00252",
+            "name": "Naphalavi",
+            "shortName": "Naphalavi",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00253",
+            "name": "Namuatho",
+            "shortName": "Namuatho",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00254",
+            "name": "Thumar",
+            "shortName": "Thumar",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00255",
+            "name": "Caratha",
+            "shortName": "Caratha",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00256",
+            "name": "Nacotocua",
+            "shortName": "Nacotocua",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00257",
+            "name": "Murimone",
+            "shortName": "Murimone",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00258",
+            "name": "Mucuacuaz",
+            "shortName": "Mucuacuaz",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00259",
+            "name": "Monapo",
+            "shortName": "Monapo",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00260",
+            "name": "Novaia",
+            "shortName": "Novaia",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00261",
+            "name": "Mulupelo",
+            "shortName": "Mulupelo",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00262",
+            "name": "Zona Comercial",
+            "shortName": "Zona Comercial",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00263",
+            "name": "Namitai",
+            "shortName": "Namitai",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00264",
+            "name": "Mithothe",
+            "shortName": "Mithothe",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00265",
+            "name": "Namivo",
+            "shortName": "Namivo",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00266",
+            "name": "Namarepo",
+            "shortName": "Namarepo",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00267",
+            "name": "Muchavel",
+            "shortName": "Muchavel",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00268",
+            "name": "Chorue",
+            "shortName": "Chorue",
+            "parent": {
+                "id": "us000000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000009",
+            "name": "Nantoge",
+            "shortName": "Nantoge",
+            "parent": {
+                "id": "posto000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000010",
+            "name": "C.S. de Nantoge",
+            "shortName": "C.S. de Nantoge",
+            "parent": {
+                "id": "loc00000009"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00269",
+            "name": "Querene",
+            "shortName": "Querene",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00270",
+            "name": "Muaneia",
+            "shortName": "Muaneia",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00271",
+            "name": "Eduardo Mondlane",
+            "shortName": "Eduardo Mondlane",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00272",
+            "name": "Nantoge",
+            "shortName": "Nantoge",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00273",
+            "name": "Pathe",
+            "shortName": "Pathe",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00274",
+            "name": "Murera",
+            "shortName": "Murera",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00275",
+            "name": "Muanona sede",
+            "shortName": "Muanona sede",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00276",
+            "name": "Nanchir",
+            "shortName": "Nanchir",
+            "parent": {
+                "id": "us000000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "loc00000010",
+            "name": "Mirrote",
+            "shortName": "Mirrote",
+            "parent": {
+                "id": "posto000003"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "us000000011",
+            "name": "CS de Mirrote",
+            "shortName": "CS de Mirrote",
+            "parent": {
+                "id": "loc00000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "aldeia00277",
+            "name": "Machicane",
+            "shortName": "Machicane",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00278",
+            "name": "Chacas",
+            "shortName": "Chacas",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00279",
+            "name": "Murima",
+            "shortName": "Murima",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00280",
+            "name": "Nhotoane",
+            "shortName": "Nhotoane",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00281",
+            "name": "Naovo",
+            "shortName": "Naovo",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00282",
+            "name": "Natiti",
+            "shortName": "Natiti",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00283",
+            "name": "Mihite",
+            "shortName": "Mihite",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00284",
+            "name": "Mihupa",
+            "shortName": "Mihupa",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00285",
+            "name": "Muerota",
+            "shortName": "Muerota",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00286",
+            "name": "Mulia",
+            "shortName": "Mulia",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00287",
+            "name": "Agostinho Neto",
+            "shortName": "Agostinho Neto",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00288",
+            "name": "Mualanpuatha",
+            "shortName": "Mualanpuatha",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00289",
+            "name": "Namiala",
+            "shortName": "Namiala",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00290",
+            "name": "Cotocuane",
+            "shortName": "Cotocuane",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00291",
+            "name": "Muatize",
+            "shortName": "Muatize",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00292",
+            "name": "Ampalue",
+            "shortName": "Ampalue",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00293",
+            "name": "Metoca",
+            "shortName": "Metoca",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "aldeia00294",
+            "name": "Niparula",
+            "shortName": "Niparula",
+            "parent": {
+                "id": "us000000011"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "us000000012",
+            "name": "AS18/Armazem xxxx",
+            "shortName": "AS18/Armazem xxxx",
+            "parent": {
+                "id": "loc00000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "us000000013",
+            "name": "AS19/Armazem xxxx",
+            "shortName": "AS19/Armazem xxxx",
+            "parent": {
+                "id": "loc00000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "us000000014",
+            "name": "AS20/Armazem xxxx",
+            "shortName": "AS20/Armazem xxxx",
+            "parent": {
+                "id": "loc00000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        },
+        {
+            "id": "us000000015",
+            "name": "Total",
+            "shortName": "Total",
+            "parent": {
+                "id": "loc00000010"
+            },
+            "openingDate": "2025-09-29",
+            "code": "",
+            "level": 6
+        }
+    ]
+}

@@ -1,0 +1,1302 @@
+{
+    "organisationUnits": [
+        {
+            "id": "LAR00000001",
+            "name": "Larde",
+            "shortName": "Larde",
+            "parent": {
+                "id": "rT0VgQloJeQ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "LAR00000002",
+            "name": "Larde sede",
+            "shortName": "Larde sede",
+            "parent": {
+                "id": "LAR00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "LAR00000003",
+            "name": "C.S. Larde",
+            "shortName": "C.S. Larde",
+            "parent": {
+                "id": "LAR00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "zJuOAGz5vzw",
+            "level": 6
+        },
+        {
+            "id": "LAR00000004",
+            "name": "Maganha",
+            "shortName": "Maganha",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000005",
+            "name": "Macuir",
+            "shortName": "Macuir",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000006",
+            "name": "yacone",
+            "shortName": "yacone",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000007",
+            "name": "Estrada",
+            "shortName": "Estrada",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000008",
+            "name": "Naheco",
+            "shortName": "Naheco",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000009",
+            "name": "Namichir A",
+            "shortName": "Namichir A",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000010",
+            "name": "Namichir B",
+            "shortName": "Namichir B",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000011",
+            "name": "Expansao",
+            "shortName": "Expansao",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000012",
+            "name": "Namacute",
+            "shortName": "Namacute",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000013",
+            "name": "Nathere A",
+            "shortName": "Nathere A",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000014",
+            "name": "Nathere B",
+            "shortName": "Nathere B",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000015",
+            "name": "Lalane",
+            "shortName": "Lalane",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000016",
+            "name": "Boror",
+            "shortName": "Boror",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000017",
+            "name": "Linha",
+            "shortName": "Linha",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000018",
+            "name": "Puilipuili",
+            "shortName": "Puilipuili",
+            "parent": {
+                "id": "LAR00000003"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000019",
+            "name": "CS de Marrupanama",
+            "shortName": "CS de Marrupanama",
+            "parent": {
+                "id": "LAR00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "LSsyOBDWwO3",
+            "level": 6
+        },
+        {
+            "id": "LAR00000020",
+            "name": "Cerema",
+            "shortName": "Cerema",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000021",
+            "name": "Sena B",
+            "shortName": "Sena B",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000022",
+            "name": "Sena A",
+            "shortName": "Sena A",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000023",
+            "name": "Muentassana",
+            "shortName": "Muentassana",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000024",
+            "name": "Nacuco",
+            "shortName": "Nacuco",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000025",
+            "name": "Mavela",
+            "shortName": "Mavela",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000026",
+            "name": "Lalane melule",
+            "shortName": "Lalane melule",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000027",
+            "name": "Nacucua",
+            "shortName": "Nacucua",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000028",
+            "name": "Marrupanama",
+            "shortName": "Marrupanama",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000029",
+            "name": "Marige",
+            "shortName": "Marige",
+            "parent": {
+                "id": "LAR00000019"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000030",
+            "name": "C.S. Topuito",
+            "shortName": "C.S. Topuito",
+            "parent": {
+                "id": "LAR00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "ve8vvXvOrqT",
+            "level": 6
+        },
+        {
+            "id": "LAR00000031",
+            "name": "Naholoco 1",
+            "shortName": "Naholoco 1",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000032",
+            "name": "Naholoco 2",
+            "shortName": "Naholoco 2",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000033",
+            "name": "Isowa",
+            "shortName": "Isowa",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000034",
+            "name": "Topuito A",
+            "shortName": "Topuito A",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000035",
+            "name": "Topuito B",
+            "shortName": "Topuito B",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000036",
+            "name": "Tipane",
+            "shortName": "Tipane",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000037",
+            "name": "Kabula",
+            "shortName": "Kabula",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000038",
+            "name": "Mutiticoma",
+            "shortName": "Mutiticoma",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000039",
+            "name": "Nathaca",
+            "shortName": "Nathaca",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000040",
+            "name": "Nathuco",
+            "shortName": "Nathuco",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000041",
+            "name": "Mulimune",
+            "shortName": "Mulimune",
+            "parent": {
+                "id": "LAR00000030"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000042",
+            "name": "Mucuali",
+            "shortName": "Mucuali",
+            "parent": {
+                "id": "rT0VgQloJeQ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "LAR00000043",
+            "name": "Mucuali",
+            "shortName": "Mucuali",
+            "parent": {
+                "id": "LAR00000042"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "LAR00000044",
+            "name": "C.S Mucuali",
+            "shortName": "C.S Mucuali",
+            "parent": {
+                "id": "LAR00000043"
+            },
+            "openingDate": "2025-10-05",
+            "code": "Z4un9KtL1E6",
+            "level": 6
+        },
+        {
+            "id": "LAR00000045",
+            "name": "Mucocora",
+            "shortName": "Mucocora",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000046",
+            "name": "Napiza",
+            "shortName": "Napiza",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000047",
+            "name": "Parone",
+            "shortName": "Parone",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000048",
+            "name": "Muvorocolo",
+            "shortName": "Muvorocolo",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000049",
+            "name": "Pecuaria",
+            "shortName": "Pecuaria",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000050",
+            "name": "Nivihi",
+            "shortName": "Nivihi",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000051",
+            "name": "Sao Paulo",
+            "shortName": "Sao Paulo",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000052",
+            "name": "Mucuali A",
+            "shortName": "Mucuali A",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000053",
+            "name": "Mucuali B",
+            "shortName": "Mucuali B",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000054",
+            "name": "Muheta",
+            "shortName": "Muheta",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000055",
+            "name": "Mpaheya",
+            "shortName": "Mpaheya",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000056",
+            "name": "Nambilane A",
+            "shortName": "Nambilane A",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000057",
+            "name": "Nambilane B",
+            "shortName": "Nambilane B",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000058",
+            "name": "Nahirere",
+            "shortName": "Nahirere",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000059",
+            "name": "Mutiticoma A",
+            "shortName": "Mutiticoma A",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000060",
+            "name": "Mutiticoma  B",
+            "shortName": "Mutiticoma  B",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000061",
+            "name": "Namathoro",
+            "shortName": "Namathoro",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000062",
+            "name": "Namalima",
+            "shortName": "Namalima",
+            "parent": {
+                "id": "LAR00000044"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000063",
+            "name": "P.S Nambilane",
+            "shortName": "P.S Nambilane",
+            "parent": {
+                "id": "LAR00000043"
+            },
+            "openingDate": "2025-10-05",
+            "code": "zUZ3Wwp4mF2",
+            "level": 6
+        },
+        {
+            "id": "LAR00000064",
+            "name": "4 caminho",
+            "shortName": "4 caminho",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000065",
+            "name": "3caminho",
+            "shortName": "3caminho",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000066",
+            "name": "Namuatho",
+            "shortName": "Namuatho",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000067",
+            "name": "Nahairo",
+            "shortName": "Nahairo",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000068",
+            "name": "Tibane",
+            "shortName": "Tibane",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000069",
+            "name": "Muapo",
+            "shortName": "Muapo",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000070",
+            "name": "Nahavara A",
+            "shortName": "Nahavara A",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000071",
+            "name": "Nahavara B",
+            "shortName": "Nahavara B",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000072",
+            "name": "Pacone",
+            "shortName": "Pacone",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000073",
+            "name": "Nawawane",
+            "shortName": "Nawawane",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000074",
+            "name": "Mpuhula A",
+            "shortName": "Mpuhula A",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000075",
+            "name": "Nameze",
+            "shortName": "Nameze",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000076",
+            "name": "Mpuhula B",
+            "shortName": "Mpuhula B",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000077",
+            "name": "Pauare",
+            "shortName": "Pauare",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000078",
+            "name": "Namiheco",
+            "shortName": "Namiheco",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000079",
+            "name": "Nacuculo",
+            "shortName": "Nacuculo",
+            "parent": {
+                "id": "LAR00000063"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000080",
+            "name": "Najaca",
+            "shortName": "Najaca",
+            "parent": {
+                "id": "LAR00000042"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "LAR00000081",
+            "name": "C.S. Cotocuane",
+            "shortName": "C.S. Cotocuane",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "kHPbrqf0uBZ",
+            "level": 6
+        },
+        {
+            "id": "LAR00000082",
+            "name": "Namaratha",
+            "shortName": "Namaratha",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000083",
+            "name": "Namihale",
+            "shortName": "Namihale",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000084",
+            "name": "Namaluco",
+            "shortName": "Namaluco",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000085",
+            "name": "Nanvero",
+            "shortName": "Nanvero",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000086",
+            "name": "Cotocuane",
+            "shortName": "Cotocuane",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000087",
+            "name": "Maritane",
+            "shortName": "Maritane",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000088",
+            "name": "Namiroto",
+            "shortName": "Namiroto",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000089",
+            "name": "Mthecule",
+            "shortName": "Mthecule",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000090",
+            "name": "Mpapala",
+            "shortName": "Mpapala",
+            "parent": {
+                "id": "LAR00000081"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000091",
+            "name": "C.S. Najaca",
+            "shortName": "C.S. Najaca",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "MuEpqGD5b77",
+            "level": 6
+        },
+        {
+            "id": "LAR00000092",
+            "name": "Najaca A",
+            "shortName": "Najaca A",
+            "parent": {
+                "id": "LAR00000091"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000093",
+            "name": "Najaca B",
+            "shortName": "Najaca B",
+            "parent": {
+                "id": "LAR00000091"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000094",
+            "name": "Muravarava",
+            "shortName": "Muravarava",
+            "parent": {
+                "id": "LAR00000091"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000095",
+            "name": "Muphacane",
+            "shortName": "Muphacane",
+            "parent": {
+                "id": "LAR00000091"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000096",
+            "name": "Mathuthe",
+            "shortName": "Mathuthe",
+            "parent": {
+                "id": "LAR00000091"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000097",
+            "name": "C.S. Guarneia",
+            "shortName": "C.S. Guarneia",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "BR5hVp9AHQL",
+            "level": 6
+        },
+        {
+            "id": "LAR00000098",
+            "name": "Ivate",
+            "shortName": "Ivate",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000099",
+            "name": "Nantequele",
+            "shortName": "Nantequele",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000100",
+            "name": "Nanrapa",
+            "shortName": "Nanrapa",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000101",
+            "name": "Muahivire",
+            "shortName": "Muahivire",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000102",
+            "name": "Iriata",
+            "shortName": "Iriata",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000103",
+            "name": "Irora",
+            "shortName": "Irora",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000104",
+            "name": "Namicopo",
+            "shortName": "Namicopo",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000105",
+            "name": "Nacololo",
+            "shortName": "Nacololo",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000106",
+            "name": "Muapala",
+            "shortName": "Muapala",
+            "parent": {
+                "id": "LAR00000097"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000107",
+            "name": "C.S. Moneia",
+            "shortName": "C.S. Moneia",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "iQcqXkzzva5",
+            "level": 6
+        },
+        {
+            "id": "LAR00000108",
+            "name": "Moniea",
+            "shortName": "Moniea",
+            "parent": {
+                "id": "LAR00000107"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000109",
+            "name": "Colomoa",
+            "shortName": "Colomoa",
+            "parent": {
+                "id": "LAR00000107"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000110",
+            "name": "Mucape",
+            "shortName": "Mucape",
+            "parent": {
+                "id": "LAR00000107"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000111",
+            "name": "Muanona",
+            "shortName": "Muanona",
+            "parent": {
+                "id": "LAR00000107"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000112",
+            "name": "Nnuiwi",
+            "shortName": "Nnuiwi",
+            "parent": {
+                "id": "LAR00000107"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000113",
+            "name": "AS18/Armazem xxxx",
+            "shortName": "AS18/Armazem xxxx",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "iQcqXkzzva5",
+            "level": 6
+        },
+        {
+            "id": "LAR00000114",
+            "name": "Nnuiwi",
+            "shortName": "Nnuiwi",
+            "parent": {
+                "id": "LAR00000113"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000115",
+            "name": "AS19/Armazem xxxx",
+            "shortName": "AS19/Armazem xxxx",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "iQcqXkzzva5",
+            "level": 6
+        },
+        {
+            "id": "LAR00000116",
+            "name": "Nnuiwi",
+            "shortName": "Nnuiwi",
+            "parent": {
+                "id": "LAR00000115"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "LAR00000117",
+            "name": "AS20/Armazem xxxx",
+            "shortName": "AS20/Armazem xxxx",
+            "parent": {
+                "id": "LAR00000080"
+            },
+            "openingDate": "2025-10-05",
+            "code": "iQcqXkzzva5",
+            "level": 6
+        },
+        {
+            "id": "LAR00000118",
+            "name": "Nnuiwi",
+            "shortName": "Nnuiwi",
+            "parent": {
+                "id": "LAR00000117"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        }
+    ]
+}

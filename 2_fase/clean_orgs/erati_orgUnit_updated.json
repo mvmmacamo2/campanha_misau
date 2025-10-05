@@ -1,0 +1,3788 @@
+{
+    "organisationUnits": [
+        {
+            "id": "ERA00000001",
+            "name": "Namapa",
+            "shortName": "Namapa",
+            "parent": {
+                "id": "OW2p5yRZcaW"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "ERA00000002",
+            "name": "Namapa Sede",
+            "shortName": "Namapa Sede",
+            "parent": {
+                "id": "ERA00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ahLtZ1K3YIK",
+            "name": "HD Namapa",
+            "shortName": "HD Namapa",
+            "parent": {
+                "id": "ERA00000002"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1030301",
+            "level": 6
+        },
+        {
+            "id": "ERA00000004",
+            "name": "Mualangonha",
+            "shortName": "Mualangonha",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000005",
+            "name": "Cimento",
+            "shortName": "Cimento",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000006",
+            "name": "Chuvar",
+            "shortName": "Chuvar",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000007",
+            "name": "Nanhotho",
+            "shortName": "Nanhotho",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000008",
+            "name": "Mucuegera",
+            "shortName": "Mucuegera",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000009",
+            "name": "Nakhoro",
+            "shortName": "Nakhoro",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000010",
+            "name": "Muanona III",
+            "shortName": "Muanona III",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000011",
+            "name": "Ponte Lurio",
+            "shortName": "Ponte Lurio",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000012",
+            "name": "Central lurio",
+            "shortName": "Central lurio",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000013",
+            "name": "Retiro",
+            "shortName": "Retiro",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000014",
+            "name": "Namitil",
+            "shortName": "Namitil",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000015",
+            "name": "Fabrica",
+            "shortName": "Fabrica",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000016",
+            "name": "Metangura",
+            "shortName": "Metangura",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000017",
+            "name": "Nacucha",
+            "shortName": "Nacucha",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000018",
+            "name": "Nequeza",
+            "shortName": "Nequeza",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000019",
+            "name": "Munhacucu",
+            "shortName": "Munhacucu",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000020",
+            "name": "Nihawia",
+            "shortName": "Nihawia",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000021",
+            "name": "Muepane",
+            "shortName": "Muepane",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000022",
+            "name": "Nakaraca",
+            "shortName": "Nakaraca",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000023",
+            "name": "Nantaca",
+            "shortName": "Nantaca",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000024",
+            "name": "Namige",
+            "shortName": "Namige",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000025",
+            "name": "Impoge",
+            "shortName": "Impoge",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000026",
+            "name": "Cluvi",
+            "shortName": "Cluvi",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000027",
+            "name": "Mecuba",
+            "shortName": "Mecuba",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000028",
+            "name": "Namuathacania",
+            "shortName": "Namuathacania",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000029",
+            "name": "Marapala",
+            "shortName": "Marapala",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000030",
+            "name": "Zulume",
+            "shortName": "Zulume",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000031",
+            "name": "Salaue",
+            "shortName": "Salaue",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000032",
+            "name": "Nanhassa",
+            "shortName": "Nanhassa",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000033",
+            "name": "Cataia",
+            "shortName": "Cataia",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000034",
+            "name": "Mutakuiri",
+            "shortName": "Mutakuiri",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000035",
+            "name": "Nakhole",
+            "shortName": "Nakhole",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000036",
+            "name": "Mphotho",
+            "shortName": "Mphotho",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000037",
+            "name": "Mussabina",
+            "shortName": "Mussabina",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000038",
+            "name": "Nacussangirini",
+            "shortName": "Nacussangirini",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000039",
+            "name": "Muthatta",
+            "shortName": "Muthatta",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000040",
+            "name": "Mizele",
+            "shortName": "Mizele",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000041",
+            "name": "Mugequeleni",
+            "shortName": "Mugequeleni",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000042",
+            "name": "Nahopa",
+            "shortName": "Nahopa",
+            "parent": {
+                "id": "ERA00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ahLtZ1K3YIK",
+            "name": "HD Namapa",
+            "shortName": "HD Namapa",
+            "parent": {
+                "id": "ERA00000042"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1030301",
+            "level": 6
+        },
+        {
+            "id": "ERA00000044",
+            "name": "Mutocororone",
+            "shortName": "Mutocororone",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000045",
+            "name": "Napera",
+            "shortName": "Napera",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000046",
+            "name": "Namahele",
+            "shortName": "Namahele",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000047",
+            "name": "Tocoli",
+            "shortName": "Tocoli",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000048",
+            "name": "Aerodromo",
+            "shortName": "Aerodromo",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000049",
+            "name": "Napila",
+            "shortName": "Napila",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000050",
+            "name": "Nimeia",
+            "shortName": "Nimeia",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000051",
+            "name": "Micolene",
+            "shortName": "Micolene",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000052",
+            "name": "Namaralo",
+            "shortName": "Namaralo",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000053",
+            "name": "Nahopa",
+            "shortName": "Nahopa",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000054",
+            "name": "Phequere",
+            "shortName": "Phequere",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000055",
+            "name": "Mequita",
+            "shortName": "Mequita",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000056",
+            "name": "Naphela",
+            "shortName": "Naphela",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000057",
+            "name": "Naphage",
+            "shortName": "Naphage",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000058",
+            "name": "Ripiha",
+            "shortName": "Ripiha",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000059",
+            "name": "Amphime",
+            "shortName": "Amphime",
+            "parent": {
+                "id": "ahLtZ1K3YIK"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000060",
+            "name": "Odinepa",
+            "shortName": "Odinepa",
+            "parent": {
+                "id": "ERA00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000061",
+            "name": "CS de Odinepa",
+            "shortName": "CS de Odinepa",
+            "parent": {
+                "id": "ERA00000060"
+            },
+            "openingDate": "2025-10-05",
+            "code": "r2knPwVdIR7",
+            "level": 6
+        },
+        {
+            "id": "ERA00000062",
+            "name": "Muanona",
+            "shortName": "Muanona",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000063",
+            "name": "Muethelia",
+            "shortName": "Muethelia",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000064",
+            "name": "Naparari",
+            "shortName": "Naparari",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000065",
+            "name": "Muphepuni",
+            "shortName": "Muphepuni",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000066",
+            "name": "Napala",
+            "shortName": "Napala",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000067",
+            "name": "Sodua",
+            "shortName": "Sodua",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000068",
+            "name": "Naherengue",
+            "shortName": "Naherengue",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000069",
+            "name": "Nipilili",
+            "shortName": "Nipilili",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000070",
+            "name": "Imala",
+            "shortName": "Imala",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000071",
+            "name": "Mucuthu",
+            "shortName": "Mucuthu",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000072",
+            "name": "Nakhapa",
+            "shortName": "Nakhapa",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000073",
+            "name": "Mucumanha",
+            "shortName": "Mucumanha",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000074",
+            "name": "Nakhove",
+            "shortName": "Nakhove",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000075",
+            "name": "Namitithar",
+            "shortName": "Namitithar",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000076",
+            "name": "Milema",
+            "shortName": "Milema",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000077",
+            "name": "Mauia",
+            "shortName": "Mauia",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000078",
+            "name": "Muatala",
+            "shortName": "Muatala",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000079",
+            "name": "Navaia",
+            "shortName": "Navaia",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000080",
+            "name": "Naculue",
+            "shortName": "Naculue",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000081",
+            "name": "Central",
+            "shortName": "Central",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000082",
+            "name": "Horta",
+            "shortName": "Horta",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000083",
+            "name": "Napricila",
+            "shortName": "Napricila",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000084",
+            "name": "Muwere",
+            "shortName": "Muwere",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000085",
+            "name": "Mathutha",
+            "shortName": "Mathutha",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000086",
+            "name": "Josina Machel",
+            "shortName": "Josina Machel",
+            "parent": {
+                "id": "ERA00000061"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000087",
+            "name": "CS de Kutua",
+            "shortName": "CS de Kutua",
+            "parent": {
+                "id": "ERA00000060"
+            },
+            "openingDate": "2025-10-05",
+            "code": "n78TImq1O2C",
+            "level": 6
+        },
+        {
+            "id": "ERA00000088",
+            "name": "Kutua",
+            "shortName": "Kutua",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000089",
+            "name": "Nacolola",
+            "shortName": "Nacolola",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000090",
+            "name": "Tequethia",
+            "shortName": "Tequethia",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000091",
+            "name": "Nassua",
+            "shortName": "Nassua",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000092",
+            "name": "Namalassi",
+            "shortName": "Namalassi",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000093",
+            "name": "Manica",
+            "shortName": "Manica",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000094",
+            "name": "Nihanihani",
+            "shortName": "Nihanihani",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000095",
+            "name": "Mithaca",
+            "shortName": "Mithaca",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000096",
+            "name": "Napepere",
+            "shortName": "Napepere",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000097",
+            "name": "Nahuluma",
+            "shortName": "Nahuluma",
+            "parent": {
+                "id": "ERA00000087"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000098",
+            "name": "Negoro",
+            "shortName": "Negoro",
+            "parent": {
+                "id": "ERA00000001"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "UeG1DeKVCOJ",
+            "name": "CS Jacoco",
+            "shortName": "CS Jacoco",
+            "parent": {
+                "id": "ERA00000098"
+            },
+            "openingDate": "2025-10-05",
+            "code": "1030314",
+            "level": 6
+        },
+        {
+            "id": "ERA00000100",
+            "name": "Negoro Sede",
+            "shortName": "Negoro Sede",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000101",
+            "name": "Jacotto",
+            "shortName": "Jacotto",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000102",
+            "name": "Nantevo",
+            "shortName": "Nantevo",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000103",
+            "name": "Ratane",
+            "shortName": "Ratane",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000104",
+            "name": "Ipatule",
+            "shortName": "Ipatule",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000105",
+            "name": "Liquitini",
+            "shortName": "Liquitini",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000106",
+            "name": "Nancomane",
+            "shortName": "Nancomane",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000107",
+            "name": "Macera",
+            "shortName": "Macera",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000108",
+            "name": "Mahipa",
+            "shortName": "Mahipa",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000109",
+            "name": "Mucumbe",
+            "shortName": "Mucumbe",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000110",
+            "name": "Noiele",
+            "shortName": "Noiele",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000111",
+            "name": "Melege",
+            "shortName": "Melege",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000112",
+            "name": "Naholoco",
+            "shortName": "Naholoco",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000113",
+            "name": "Muanona",
+            "shortName": "Muanona",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000114",
+            "name": "Jacoco",
+            "shortName": "Jacoco",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000115",
+            "name": "Pave1",
+            "shortName": "Pave1",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000116",
+            "name": "Pave2",
+            "shortName": "Pave2",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000117",
+            "name": "Namihuro",
+            "shortName": "Namihuro",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000118",
+            "name": "Saua Saua",
+            "shortName": "Saua Saua",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000119",
+            "name": "Namachilo",
+            "shortName": "Namachilo",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000120",
+            "name": "9º Congresso",
+            "shortName": "9º Congresso",
+            "parent": {
+                "id": "UeG1DeKVCOJ"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000121",
+            "name": "Alua",
+            "shortName": "Alua",
+            "parent": {
+                "id": "OW2p5yRZcaW"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "ERA00000122",
+            "name": "Alua Sede",
+            "shortName": "Alua Sede",
+            "parent": {
+                "id": "ERA00000121"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000123",
+            "name": "CS de Alua",
+            "shortName": "CS de Alua",
+            "parent": {
+                "id": "ERA00000122"
+            },
+            "openingDate": "2025-10-05",
+            "code": "L1HkhrbrBW6",
+            "level": 6
+        },
+        {
+            "id": "ERA00000124",
+            "name": "Alua Sede",
+            "shortName": "Alua Sede",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000125",
+            "name": "Alua Centro",
+            "shortName": "Alua Centro",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000126",
+            "name": "Naculue",
+            "shortName": "Naculue",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000127",
+            "name": "Minheueni",
+            "shortName": "Minheueni",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000128",
+            "name": "Agricom",
+            "shortName": "Agricom",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000129",
+            "name": "Mutahano",
+            "shortName": "Mutahano",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000130",
+            "name": "Mualamacoze",
+            "shortName": "Mualamacoze",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000131",
+            "name": "Saua-saua",
+            "shortName": "Saua-saua",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000132",
+            "name": "Napaco",
+            "shortName": "Napaco",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000133",
+            "name": "Nawirimo",
+            "shortName": "Nawirimo",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000134",
+            "name": "Nevila",
+            "shortName": "Nevila",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000135",
+            "name": "Mualampaca",
+            "shortName": "Mualampaca",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000136",
+            "name": "Nacuphi",
+            "shortName": "Nacuphi",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000137",
+            "name": "Mualangonha",
+            "shortName": "Mualangonha",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000138",
+            "name": "Mitucone",
+            "shortName": "Mitucone",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000139",
+            "name": "Namirujo",
+            "shortName": "Namirujo",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000140",
+            "name": "Chilapane",
+            "shortName": "Chilapane",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000141",
+            "name": "Napacage",
+            "shortName": "Napacage",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000142",
+            "name": "Pavala",
+            "shortName": "Pavala",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000143",
+            "name": "Nantaca",
+            "shortName": "Nantaca",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000144",
+            "name": "Movia",
+            "shortName": "Movia",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000145",
+            "name": "Mureravai",
+            "shortName": "Mureravai",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000146",
+            "name": "Namacoe",
+            "shortName": "Namacoe",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000147",
+            "name": "Mucatia",
+            "shortName": "Mucatia",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000148",
+            "name": "Namicori",
+            "shortName": "Namicori",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000149",
+            "name": "Nanthotho",
+            "shortName": "Nanthotho",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000150",
+            "name": "Micolene",
+            "shortName": "Micolene",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000151",
+            "name": "Mutotia 1",
+            "shortName": "Mutotia 1",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000152",
+            "name": "Chiripo",
+            "shortName": "Chiripo",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000153",
+            "name": "Namacutho",
+            "shortName": "Namacutho",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000154",
+            "name": "Namige 1",
+            "shortName": "Namige 1",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000155",
+            "name": "Mucluveni",
+            "shortName": "Mucluveni",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000156",
+            "name": "Muhavani",
+            "shortName": "Muhavani",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000157",
+            "name": "Piticula",
+            "shortName": "Piticula",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000158",
+            "name": "Napila",
+            "shortName": "Napila",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000159",
+            "name": "Mulavula",
+            "shortName": "Mulavula",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000160",
+            "name": "Napera",
+            "shortName": "Napera",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000161",
+            "name": "Nahomua",
+            "shortName": "Nahomua",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000162",
+            "name": "Munawa",
+            "shortName": "Munawa",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000163",
+            "name": "Natuvi",
+            "shortName": "Natuvi",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000164",
+            "name": "Carero",
+            "shortName": "Carero",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000165",
+            "name": "Mutuconi",
+            "shortName": "Mutuconi",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000166",
+            "name": "Ualala",
+            "shortName": "Ualala",
+            "parent": {
+                "id": "ERA00000123"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000167",
+            "name": "Meliva",
+            "shortName": "Meliva",
+            "parent": {
+                "id": "ERA00000121"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000168",
+            "name": "CS de Alua",
+            "shortName": "CS de Alua",
+            "parent": {
+                "id": "ERA00000167"
+            },
+            "openingDate": "2025-10-05",
+            "code": "L1HkhrbrBW6",
+            "level": 6
+        },
+        {
+            "id": "ERA00000169",
+            "name": "Meliva Sede",
+            "shortName": "Meliva Sede",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000170",
+            "name": "Mutotia 2",
+            "shortName": "Mutotia 2",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000171",
+            "name": "Mepacala",
+            "shortName": "Mepacala",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000172",
+            "name": "Mizele",
+            "shortName": "Mizele",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000173",
+            "name": "Namige II",
+            "shortName": "Namige II",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000174",
+            "name": "Metage",
+            "shortName": "Metage",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000175",
+            "name": "Metanua",
+            "shortName": "Metanua",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000176",
+            "name": "Nampeue",
+            "shortName": "Nampeue",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000177",
+            "name": "Namphathe",
+            "shortName": "Namphathe",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000178",
+            "name": "Gigagigane",
+            "shortName": "Gigagigane",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000179",
+            "name": "Nahomua",
+            "shortName": "Nahomua",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000180",
+            "name": "Mpuehi",
+            "shortName": "Mpuehi",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000181",
+            "name": "Muarapo",
+            "shortName": "Muarapo",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000182",
+            "name": "Muanona II",
+            "shortName": "Muanona II",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000183",
+            "name": "Munheia",
+            "shortName": "Munheia",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000184",
+            "name": "Mureviha",
+            "shortName": "Mureviha",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000185",
+            "name": "Maconkha",
+            "shortName": "Maconkha",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000186",
+            "name": "Maruha",
+            "shortName": "Maruha",
+            "parent": {
+                "id": "ERA00000168"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000187",
+            "name": "CS  de Intuto",
+            "shortName": "CS  de Intuto",
+            "parent": {
+                "id": "ERA00000167"
+            },
+            "openingDate": "2025-10-05",
+            "code": "eiP7hT6LQLF",
+            "level": 6
+        },
+        {
+            "id": "ERA00000188",
+            "name": "Tiquiniha",
+            "shortName": "Tiquiniha",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000189",
+            "name": "Namige II",
+            "shortName": "Namige II",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000190",
+            "name": "Neval",
+            "shortName": "Neval",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000191",
+            "name": "Menha",
+            "shortName": "Menha",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000192",
+            "name": "Trapassa",
+            "shortName": "Trapassa",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000193",
+            "name": "Mecubure Ponte",
+            "shortName": "Mecubure Ponte",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000194",
+            "name": "Namueia",
+            "shortName": "Namueia",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000195",
+            "name": "Nacopo",
+            "shortName": "Nacopo",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000196",
+            "name": "Muthapanuni",
+            "shortName": "Muthapanuni",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000197",
+            "name": "Mahuphe",
+            "shortName": "Mahuphe",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000198",
+            "name": "Muerimo",
+            "shortName": "Muerimo",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000199",
+            "name": "Thocoloa",
+            "shortName": "Thocoloa",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000200",
+            "name": "Namiololo",
+            "shortName": "Namiololo",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000201",
+            "name": "Tibane",
+            "shortName": "Tibane",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000202",
+            "name": "Intuto",
+            "shortName": "Intuto",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000203",
+            "name": "Munequele",
+            "shortName": "Munequele",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000204",
+            "name": "Nacocoa",
+            "shortName": "Nacocoa",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000205",
+            "name": "Namele",
+            "shortName": "Namele",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000206",
+            "name": "Nachilala",
+            "shortName": "Nachilala",
+            "parent": {
+                "id": "ERA00000187"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000207",
+            "name": "Samlra Machel",
+            "shortName": "Samlra Machel",
+            "parent": {
+                "id": "ERA00000121"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000208",
+            "name": "C.S. Samora Machel",
+            "shortName": "C.S. Samora Machel",
+            "parent": {
+                "id": "ERA00000207"
+            },
+            "openingDate": "2025-10-05",
+            "code": "QozMCJCISBx",
+            "level": 6
+        },
+        {
+            "id": "ERA00000209",
+            "name": "Namijamua",
+            "shortName": "Namijamua",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000210",
+            "name": "Comala",
+            "shortName": "Comala",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000211",
+            "name": "Maluma",
+            "shortName": "Maluma",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000212",
+            "name": "Mujoumera",
+            "shortName": "Mujoumera",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000213",
+            "name": "Namiphaca",
+            "shortName": "Namiphaca",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000214",
+            "name": "Nathithi",
+            "shortName": "Nathithi",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000215",
+            "name": "Namango",
+            "shortName": "Namango",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000216",
+            "name": "Napueia",
+            "shortName": "Napueia",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000217",
+            "name": "Mualala",
+            "shortName": "Mualala",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000218",
+            "name": "Pacala",
+            "shortName": "Pacala",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000219",
+            "name": "1º de Maio",
+            "shortName": "1º de Maio",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000220",
+            "name": "Muapaza",
+            "shortName": "Muapaza",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000221",
+            "name": "Mphovo",
+            "shortName": "Mphovo",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000222",
+            "name": "Muinama",
+            "shortName": "Muinama",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000223",
+            "name": "Napila",
+            "shortName": "Napila",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000224",
+            "name": "Mugama",
+            "shortName": "Mugama",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000225",
+            "name": "Mucarupia",
+            "shortName": "Mucarupia",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000226",
+            "name": "Namulima",
+            "shortName": "Namulima",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000227",
+            "name": "Napai",
+            "shortName": "Napai",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000228",
+            "name": "Sipria",
+            "shortName": "Sipria",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000229",
+            "name": "Lonkhoni",
+            "shortName": "Lonkhoni",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000230",
+            "name": "Nikhope",
+            "shortName": "Nikhope",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000231",
+            "name": "Zona Verde",
+            "shortName": "Zona Verde",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000232",
+            "name": "Samora Machel",
+            "shortName": "Samora Machel",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000233",
+            "name": "Niove",
+            "shortName": "Niove",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000234",
+            "name": "Mariphi",
+            "shortName": "Mariphi",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000235",
+            "name": "Naquittatta",
+            "shortName": "Naquittatta",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000236",
+            "name": "Nacokhola",
+            "shortName": "Nacokhola",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000237",
+            "name": "Nahala",
+            "shortName": "Nahala",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000238",
+            "name": "Cucuttuco",
+            "shortName": "Cucuttuco",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000239",
+            "name": "Namiluco",
+            "shortName": "Namiluco",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000240",
+            "name": "Napheo",
+            "shortName": "Napheo",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000241",
+            "name": "Mattoro",
+            "shortName": "Mattoro",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000242",
+            "name": "Muanona",
+            "shortName": "Muanona",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000243",
+            "name": "Namirotto",
+            "shortName": "Namirotto",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000244",
+            "name": "Nahavara",
+            "shortName": "Nahavara",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000245",
+            "name": "Niwaro",
+            "shortName": "Niwaro",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000246",
+            "name": "Pakala",
+            "shortName": "Pakala",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000247",
+            "name": "Magoma",
+            "shortName": "Magoma",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000248",
+            "name": "Phirira",
+            "shortName": "Phirira",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000249",
+            "name": "Nihequehi",
+            "shortName": "Nihequehi",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000250",
+            "name": "Mujavunha",
+            "shortName": "Mujavunha",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000251",
+            "name": "Mulovola",
+            "shortName": "Mulovola",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000252",
+            "name": "Namige",
+            "shortName": "Namige",
+            "parent": {
+                "id": "ERA00000208"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000253",
+            "name": "Namiroa",
+            "shortName": "Namiroa",
+            "parent": {
+                "id": "OW2p5yRZcaW"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 4
+        },
+        {
+            "id": "ERA00000254",
+            "name": "Namiroa Sede",
+            "shortName": "Namiroa Sede",
+            "parent": {
+                "id": "ERA00000253"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000255",
+            "name": "C.S de Namiroa",
+            "shortName": "C.S de Namiroa",
+            "parent": {
+                "id": "ERA00000254"
+            },
+            "openingDate": "2025-10-05",
+            "code": "q2nzC06nS99",
+            "level": 6
+        },
+        {
+            "id": "ERA00000256",
+            "name": "7 de Abril",
+            "shortName": "7 de Abril",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000257",
+            "name": "Cimento",
+            "shortName": "Cimento",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000258",
+            "name": "Abaixo exploracao",
+            "shortName": "Abaixo exploracao",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000259",
+            "name": "Barone",
+            "shortName": "Barone",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000260",
+            "name": "Napaco",
+            "shortName": "Napaco",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000261",
+            "name": "Mavil",
+            "shortName": "Mavil",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000262",
+            "name": "Nipatha",
+            "shortName": "Nipatha",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000263",
+            "name": "Nahajar",
+            "shortName": "Nahajar",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000264",
+            "name": "Nassabao",
+            "shortName": "Nassabao",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000265",
+            "name": "Moneia",
+            "shortName": "Moneia",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000266",
+            "name": "Nampuethe",
+            "shortName": "Nampuethe",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000267",
+            "name": "Parapatho",
+            "shortName": "Parapatho",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000268",
+            "name": "Muache",
+            "shortName": "Muache",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000269",
+            "name": "Namacaca",
+            "shortName": "Namacaca",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000270",
+            "name": "Mulhanama",
+            "shortName": "Mulhanama",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000271",
+            "name": "Muape",
+            "shortName": "Muape",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000272",
+            "name": "Mpuitia",
+            "shortName": "Mpuitia",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000273",
+            "name": "Muanajupa",
+            "shortName": "Muanajupa",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000274",
+            "name": "Itiquina",
+            "shortName": "Itiquina",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000275",
+            "name": "Mucoboa",
+            "shortName": "Mucoboa",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000276",
+            "name": "Caicua",
+            "shortName": "Caicua",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000277",
+            "name": "Nacurapi",
+            "shortName": "Nacurapi",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000278",
+            "name": "Nanhupo Rio",
+            "shortName": "Nanhupo Rio",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000279",
+            "name": "Campo",
+            "shortName": "Campo",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000280",
+            "name": "Ligonha",
+            "shortName": "Ligonha",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000281",
+            "name": "Namicor",
+            "shortName": "Namicor",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000282",
+            "name": "Ribaue",
+            "shortName": "Ribaue",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000283",
+            "name": "Aldeia Nova",
+            "shortName": "Aldeia Nova",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000284",
+            "name": "Namahalane",
+            "shortName": "Namahalane",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000285",
+            "name": "Curvane",
+            "shortName": "Curvane",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000286",
+            "name": "Mpapica",
+            "shortName": "Mpapica",
+            "parent": {
+                "id": "ERA00000255"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000287",
+            "name": "C.S. 25 de Junho",
+            "shortName": "C.S. 25 de Junho",
+            "parent": {
+                "id": "ERA00000254"
+            },
+            "openingDate": "2025-10-05",
+            "code": "v54wxtNKat0",
+            "level": 6
+        },
+        {
+            "id": "ERA00000288",
+            "name": "25 de Junho",
+            "shortName": "25 de Junho",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000289",
+            "name": "Naphalavi",
+            "shortName": "Naphalavi",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000290",
+            "name": "Namuatho",
+            "shortName": "Namuatho",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000291",
+            "name": "Thumar",
+            "shortName": "Thumar",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000292",
+            "name": "Caratha",
+            "shortName": "Caratha",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000293",
+            "name": "Nacotocua",
+            "shortName": "Nacotocua",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000294",
+            "name": "Murimone",
+            "shortName": "Murimone",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000295",
+            "name": "Mucuacuaz",
+            "shortName": "Mucuacuaz",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000296",
+            "name": "Monapo",
+            "shortName": "Monapo",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000297",
+            "name": "Novaia",
+            "shortName": "Novaia",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000298",
+            "name": "Mulupelo",
+            "shortName": "Mulupelo",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000299",
+            "name": "Zona Comercial",
+            "shortName": "Zona Comercial",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000300",
+            "name": "Namitai",
+            "shortName": "Namitai",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000301",
+            "name": "Mithothe",
+            "shortName": "Mithothe",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000302",
+            "name": "Namivo",
+            "shortName": "Namivo",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000303",
+            "name": "Namarepo",
+            "shortName": "Namarepo",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000304",
+            "name": "Muchavel",
+            "shortName": "Muchavel",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000305",
+            "name": "Chorue",
+            "shortName": "Chorue",
+            "parent": {
+                "id": "ERA00000287"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000306",
+            "name": "Nantoge",
+            "shortName": "Nantoge",
+            "parent": {
+                "id": "ERA00000253"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000307",
+            "name": "C.S. de Nantoge",
+            "shortName": "C.S. de Nantoge",
+            "parent": {
+                "id": "ERA00000306"
+            },
+            "openingDate": "2025-10-05",
+            "code": "m41ABWvv62p",
+            "level": 6
+        },
+        {
+            "id": "ERA00000308",
+            "name": "Querene",
+            "shortName": "Querene",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000309",
+            "name": "Muaneia",
+            "shortName": "Muaneia",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000310",
+            "name": "Muatala",
+            "shortName": "Muatala",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000311",
+            "name": "Eduardo Mondlane",
+            "shortName": "Eduardo Mondlane",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000312",
+            "name": "Nantoge",
+            "shortName": "Nantoge",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000313",
+            "name": "Pathe",
+            "shortName": "Pathe",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000314",
+            "name": "Murera",
+            "shortName": "Murera",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000315",
+            "name": "Napala",
+            "shortName": "Napala",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000316",
+            "name": "Muanona sede",
+            "shortName": "Muanona sede",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000317",
+            "name": "Nahavara",
+            "shortName": "Nahavara",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000318",
+            "name": "Aerodromo",
+            "shortName": "Aerodromo",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000319",
+            "name": "Chilapane",
+            "shortName": "Chilapane",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000320",
+            "name": "Nanchir",
+            "shortName": "Nanchir",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000321",
+            "name": "Muthapanuni",
+            "shortName": "Muthapanuni",
+            "parent": {
+                "id": "ERA00000307"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000322",
+            "name": "Mirrote",
+            "shortName": "Mirrote",
+            "parent": {
+                "id": "ERA00000253"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 5
+        },
+        {
+            "id": "ERA00000323",
+            "name": "CS de Mirrote",
+            "shortName": "CS de Mirrote",
+            "parent": {
+                "id": "ERA00000322"
+            },
+            "openingDate": "2025-10-05",
+            "code": "VWu9dfHWErg",
+            "level": 6
+        },
+        {
+            "id": "ERA00000324",
+            "name": "Muatala",
+            "shortName": "Muatala",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000325",
+            "name": "Machicane",
+            "shortName": "Machicane",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000326",
+            "name": "Chacas",
+            "shortName": "Chacas",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000327",
+            "name": "Murima",
+            "shortName": "Murima",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000328",
+            "name": "Nhotoane",
+            "shortName": "Nhotoane",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000329",
+            "name": "Naovo",
+            "shortName": "Naovo",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000330",
+            "name": "Natiti",
+            "shortName": "Natiti",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000331",
+            "name": "Mahipa",
+            "shortName": "Mahipa",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000332",
+            "name": "Mihite",
+            "shortName": "Mihite",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000333",
+            "name": "Mihupa",
+            "shortName": "Mihupa",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000334",
+            "name": "Muerota",
+            "shortName": "Muerota",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000335",
+            "name": "Naculue",
+            "shortName": "Naculue",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000336",
+            "name": "Mulia",
+            "shortName": "Mulia",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000337",
+            "name": "Agostinho Neto",
+            "shortName": "Agostinho Neto",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000338",
+            "name": "Mualanpuatha",
+            "shortName": "Mualanpuatha",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000339",
+            "name": "Namiala",
+            "shortName": "Namiala",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000340",
+            "name": "Cotocuane",
+            "shortName": "Cotocuane",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000341",
+            "name": "Muatize",
+            "shortName": "Muatize",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000342",
+            "name": "Ampalue",
+            "shortName": "Ampalue",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000343",
+            "name": "Metoca",
+            "shortName": "Metoca",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        },
+        {
+            "id": "ERA00000344",
+            "name": "Niparula",
+            "shortName": "Niparula",
+            "parent": {
+                "id": "ERA00000323"
+            },
+            "openingDate": "2025-10-05",
+            "code": "",
+            "level": 7
+        }
+    ]
+}
