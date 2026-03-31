@@ -1,0 +1,3170 @@
+[
+    {
+        "event": "lalaua00001",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY200",
+        "eventDate": "2025-08-18",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 811
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 162
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 451
+            }
+        ]
+    },
+    {
+        "event": "lalaua00002",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY201",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 997
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 199
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 554
+            }
+        ]
+    },
+    {
+        "event": "lalaua00003",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY202",
+        "eventDate": "2025-08-08",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1041
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 208
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 578
+            }
+        ]
+    },
+    {
+        "event": "lalaua00004",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY203",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 730
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 146
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 406
+            }
+        ]
+    },
+    {
+        "event": "lalaua00005",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY204",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 810
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 162
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 450
+            }
+        ]
+    },
+    {
+        "event": "lalaua00006",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY205",
+        "eventDate": "2025-08-04",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 732
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 146
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 407
+            }
+        ]
+    },
+    {
+        "event": "lalaua00007",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY206",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2341
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 468
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1301
+            }
+        ]
+    },
+    {
+        "event": "lalaua00008",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY207",
+        "eventDate": "2025-08-17",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1332
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 266
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 740
+            }
+        ]
+    },
+    {
+        "event": "lalaua00009",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY208",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 4039
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 808
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2244
+            }
+        ]
+    },
+    {
+        "event": "lalaua00010",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY209",
+        "eventDate": "2025-08-31",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2999
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 600
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1666
+            }
+        ]
+    },
+    {
+        "event": "lalaua00011",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY210",
+        "eventDate": "2025-08-30",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1985
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 397
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1103
+            }
+        ]
+    },
+    {
+        "event": "lalaua00012",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY211",
+        "eventDate": "2025-08-03",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1658
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 332
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 921
+            }
+        ]
+    },
+    {
+        "event": "lalaua00013",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY212",
+        "eventDate": "2025-08-22",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 962
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 192
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 534
+            }
+        ]
+    },
+    {
+        "event": "lalaua00014",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY213",
+        "eventDate": "2025-08-13",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 501
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 100
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 278
+            }
+        ]
+    },
+    {
+        "event": "lalaua00015",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY214",
+        "eventDate": "2025-08-31",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 624
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 125
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 347
+            }
+        ]
+    },
+    {
+        "event": "lalaua00016",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY215",
+        "eventDate": "2025-08-26",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2251
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 450
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1251
+            }
+        ]
+    },
+    {
+        "event": "lalaua00017",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY216",
+        "eventDate": "2025-08-19",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 859
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 172
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 477
+            }
+        ]
+    },
+    {
+        "event": "lalaua00018",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY217",
+        "eventDate": "2025-08-01",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2808
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 562
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1560
+            }
+        ]
+    },
+    {
+        "event": "lalaua00019",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY218",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2608
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 522
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1449
+            }
+        ]
+    },
+    {
+        "event": "lalaua00020",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY219",
+        "eventDate": "2025-08-08",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 683
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 137
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 379
+            }
+        ]
+    },
+    {
+        "event": "lalaua00021",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY220",
+        "eventDate": "2025-08-09",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 603
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 121
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 335
+            }
+        ]
+    },
+    {
+        "event": "lalaua00022",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY221",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2748
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 550
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1527
+            }
+        ]
+    },
+    {
+        "event": "lalaua00023",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY222",
+        "eventDate": "2025-08-05",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2571
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 514
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1428
+            }
+        ]
+    },
+    {
+        "event": "lalaua00024",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY223",
+        "eventDate": "2025-08-24",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 912
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 182
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 507
+            }
+        ]
+    },
+    {
+        "event": "lalaua00025",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY224",
+        "eventDate": "2025-08-14",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1811
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 362
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1006
+            }
+        ]
+    },
+    {
+        "event": "lalaua00026",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY225",
+        "eventDate": "2025-08-09",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1829
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 366
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1016
+            }
+        ]
+    },
+    {
+        "event": "lalaua00027",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY226",
+        "eventDate": "2025-08-05",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 698
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 140
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 388
+            }
+        ]
+    },
+    {
+        "event": "lalaua00028",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY227",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 579
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 116
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 322
+            }
+        ]
+    },
+    {
+        "event": "lalaua00029",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY228",
+        "eventDate": "2025-08-30",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1482
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 296
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 823
+            }
+        ]
+    },
+    {
+        "event": "lalaua00030",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY229",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 914
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 183
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 508
+            }
+        ]
+    },
+    {
+        "event": "lalaua00031",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY230",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 819
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 164
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 455
+            }
+        ]
+    },
+    {
+        "event": "lalaua00032",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY231",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 781
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 156
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 434
+            }
+        ]
+    },
+    {
+        "event": "lalaua00033",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY232",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 822
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 164
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 457
+            }
+        ]
+    },
+    {
+        "event": "lalaua00034",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY233",
+        "eventDate": "2025-08-12",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1320
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 264
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 733
+            }
+        ]
+    },
+    {
+        "event": "lalaua00035",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY234",
+        "eventDate": "2025-08-31",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 931
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 186
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 517
+            }
+        ]
+    },
+    {
+        "event": "lalaua00036",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY235",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 791
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 158
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 439
+            }
+        ]
+    },
+    {
+        "event": "lalaua00037",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY236",
+        "eventDate": "2025-08-09",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 899
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 180
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 499
+            }
+        ]
+    },
+    {
+        "event": "lalaua00038",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY237",
+        "eventDate": "2025-08-02",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1568
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 314
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 871
+            }
+        ]
+    },
+    {
+        "event": "lalaua00039",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY238",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1541
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 308
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 856
+            }
+        ]
+    },
+    {
+        "event": "lalaua00040",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY239",
+        "eventDate": "2025-08-15",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 4136
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 827
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2298
+            }
+        ]
+    },
+    {
+        "event": "lalaua00041",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY240",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1191
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 238
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 662
+            }
+        ]
+    },
+    {
+        "event": "lalaua00042",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY241",
+        "eventDate": "2025-08-12",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 868
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 174
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 482
+            }
+        ]
+    },
+    {
+        "event": "lalaua00043",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY242",
+        "eventDate": "2025-08-04",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1002
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 200
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 557
+            }
+        ]
+    },
+    {
+        "event": "lalaua00044",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY243",
+        "eventDate": "2025-08-01",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 783
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 157
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 435
+            }
+        ]
+    },
+    {
+        "event": "lalaua00045",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY244",
+        "eventDate": "2025-08-18",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 784
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 157
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 436
+            }
+        ]
+    },
+    {
+        "event": "lalaua00046",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY245",
+        "eventDate": "2025-08-21",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1986
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 397
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1103
+            }
+        ]
+    },
+    {
+        "event": "lalaua00047",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY246",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1230
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 246
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 683
+            }
+        ]
+    },
+    {
+        "event": "lalaua00048",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY247",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 516
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 103
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 287
+            }
+        ]
+    },
+    {
+        "event": "lalaua00049",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY248",
+        "eventDate": "2025-08-29",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 688
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 138
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 382
+            }
+        ]
+    },
+    {
+        "event": "lalaua00050",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY249",
+        "eventDate": "2025-08-30",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 531
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 106
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 295
+            }
+        ]
+    },
+    {
+        "event": "lalaua00051",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY250",
+        "eventDate": "2025-08-07",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 925
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 185
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 514
+            }
+        ]
+    },
+    {
+        "event": "lalaua00052",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY251",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 4671
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 934
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2595
+            }
+        ]
+    },
+    {
+        "event": "lalaua00053",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY252",
+        "eventDate": "2025-08-12",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 489
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 98
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 272
+            }
+        ]
+    },
+    {
+        "event": "lalaua00054",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY253",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 569
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 114
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 316
+            }
+        ]
+    },
+    {
+        "event": "lalaua00055",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY254",
+        "eventDate": "2025-08-02",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 529
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 106
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 294
+            }
+        ]
+    },
+    {
+        "event": "lalaua00056",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY255",
+        "eventDate": "2025-08-22",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 578
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 116
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 321
+            }
+        ]
+    },
+    {
+        "event": "lalaua00057",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY256",
+        "eventDate": "2025-08-22",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 970
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 194
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 539
+            }
+        ]
+    },
+    {
+        "event": "lalaua00058",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY257",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1545
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 309
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 858
+            }
+        ]
+    },
+    {
+        "event": "lalaua00059",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY258",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 692
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 138
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 384
+            }
+        ]
+    },
+    {
+        "event": "lalaua00060",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY259",
+        "eventDate": "2025-08-26",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1371
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 274
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 762
+            }
+        ]
+    },
+    {
+        "event": "lalaua00061",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY260",
+        "eventDate": "2025-08-24",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2366
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 473
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1314
+            }
+        ]
+    },
+    {
+        "event": "lalaua00062",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY261",
+        "eventDate": "2025-08-19",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2103
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 421
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1168
+            }
+        ]
+    },
+    {
+        "event": "lalaua00063",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY262",
+        "eventDate": "2025-08-17",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 654
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 131
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 363
+            }
+        ]
+    },
+    {
+        "event": "lalaua00064",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY263",
+        "eventDate": "2025-08-21",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 757
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 151
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 421
+            }
+        ]
+    },
+    {
+        "event": "lalaua00065",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY264",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 945
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 189
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 525
+            }
+        ]
+    },
+    {
+        "event": "lalaua00066",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY265",
+        "eventDate": "2025-08-03",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 823
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 165
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 457
+            }
+        ]
+    },
+    {
+        "event": "lalaua00067",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY266",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 543
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 109
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 302
+            }
+        ]
+    },
+    {
+        "event": "lalaua00068",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY267",
+        "eventDate": "2025-08-26",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 961
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 192
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 534
+            }
+        ]
+    },
+    {
+        "event": "lalaua00069",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY268",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 398
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 80
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 221
+            }
+        ]
+    },
+    {
+        "event": "lalaua00070",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY269",
+        "eventDate": "2025-08-18",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1862
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 372
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1034
+            }
+        ]
+    },
+    {
+        "event": "lalaua00071",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY270",
+        "eventDate": "2025-08-10",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 389
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 78
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 216
+            }
+        ]
+    },
+    {
+        "event": "lalaua00072",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY271",
+        "eventDate": "2025-08-18",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2099
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 420
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1166
+            }
+        ]
+    },
+    {
+        "event": "lalaua00073",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY272",
+        "eventDate": "2025-08-10",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 621
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 124
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 345
+            }
+        ]
+    },
+    {
+        "event": "lalaua00074",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY273",
+        "eventDate": "2025-08-29",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 3801
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 760
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2112
+            }
+        ]
+    },
+    {
+        "event": "lalaua00075",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY274",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2864
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 573
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1591
+            }
+        ]
+    },
+    {
+        "event": "lalaua00076",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY275",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2032
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 406
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1129
+            }
+        ]
+    },
+    {
+        "event": "lalaua00077",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY276",
+        "eventDate": "2025-08-15",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 641
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 128
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 356
+            }
+        ]
+    },
+    {
+        "event": "lalaua00078",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY277",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 463
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 93
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 257
+            }
+        ]
+    },
+    {
+        "event": "lalaua00079",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY278",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1076
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 215
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 598
+            }
+        ]
+    },
+    {
+        "event": "lalaua00080",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY279",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 591
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 118
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 328
+            }
+        ]
+    },
+    {
+        "event": "lalaua00081",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY280",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1955
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 391
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1086
+            }
+        ]
+    },
+    {
+        "event": "lalaua00082",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY281",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 349
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 70
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 194
+            }
+        ]
+    },
+    {
+        "event": "lalaua00083",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY282",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 681
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 136
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 378
+            }
+        ]
+    },
+    {
+        "event": "lalaua00084",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY283",
+        "eventDate": "2025-08-21",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 473
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 95
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 263
+            }
+        ]
+    },
+    {
+        "event": "lalaua00085",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY284",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 947
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 189
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 526
+            }
+        ]
+    },
+    {
+        "event": "lalaua00086",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY285",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2082
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 416
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1157
+            }
+        ]
+    },
+    {
+        "event": "lalaua00087",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY286",
+        "eventDate": "2025-08-04",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 343
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 69
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 191
+            }
+        ]
+    },
+    {
+        "event": "lalaua00088",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY287",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 582
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 116
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 323
+            }
+        ]
+    },
+    {
+        "event": "lalaua00089",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY288",
+        "eventDate": "2025-08-21",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 401
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 80
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 223
+            }
+        ]
+    },
+    {
+        "event": "lalaua00090",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY289",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1872
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 374
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1040
+            }
+        ]
+    },
+    {
+        "event": "lalaua00091",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY290",
+        "eventDate": "2025-08-03",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2631
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 526
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1462
+            }
+        ]
+    },
+    {
+        "event": "lalaua00092",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY291",
+        "eventDate": "2025-08-17",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1288
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 258
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 716
+            }
+        ]
+    },
+    {
+        "event": "lalaua00093",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY292",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 3973
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 795
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2207
+            }
+        ]
+    },
+    {
+        "event": "lalaua00094",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY293",
+        "eventDate": "2025-08-10",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1159
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 232
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 644
+            }
+        ]
+    },
+    {
+        "event": "lalaua00095",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY294",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 742
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 148
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 412
+            }
+        ]
+    },
+    {
+        "event": "lalaua00096",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY295",
+        "eventDate": "2025-08-29",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 651
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 130
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 362
+            }
+        ]
+    },
+    {
+        "event": "lalaua00097",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY296",
+        "eventDate": "2025-08-22",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1035
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 207
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 575
+            }
+        ]
+    },
+    {
+        "event": "lalaua00098",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY297",
+        "eventDate": "2025-08-03",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 670
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 134
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 372
+            }
+        ]
+    },
+    {
+        "event": "lalaua00099",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY298",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 459
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 92
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 255
+            }
+        ]
+    },
+    {
+        "event": "lalaua00100",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY299",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 389
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 78
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 216
+            }
+        ]
+    },
+    {
+        "event": "lalaua00101",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY300",
+        "eventDate": "2025-08-08",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2869
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 574
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1594
+            }
+        ]
+    },
+    {
+        "event": "lalaua00102",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY301",
+        "eventDate": "2025-08-26",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 683
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 137
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 379
+            }
+        ]
+    },
+    {
+        "event": "lalaua00103",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY302",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 948
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 190
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 527
+            }
+        ]
+    },
+    {
+        "event": "lalaua00104",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY303",
+        "eventDate": "2025-08-07",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1562
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 312
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 868
+            }
+        ]
+    },
+    {
+        "event": "lalaua00105",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY304",
+        "eventDate": "2025-08-01",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 389
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 78
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 216
+            }
+        ]
+    },
+    {
+        "event": "lalaua00106",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY305",
+        "eventDate": "2025-08-13",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 3130
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 626
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1739
+            }
+        ]
+    },
+    {
+        "event": "lalaua00107",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY306",
+        "eventDate": "2025-08-16",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2365
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 473
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1314
+            }
+        ]
+    },
+    {
+        "event": "lalaua00108",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY307",
+        "eventDate": "2025-08-08",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 742
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 148
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 412
+            }
+        ]
+    },
+    {
+        "event": "lalaua00109",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY308",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1121
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 224
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 623
+            }
+        ]
+    },
+    {
+        "event": "lalaua00110",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY309",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 4664
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 933
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2591
+            }
+        ]
+    },
+    {
+        "event": "lalaua00111",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY310",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1210
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 242
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 672
+            }
+        ]
+    },
+    {
+        "event": "lalaua00112",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY311",
+        "eventDate": "2025-08-30",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 236
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 47
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 131
+            }
+        ]
+    },
+    {
+        "event": "lalaua00113",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY312",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 651
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 130
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 362
+            }
+        ]
+    },
+    {
+        "event": "lalaua00114",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY313",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 415
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 83
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 231
+            }
+        ]
+    },
+    {
+        "event": "lalaua00115",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY314",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1889
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 378
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1049
+            }
+        ]
+    },
+    {
+        "event": "lalaua00116",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY315",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 640
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 128
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 356
+            }
+        ]
+    },
+    {
+        "event": "lalaua00117",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY316",
+        "eventDate": "2025-08-15",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 860
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 172
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 478
+            }
+        ]
+    },
+    {
+        "event": "lalaua00118",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY317",
+        "eventDate": "2025-08-04",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 451
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 90
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 251
+            }
+        ]
+    },
+    {
+        "event": "lalaua00119",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY318",
+        "eventDate": "2025-08-21",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2684
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 537
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1491
+            }
+        ]
+    },
+    {
+        "event": "lalaua00120",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY319",
+        "eventDate": "2025-08-30",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1032
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 206
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 573
+            }
+        ]
+    },
+    {
+        "event": "lalaua00121",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY320",
+        "eventDate": "2025-08-22",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 623
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 125
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 346
+            }
+        ]
+    },
+    {
+        "event": "lalaua00122",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY321",
+        "eventDate": "2025-08-12",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2247
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 449
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1248
+            }
+        ]
+    },
+    {
+        "event": "lalaua00123",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY322",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 2231
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 446
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1239
+            }
+        ]
+    },
+    {
+        "event": "lalaua00124",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY323",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 993
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 199
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 552
+            }
+        ]
+    },
+    {
+        "event": "lalaua00125",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY324",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 4656
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 931
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 2587
+            }
+        ]
+    },
+    {
+        "event": "lalaua00126",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY325",
+        "eventDate": "2025-08-02",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1234
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 247
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 686
+            }
+        ]
+    },
+    {
+        "event": "lalaua00127",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY326",
+        "eventDate": "2025-08-20",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1097
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 219
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 609
+            }
+        ]
+    },
+    {
+        "event": "lalaua00128",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY327",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 643
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 129
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 357
+            }
+        ]
+    },
+    {
+        "event": "lalaua00129",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY328",
+        "eventDate": "2025-08-05",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 927
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 185
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 515
+            }
+        ]
+    },
+    {
+        "event": "lalaua00130",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY329",
+        "eventDate": "2025-08-28",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 661
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 132
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 367
+            }
+        ]
+    },
+    {
+        "event": "lalaua00131",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY330",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 562
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 112
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 312
+            }
+        ]
+    },
+    {
+        "event": "lalaua00132",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY331",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1033
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 207
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 574
+            }
+        ]
+    },
+    {
+        "event": "lalaua00133",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY332",
+        "eventDate": "2025-08-06",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 896
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 179
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 498
+            }
+        ]
+    },
+    {
+        "event": "lalaua00134",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY333",
+        "eventDate": "2025-08-04",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 956
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 191
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 531
+            }
+        ]
+    },
+    {
+        "event": "lalaua00135",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY334",
+        "eventDate": "2025-08-29",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 738
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 148
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 410
+            }
+        ]
+    },
+    {
+        "event": "lalaua00136",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY335",
+        "eventDate": "2025-08-02",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1386
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 277
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 770
+            }
+        ]
+    },
+    {
+        "event": "lalaua00137",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY336",
+        "eventDate": "2025-08-03",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1041
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 208
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 578
+            }
+        ]
+    },
+    {
+        "event": "lalaua00138",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY337",
+        "eventDate": "2025-08-01",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 823
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 165
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 457
+            }
+        ]
+    },
+    {
+        "event": "lalaua00139",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY338",
+        "eventDate": "2025-08-07",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 823
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 165
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 457
+            }
+        ]
+    },
+    {
+        "event": "lalaua00140",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY339",
+        "eventDate": "2025-08-27",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1863
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 373
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1035
+            }
+        ]
+    },
+    {
+        "event": "lalaua00141",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY340",
+        "eventDate": "2025-08-25",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1248
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 250
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 693
+            }
+        ]
+    },
+    {
+        "event": "lalaua00142",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY341",
+        "eventDate": "2025-08-29",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 986
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 197
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 548
+            }
+        ]
+    },
+    {
+        "event": "lalaua00143",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY342",
+        "eventDate": "2025-08-11",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 3189
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 638
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 1772
+            }
+        ]
+    },
+    {
+        "event": "lalaua00144",
+        "program": "S1nW0O78sdH",
+        "orgUnit": "KEtysxeY343",
+        "eventDate": "2025-08-23",
+        "programStage": "AW4QFAgmq7z",
+        "status": "COMPLETED",
+        "dataValues": [
+            {
+                "dataElement": "q1PlyfRCfAK",
+                "value": 1650
+            },
+            {
+                "dataElement": "Rz7oN2rR69P",
+                "value": 330
+            },
+            {
+                "dataElement": "KN5DojAtVj7",
+                "value": 917
+            }
+        ]
+    }
+]

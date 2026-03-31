@@ -1,0 +1,60 @@
+{
+    "notFound": [
+        {
+            "id": "MOG00000003",
+            "name": "CS de Namige",
+            "level": 6,
+            "parent": "Namige sede",
+            "district": "Namige"
+        },
+        {
+            "id": "MOG00000026",
+            "name": "CS de Namige",
+            "level": 6,
+            "parent": "Naminane",
+            "district": "Namige"
+        },
+        {
+            "id": "MOG00000049",
+            "name": "CS de Xa-momade",
+            "level": 6,
+            "parent": "Namige sede",
+            "district": "Namige"
+        },
+        {
+            "id": "MOG00000059",
+            "name": "CS de Xa-Selemane",
+            "level": 6,
+            "parent": "Namige sede",
+            "district": "Namige"
+        },
+        {
+            "id": "MOG00000072",
+            "name": "Quixaxe Sede",
+            "level": 6,
+            "parent": "Quixaxe Sede",
+            "district": "Quixaxe"
+        },
+        {
+            "id": "MOG00000087",
+            "name": "Quixaxe Sede",
+            "level": 6,
+            "parent": "Micolene",
+            "district": "Quixaxe"
+        },
+        {
+            "id": "MOG00000103",
+            "name": "CS de Mepeone",
+            "level": 6,
+            "parent": "Mepeone",
+            "district": "Quixaxe"
+        },
+        {
+            "id": "MOG00000115",
+            "name": "CS de Perequexo",
+            "level": 6,
+            "parent": "Quixaxe Sede",
+            "district": "Quixaxe"
+        }
+    ]
+}

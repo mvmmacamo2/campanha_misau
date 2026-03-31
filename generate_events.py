@@ -166,10 +166,10 @@ if __name__ == "__main__":
     # create_mussoril_events()
     # create_nacala_events()
     create_events_nacala(
-        'data/nacala.json',
+        'data/old/nacala.json',
         'nacala_events'
     )
     create_events_mussoril(
-        'data/mussoril.json',
+        'data/old/mussoril.json',
         'musorril_events'
     )

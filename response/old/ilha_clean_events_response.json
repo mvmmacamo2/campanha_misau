@@ -1,0 +1,789 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "message": "Import was successful.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "SUCCESS",
+        "imported": 0,
+        "updated": 53,
+        "deleted": 0,
+        "ignored": 0,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00001",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00002",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00003",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00004",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00005",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00006",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00007",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00008",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00009",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00010",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00011",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00012",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00013",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00014",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00015",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00016",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00017",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00018",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00019",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00020",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00021",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00022",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00023",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00024",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00025",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00026",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00027",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00028",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00029",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00030",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00031",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00032",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00033",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00034",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00035",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00036",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00037",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00038",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00039",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00040",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00041",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00042",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00043",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00044",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00045",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00046",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00047",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00048",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00049",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00050",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00051",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00052",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "ilhacl00053",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/ilhacl00053"
+            }
+        ],
+        "total": 53
+    }
+}

@@ -1,0 +1,3911 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "message": "Import was successful.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "SUCCESS",
+        "imported": 0,
+        "updated": 276,
+        "deleted": 0,
+        "ignored": 0,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00001",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00002",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00003",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00004",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00005",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00006",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00007",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00008",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00009",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00010",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00011",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00012",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00013",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00014",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00015",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00016",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00017",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00018",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00019",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00020",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00021",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00022",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00023",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00024",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00025",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00026",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00027",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00028",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00029",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00030",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00031",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00032",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00033",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00034",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00035",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00036",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00037",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00038",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00039",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00040",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00041",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00042",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00043",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00044",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00045",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00046",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00047",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00048",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00049",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00050",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00051",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00052",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00053",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00053"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00054",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00054"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00055",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00055"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00056",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00056"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00057",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00057"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00058",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00058"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00059",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00059"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00060",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00060"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00061",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00061"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00062",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00062"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00063",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00063"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00064",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00064"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00065",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00065"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00066",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00066"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00067",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00067"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00068",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00068"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00069",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00069"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00070",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00070"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00071",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00071"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00072",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00072"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00073",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00073"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00074",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00074"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00075",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00075"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00076",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00076"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00077",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00077"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00078",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00078"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00079",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00079"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00080",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00080"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00081",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00081"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00082",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00082"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00083",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00083"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00084",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00084"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00085",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00085"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00086",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00086"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00087",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00087"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00088",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00088"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00089",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00089"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00090",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00090"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00091",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00091"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00092",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00092"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00093",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00093"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00094",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00094"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00095",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00095"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00096",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00096"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00097",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00097"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00098",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00098"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00099",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00099"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00100",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00100"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00101",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00101"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00102",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00102"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00103",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00103"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00104",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00104"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00105",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00105"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00106",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00106"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00107",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00107"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00108",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00108"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00109",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00109"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00110",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00110"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00111",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00111"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00112",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00112"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00113",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00113"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00114",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00114"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00115",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00115"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00116",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00116"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00117",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00117"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00118",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00118"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00119",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00119"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00120",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00120"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00121",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00121"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00122",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00122"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00123",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00123"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00124",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00124"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00125",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00125"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00126",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00126"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00127",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00127"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00128",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00128"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00129",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00129"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00130",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00130"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00131",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00131"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00132",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00132"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00133",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00133"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00134",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00134"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00135",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00135"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00136",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00136"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00137",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00137"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00138",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00138"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00139",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00139"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00140",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00140"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00141",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00141"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00142",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00142"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00143",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00143"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00144",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00144"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00145",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00145"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00146",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00146"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00147",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00147"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00148",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00148"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00149",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00149"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00150",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00150"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00151",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00151"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00152",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00152"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00153",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00153"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00154",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00154"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00155",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00155"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00156",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00156"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00157",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00157"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00158",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00158"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00159",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00159"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00160",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00160"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00161",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00161"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00162",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00162"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00163",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00163"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00164",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00164"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00165",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00165"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00166",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00166"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00167",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00167"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00168",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00168"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00169",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00169"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00170",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00170"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00171",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00171"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00172",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00172"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00173",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00173"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00174",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00174"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00175",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00175"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00176",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00176"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00177",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00177"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00178",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00178"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00179",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00179"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00180",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00180"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00181",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00181"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00182",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00182"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00183",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00183"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00184",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00184"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00185",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00185"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00186",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00186"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00187",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00187"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00188",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00188"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00189",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00189"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00190",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00190"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00191",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00191"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00192",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00192"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00193",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00193"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00194",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00194"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00195",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00195"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00196",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00196"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00197",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00197"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00198",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00198"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00199",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00199"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00200",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00200"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00201",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00201"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00202",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00202"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00203",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00203"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00204",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00204"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00205",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00205"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00206",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00206"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00207",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00207"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00208",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00208"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00209",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00209"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00210",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00210"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00211",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00211"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00212",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00212"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00213",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00213"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00214",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00214"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00215",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00215"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00216",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00216"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00217",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00217"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00218",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00218"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00219",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00219"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00220",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00220"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00221",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00221"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00222",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00222"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00223",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00223"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00224",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00224"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00225",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00225"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00226",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00226"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00227",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00227"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00228",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00228"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00229",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00229"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00230",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00230"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00231",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00231"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00232",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00232"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00233",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00233"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00234",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00234"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00235",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00235"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00236",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00236"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00237",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00237"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00238",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00238"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00239",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00239"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00240",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00240"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00241",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00241"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00242",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00242"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00243",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00243"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00244",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00244"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00245",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00245"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00246",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00246"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00247",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00247"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00248",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00248"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00249",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00249"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00250",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00250"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00251",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00251"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00252",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00252"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00253",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00253"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00254",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00254"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00255",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00255"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00256",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00256"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00257",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00257"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00258",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00258"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00259",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00259"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00260",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00260"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00261",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00261"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00262",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00262"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00263",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00263"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00264",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00264"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00265",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00265"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00266",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00266"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00267",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00267"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00268",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00268"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00269",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00269"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00270",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00270"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00271",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00271"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00272",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00272"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00273",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00273"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00274",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00274"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00275",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00275"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "malema00276",
+                "href": "https://ccu.misau.gov.mz/treino/api/events/malema00276"
+            }
+        ],
+        "total": 276
+    }
+}

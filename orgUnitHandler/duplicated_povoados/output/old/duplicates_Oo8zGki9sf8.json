@@ -1,0 +1,113 @@
+{
+  "districtOu": "Oo8zGki9sf8",
+  "healthFacilities": [
+    {
+      "cs_id": "o18yFAiRSLk",
+      "cs_name": "CS Intome",
+      "duplicates": [
+        {
+          "name": "muhula",
+          "items": [
+            {
+              "id": "kjGjrioe289",
+              "name": "Muhula"
+            },
+            {
+              "id": "kjGjrioe295",
+              "name": "Muhula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cs_id": "XXr8uouV8D4",
+      "cs_name": "CS Muaquiua",
+      "duplicates": [
+        {
+          "name": "nacuadane",
+          "items": [
+            {
+              "id": "kjGjrioe263",
+              "name": "Nacuadane"
+            },
+            {
+              "id": "kjGjrioe265",
+              "name": "Nacuadane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cs_id": "GIGxJHBpkAK",
+      "cs_name": "CS Mugeba",
+      "duplicates": [
+        {
+          "name": "nabado",
+          "items": [
+            {
+              "id": "kjGjrioe211",
+              "name": "Nabado"
+            },
+            {
+              "id": "kjGjrioe220",
+              "name": "Nabado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cs_id": "OawoGhDwlwh",
+      "cs_name": "CS Namagoa",
+      "duplicates": [
+        {
+          "name": "medatube",
+          "items": [
+            {
+              "id": "kjGjrioe103",
+              "name": "Medatube"
+            },
+            {
+              "id": "kjGjrioe104",
+              "name": "Medatube"
+            }
+          ]
+        },
+        {
+          "name": "muilingue",
+          "items": [
+            {
+              "id": "kjGjrioe100",
+              "name": "Muilingue"
+            },
+            {
+              "id": "kjGjrioe107",
+              "name": "Muilingue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cs_id": "loP8Lmq4nQi",
+      "cs_name": "CS Pedreira",
+      "duplicates": [
+        {
+          "name": "mperussa",
+          "items": [
+            {
+              "id": "kjGjrioe049",
+              "name": "Mperussa"
+            },
+            {
+              "id": "kjGjrioe071",
+              "name": "Mperussa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

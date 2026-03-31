@@ -8,7 +8,7 @@ from pathlib import Path
 
 # ORG_FILE = Path("destiny/orgUnits.json")
 ORG_FILE = Path("destiny/erati_orgUnit.json")
-MAP_FILE = Path("../../data/mapping.json")
+MAP_FILE = Path("../../data/old/mapping.json")
 OUT_FILE = Path("../../orgs/orgUnits_updated.json")
 
 def normalize_name(s: str) -> str:

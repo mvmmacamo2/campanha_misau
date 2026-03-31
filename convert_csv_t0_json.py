@@ -35,12 +35,15 @@ if __name__ == '__main__':
     # save_json(data1, 'mossuril.json')
     # save_json(data2, 'nacala_velha.json')
     # segunda etapa das metas
-    data_nacala = read_csv_file('origin/nacala.csv')
-    save_json(data_nacala, 'data/nacala.json')
-    data_nacala = read_csv_file('origin/mossuril.csv')
-    save_json(data_nacala, 'data/mussoril.json')
+    # data_nacala = read_csv_file('origin/clean/liupo_clean.csv')
+    # save_json(data_nacala, 'data/liupo.json')
+    # data_nacala = read_csv_file('origin/clean/old/mossuril.csv')
+    # save_json(data_nacala, 'data/mussoril.json')
 
     # data_nacala = read_csv_file('origin/nacala_velha_novo_04_09_2025.csv')
     # save_json(data_nacala, 'data/nacala_velha_novo_04_09_2025.json')
+
+    data_nacala = read_csv_file('origin/PENDING/fernando2.csv')
+    save_json(data_nacala, 'data/old/final_marks2.json')
 
     print("Adding Data")

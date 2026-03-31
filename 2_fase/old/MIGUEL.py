@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Caminho do arquivo original
-input_file = "../../origin/rapale.csv"
-output_file = "../../origin/clean/rapale_clean.csv"
+input_file = "../../old/old/rapale.csv"
+output_file = "../../old/old/rapale_clean.csv"
 
 # Lê o CSV (com separador vírgula, ignorando linhas extras)
 df = pd.read_csv(input_file, sep=",", dtype=str, skip_blank_lines=True)

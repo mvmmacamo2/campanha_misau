@@ -22,7 +22,7 @@ def post_events(origin_file, destination_response_name):
 
     # res = requests.post(url, data=json.dumps(
     #     {
-    #         'events': new_events_final_result
+    #         'events_metas': new_events_final_result
     #     }
     # ), headers=api_headers, verify=False)
 

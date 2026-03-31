@@ -3,7 +3,7 @@ import unicodedata
 from pathlib import Path
 
 UPDATED_DIR = Path("../orgs")
-US_FILE = Path("../../data/unidadeSanitaria.json")
+US_FILE = Path("../../data/old/unidadeSanitaria.json")
 OUTPUT_DIR = Path("../orgs_fixed")
 UNMAPPED_FILE = Path("backup_orgs/unidades_nao_mapeadas.json")
 

@@ -31,4 +31,4 @@ def update_parents(orgunits_file, mapping_file, output_file):
 
 if __name__ == "__main__":
     # update_parents("destiny/orgUnits.json", "data/mapping.json", "orgs/orgUnits_updated.json")
-    update_parents("destiny/erati_orgUnit.json", "../../data/mapping.json", "orgs/orgUnits_updated.json")
+    update_parents("destiny/erati_orgUnit.json", "../../data/old/mapping.json", "orgs/orgUnits_updated.json")

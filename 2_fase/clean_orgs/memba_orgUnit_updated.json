@@ -1453,14 +1453,14 @@
             "level": 5
         },
         {
-            "id": "dUcryHHgSv7",
-            "name": "CS Lúrio",
-            "shortName": "CS Lúrio",
+            "id": "lBYa15T4lxR",
+            "name": "CS Lurio",
+            "shortName": "CS Lurio",
             "parent": {
                 "id": "MEM00000132"
             },
             "openingDate": "2025-10-05",
-            "code": "1010217",
+            "code": "1030909",
             "level": 6
         },
         {
@@ -1468,7 +1468,7 @@
             "name": "1o de Maio",
             "shortName": "1o de Maio",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1479,7 +1479,7 @@
             "name": "Acareriene",
             "shortName": "Acareriene",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1490,7 +1490,7 @@
             "name": "Cocotone",
             "shortName": "Cocotone",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1501,7 +1501,7 @@
             "name": "Coge",
             "shortName": "Coge",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1512,7 +1512,7 @@
             "name": "Cucune",
             "shortName": "Cucune",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1523,7 +1523,7 @@
             "name": "Josina Machel",
             "shortName": "Josina Machel",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1534,7 +1534,7 @@
             "name": "Mampacaia",
             "shortName": "Mampacaia",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1545,7 +1545,7 @@
             "name": "Mitopue",
             "shortName": "Mitopue",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1556,7 +1556,7 @@
             "name": "Murepele",
             "shortName": "Murepele",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1567,7 +1567,7 @@
             "name": "Niculapazo",
             "shortName": "Niculapazo",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1578,7 +1578,7 @@
             "name": "Sala",
             "shortName": "Sala",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1589,7 +1589,7 @@
             "name": "Serissa",
             "shortName": "Serissa",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1600,7 +1600,7 @@
             "name": "Talalane",
             "shortName": "Talalane",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1611,7 +1611,7 @@
             "name": "Malucune",
             "shortName": "Malucune",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1622,7 +1622,7 @@
             "name": "Torge",
             "shortName": "Torge",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1633,7 +1633,7 @@
             "name": "Metacaua",
             "shortName": "Metacaua",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1644,7 +1644,7 @@
             "name": "Monari 2",
             "shortName": "Monari 2",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1655,7 +1655,7 @@
             "name": "Muricule",
             "shortName": "Muricule",
             "parent": {
-                "id": "dUcryHHgSv7"
+                "id": "lBYa15T4lxR"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2604,7 +2604,7 @@
                 "id": "MEM00000236"
             },
             "openingDate": "2025-10-05",
-            "code": "f69Q9zQvaY5",
+            "code": "",
             "level": 6
         },
         {
@@ -3231,7 +3231,7 @@
                 "id": "MEM00000293"
             },
             "openingDate": "2025-10-05",
-            "code": "qKztqGLknYh",
+            "code": "",
             "level": 6
         },
         {
@@ -4188,7 +4188,7 @@
                 "id": "MEM00000196"
             },
             "openingDate": "2025-10-05",
-            "code": "rqleyhoLiVh",
+            "code": "",
             "level": 6
         },
         {

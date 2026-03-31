@@ -14,7 +14,7 @@ def post_nacala_events():
 
     res = requests.post(url, data=json.dumps(
         {
-            'events': new_events_final_result
+            'events_metas': new_events_final_result
         }
     ), headers=api_headers, verify=False)
 
@@ -40,7 +40,7 @@ def post_mussoril_events():
 
     res = requests.post(url, data=json.dumps(
         {
-            'events': new_events_final_result
+            'events_metas': new_events_final_result
         }
     ), headers=api_headers, verify=False)
 
@@ -58,7 +58,8 @@ def post_mussoril_events():
 
 def post_events(origin_file, destination_response_name):
     # url = f'https://38.242.151.176/medicina/api/events'
-    url = f'https://ccu.misau.gov.mz/prod/api/events'
+    # url = f'https://ccu.misau.gov.mz/prod/api/events'
+    url = f'https://ccu.misau.gov.mz/treino/api/events'
 
     api_headers = {
         # 'Authorization': 'Basic ' + BASE_AUTH,
@@ -72,7 +73,7 @@ def post_events(origin_file, destination_response_name):
 
     res = requests.post(url, data=json.dumps(
         {
-            'events': new_events_final_result
+            'events_metas': new_events_final_result
         }
     ), headers=api_headers, verify=False)
 
@@ -89,19 +90,25 @@ def post_events(origin_file, destination_response_name):
 
 
 if __name__ == "__main__":
+    post_events(
+        'liupo_backup/liupo_events.json',
+        'events_response'
+    )
+
     # post_nacala_events()
     # post_mussoril_events()
     # post_events(
-    #     'events/nacala_velha_events_28_08_2025.json',
+    #     'events_metas/nacala_velha_events_28_08_2025.json',
     #     'nacala_velha_response_28_08_2025'
     # )
 
-    post_events(
-        'events/musorril_events.json',
-        'mussoril_response'
-    )
+    # post_events(
+    #     'events_metas/musorril_events.json',
+    #     'mussoril_response'
+    # )
 
-    post_events(
-        'events/nacala_events.json',
-        'nacala_response'
-    )
+    # post_events(
+    #     'events_metas/nacala_events.json',
+    #     'nacala_response'
+    # )
+

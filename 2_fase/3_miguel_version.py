@@ -125,7 +125,8 @@ def build_orgunits(data, prefix: str):
                 "shortName": us_name,
                 "parent": {"id": loc_id},
                 "openingDate": today,
-                "code": raw_us_id or "",
+                # "code": raw_us_id or "",
+                "code": "",
                 "level": 6
             })
         us_id = unidades[us_parent_key][us_key]["id"]

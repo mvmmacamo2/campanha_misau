@@ -1,0 +1,3181 @@
+{
+  "organisationUnits": [
+    {
+      "code": "381410",
+      "name": "Grudja",
+      "id": "HEotQC7lcOt"
+    },
+    {
+      "code": "200470",
+      "name": "Fingoe",
+      "id": "IpgyMf5wpIo"
+    },
+    {
+      "code": "33333",
+      "name": "Marara",
+      "id": "X0k2M7RgN23"
+    },
+    {
+      "code": "200601 - asg9aIblmr6",
+      "name": "CS Siluvo CSRII",
+      "id": "O7hrmPQMkpC"
+    },
+    {
+      "name": "PS Unango-Velho",
+      "id": "w66QbYRp6q5"
+    },
+    {
+      "code": "392266",
+      "name": "PS Bandeze",
+      "id": "LzfwIsoMsFQ"
+    },
+    {
+      "code": "201586",
+      "name": "Vila Nova da Fronteira",
+      "id": "S1ZTdlFVfPZ"
+    },
+    {
+      "code": "381401",
+      "name": "CS Socovinho",
+      "id": "MpgUCHaVxHH"
+    },
+    {
+      "code": "22222",
+      "name": "Doa",
+      "id": "IfVHcHwy7Id"
+    },
+    {
+      "code": "50139 - 22599",
+      "name": "Majune",
+      "id": "u20iQC7c5G8"
+    },
+    {
+      "code": "200615 - hFwwNnFm1B8",
+      "name": "CS Chamba",
+      "id": "yVukesfhN7e"
+    },
+    {
+      "code": "201178",
+      "name": "Jardim",
+      "id": "BWjLDyxZXfI"
+    },
+    {
+      "name": "HD Marrupa",
+      "id": "uiNH4hqjRhb"
+    },
+    {
+      "code": "200497 - dl9g8UYxk20",
+      "name": "CS Chiuala",
+      "id": "fDqUIAimXAL"
+    },
+    {
+      "code": "200036",
+      "name": "Militar",
+      "id": "WxLaeJcxNRu"
+    },
+    {
+      "code": "200463 - U8feQBluEhj",
+      "name": "CS Changara Sede",
+      "id": "L62WV6AxXbu"
+    },
+    {
+      "code": "321334",
+      "name": "Dengalenga",
+      "id": "bS9B71nmagc"
+    },
+    {
+      "code": "201287",
+      "name": "PS Mecualo",
+      "id": "RK9CfityL2g"
+    },
+    {
+      "code": "50106 - 22597",
+      "name": "Lago",
+      "id": "vTGaXSKqXhR"
+    },
+    {
+      "name": "PS Ngoo",
+      "id": "S3EREqOUNHV"
+    },
+    {
+      "code": "201081",
+      "name": "Chioco",
+      "id": "RtCR1xF5bmd"
+    },
+    {
+      "code": "200640",
+      "name": "Muanza - Sede",
+      "id": "BvO8KEbBPyn"
+    },
+    {
+      "code": "200504",
+      "name": "Chivuli",
+      "id": "A9mCO2oxe7i"
+    },
+    {
+      "name": "PS Tumpue",
+      "id": "yS5Apv1nP5V"
+    },
+    {
+      "code": "372316",
+      "name": "Senhabuzua",
+      "id": "Rp4NKSjSPUg"
+    },
+    {
+      "name": "Muatua",
+      "id": "Hyvgl39dJ9u"
+    },
+    {
+      "code": "323549",
+      "name": "Maringapansi",
+      "id": "OxP9dqDRzLe"
+    },
+    {
+      "code": "200619",
+      "name": "Luzalite",
+      "id": "waiTJH5eO3j"
+    },
+    {
+      "code": "200475 - DXrgpyCKD21",
+      "name": "CS Inhangoma",
+      "id": "XV1d4AS1A7z"
+    },
+    {
+      "name": "PS Xapalango",
+      "id": "abXI771JbWJ"
+    },
+    {
+      "code": "200523 - eSZjKIwHPYi",
+      "name": "CS Matsinho",
+      "id": "dVMKbEosMwp"
+    },
+    {
+      "code": "200957 - e9NQxtBNruk",
+      "name": "HP Tete",
+      "id": "cXKrZBbUhrD"
+    },
+    {
+      "code": "392262",
+      "name": "Teteriane CS",
+      "id": "NBHKB0BK5yR"
+    },
+    {
+      "code": "200571",
+      "name": "Macossa Sede",
+      "id": "bOejhQv4lSE"
+    },
+    {
+      "code": "381419",
+      "name": "Chipalapala",
+      "id": "NcQCxkfSQml"
+    },
+    {
+      "name": "HD Mandimba",
+      "id": "KAAMHmJeG5w"
+    },
+    {
+      "code": "200465",
+      "name": "Degue",
+      "id": "SNbQd66spNQ"
+    },
+    {
+      "code": "200487",
+      "name": "Traquino",
+      "id": "hCSj09gU4xg"
+    },
+    {
+      "code": "200629 - XFEHZnnEGkT",
+      "name": "CS Sena",
+      "id": "wqEd97U0K52"
+    },
+    {
+      "code": "201697",
+      "name": "Catondo",
+      "id": "c3npuvdLgs4"
+    },
+    {
+      "code": "200933 - EPTS Site",
+      "name": "HR Ulongue",
+      "id": "lO1ZOpovYiZ"
+    },
+    {
+      "code": "11111",
+      "name": "EP Provincial de Sofala",
+      "id": "ozOL96IT1VZ"
+    },
+    {
+      "code": "200172",
+      "name": "CS Maua",
+      "id": "lY6t1xKdqIR"
+    },
+    {
+      "code": "200186",
+      "name": "PS Missisi",
+      "id": "PRDv4LS0Kx9"
+    },
+    {
+      "code": "200496",
+      "name": "Cagore",
+      "id": "A7BPKIdsiTa"
+    },
+    {
+      "code": "201858 - dSJcUkmJWvZ",
+      "name": "CS Samora Machel",
+      "id": "t9RIGm3h8DV"
+    },
+    {
+      "name": "PS Mutaparata",
+      "id": "kjS6Oloh0XT"
+    },
+    {
+      "name": "PS Massenguesse",
+      "id": "SatC5AVcZ4t"
+    },
+    {
+      "code": "200593 - tNf8m963xKK",
+      "name": "CS Macurungo",
+      "id": "C7aNdIzrk1P"
+    },
+    {
+      "code": "201458",
+      "name": "PS Nsizi",
+      "id": "hagQuP7DrCl"
+    },
+    {
+      "code": "200170",
+      "name": "PS Malemia",
+      "id": "xSRzOj91Qwz"
+    },
+    {
+      "code": "50062 - 32598",
+      "name": "Cidade de Lichinga",
+      "id": "ZUv83fECidN"
+    },
+    {
+      "name": "Mucombezi",
+      "id": "a7v7SnzjuCV"
+    },
+    {
+      "code": "50141 - 22600",
+      "name": "Mandimba",
+      "id": "nYUEkurPul3"
+    },
+    {
+      "code": "50069 - 22616",
+      "name": "Dondo",
+      "id": "y1QLdwaMX8k"
+    },
+    {
+      "code": "262555",
+      "name": "CS Noere",
+      "id": "PgJFpbyv5NP"
+    },
+    {
+      "code": "201271",
+      "name": "CS Mavago",
+      "id": "gxAGgnUERAL"
+    },
+    {
+      "name": "Manica",
+      "id": "NBe6AbBRJKh"
+    },
+    {
+      "code": "201203",
+      "name": "Luia",
+      "id": "M0xODcekMTu"
+    },
+    {
+      "code": "200481 - P91Rf8wCj7Z",
+      "name": "CS Nº 1 - Bairro Magaia",
+      "id": "RxiHBnSddHb"
+    },
+    {
+      "code": "200171",
+      "name": "PS Meloloca",
+      "id": "XsyjYCfOnBH"
+    },
+    {
+      "code": "200668",
+      "name": "Centro de Saude de Kapasseni",
+      "id": "xEOXOC5nTuC"
+    },
+    {
+      "code": "392268",
+      "name": "PS Nairubi",
+      "id": "ZS37H8TwRLw"
+    },
+    {
+      "name": "PS Aquibo",
+      "id": "GypWHs8m5As"
+    },
+    {
+      "code": "201439",
+      "name": "Nhampoca",
+      "id": "v5JEuvHuYZL"
+    },
+    {
+      "code": "200642",
+      "name": "Tsituculo",
+      "id": "JSX32h31mss"
+    },
+    {
+      "code": "201028 - lUDMkJxSxHL",
+      "name": "CS Daque",
+      "id": "NE3tEHxUcic"
+    },
+    {
+      "code": "200034",
+      "name": "Nhacalapho",
+      "id": "msHFeVNPTcj"
+    },
+    {
+      "name": "CS Mungane",
+      "id": "fuIaGOoUsjF"
+    },
+    {
+      "code": "201400",
+      "name": "PS Namicunde",
+      "id": "bchc3r1ocaO"
+    },
+    {
+      "code": "200508",
+      "name": "Nhamachato",
+      "id": "iNI8r1llYhk"
+    },
+    {
+      "code": "360238",
+      "name": "Muhoa",
+      "id": "rIO7KqlxHcu"
+    },
+    {
+      "code": "321340",
+      "name": "CS Boroma",
+      "id": "ycAlTqb07v0"
+    },
+    {
+      "code": "201301",
+      "name": "CS Messumba",
+      "id": "F5hcmTLh7Yf"
+    },
+    {
+      "code": "200168",
+      "name": "CS Macaloge",
+      "id": "OAoFlAgs5Tp"
+    },
+    {
+      "name": "PS Assumane",
+      "id": "SE4YaqUdxO7"
+    },
+    {
+      "code": "200635",
+      "name": "Tsiquiri PS",
+      "id": "J1LEdDkbHhj"
+    },
+    {
+      "code": "201848",
+      "name": "Kalipale",
+      "id": "RNxfN4yvNyJ"
+    },
+    {
+      "code": "200646",
+      "name": "Centro de Saude de Inhaveninga",
+      "id": "PpBi9a2q8VP"
+    },
+    {
+      "name": "DPM SOFALA",
+      "id": "rWIcbM5vs75"
+    },
+    {
+      "code": "50137 - 22629",
+      "name": "Magoe",
+      "id": "T2GEGKPuS87"
+    },
+    {
+      "code": "200476",
+      "name": "Maconge",
+      "id": "F83LzvClVv1"
+    },
+    {
+      "code": "200182",
+      "name": "CS Marrupa",
+      "id": "lSogizwuP6Z"
+    },
+    {
+      "name": "PS Majiga",
+      "id": "hsQyIVFgOKI"
+    },
+    {
+      "code": "201654",
+      "name": "Campange",
+      "id": "aahI1kWFXeq"
+    },
+    {
+      "code": "200586 - nYIBsKHueFr",
+      "name": "CS Hoode",
+      "id": "xeRs7aXKnm2"
+    },
+    {
+      "code": "201325",
+      "name": "CS Muandiua",
+      "id": "gAAmNbEPkN0"
+    },
+    {
+      "code": "372315",
+      "name": "Nhambondo",
+      "id": "sz85b7t7lbV"
+    },
+    {
+      "code": "200499 - l7dBO27dhA6",
+      "name": "CS 1 º de Maio",
+      "id": "ZPCgEihjMiy"
+    },
+    {
+      "code": "200627",
+      "name": "Rio Buzi PS",
+      "id": "kpiupQT2XDj"
+    },
+    {
+      "code": "201709",
+      "name": "Subui",
+      "id": "wtU11jNPKXD"
+    },
+    {
+      "name": "PS Maumbica",
+      "id": "cmRf19YBX6p"
+    },
+    {
+      "name": "HPT - LBM (Laboratorio de biologia molecular)",
+      "id": "ZKbSKbcBc2C"
+    },
+    {
+      "code": "200551",
+      "name": "CS Bunga",
+      "id": "uvNiqvWEUBm"
+    },
+    {
+      "code": "88888",
+      "name": "EP Provincial de Niassa",
+      "id": "dww2HQiQutW"
+    },
+    {
+      "code": "200536 - FmAQ159jI3w",
+      "name": "CS Chitobe",
+      "id": "e3XMm8h8pJ3"
+    },
+    {
+      "code": "200570",
+      "name": "Nhacafula",
+      "id": "LNpqWR3hJDa"
+    },
+    {
+      "code": "396066",
+      "name": "PS Itepela",
+      "id": "QLH8K76F1bD"
+    },
+    {
+      "code": "200534",
+      "name": "Mungari CS",
+      "id": "vRJTCInbHKY"
+    },
+    {
+      "name": "PS Mitange",
+      "id": "egVzjlkaCmZ"
+    },
+    {
+      "code": "200384",
+      "name": "CS Luabo",
+      "id": "i9XnWWQmRa3"
+    },
+    {
+      "code": "201379",
+      "name": "Muze CS",
+      "id": "nN9mVRok9Bx"
+    },
+    {
+      "code": "200656",
+      "name": "Kudjo",
+      "id": "pdHFb8addXL"
+    },
+    {
+      "name": "PS II Congresso (Matchedje)",
+      "id": "m9NpS7uA8mi"
+    },
+    {
+      "code": "50145 - 22630",
+      "name": "Maravia",
+      "id": "DlMV5CW0xCO"
+    },
+    {
+      "code": "200528 - gVZ58EQOH6K",
+      "name": "CS Messica",
+      "id": "XUfVdKbiMwL"
+    },
+    {
+      "name": "PS Mucopo",
+      "id": "tNUd207UUTX"
+    },
+    {
+      "code": "201659",
+      "name": "Matarara",
+      "id": "KxRungVHm50"
+    },
+    {
+      "code": "200585",
+      "name": "Chite PS",
+      "id": "gy0eds0yzIy"
+    },
+    {
+      "code": "201040",
+      "name": "Maroera",
+      "id": "sR9MFCJ9gvH"
+    },
+    {
+      "code": "200512",
+      "name": "Chiurairue",
+      "id": "tc5i3KulwTU"
+    },
+    {
+      "code": "200577 - vugElbQMtcL",
+      "name": "HD Caia",
+      "id": "p798JDcqmrc"
+    },
+    {
+      "name": "Mukangazi",
+      "id": "g90XM2XuX9t"
+    },
+    {
+      "code": "200492",
+      "name": "Caunda",
+      "id": "yjJrNSMQvHA"
+    },
+    {
+      "code": "50041 - 22613",
+      "name": "Chemba",
+      "id": "huEWcpxCPso"
+    },
+    {
+      "code": "50042 - 22614",
+      "name": "Cheringoma",
+      "id": "gVm2gbOMmzV"
+    },
+    {
+      "code": "200180 - GDCM1IWa7Zh",
+      "name": "CS Mandimba",
+      "id": "KqIfEtf5mj8"
+    },
+    {
+      "code": "321336",
+      "name": "Maonequera",
+      "id": "QzVxhLWgbM4"
+    },
+    {
+      "code": "50046 - 22626",
+      "name": "Chifunde",
+      "id": "hGc8kpTMi6k"
+    },
+    {
+      "code": "401491",
+      "name": "CS 8 de Março",
+      "id": "xNuCqSzJGnG"
+    },
+    {
+      "code": "201696 - DfdvXXyNSoV",
+      "name": "CS 7 de Abril",
+      "id": "SKLMPC7qDwD"
+    },
+    {
+      "name": "PS Luelele (Mtimbo)",
+      "id": "qnaoBodwRU2"
+    },
+    {
+      "name": "Niassa",
+      "id": "NDSSqafN5uT"
+    },
+    {
+      "code": "50168 - 22631",
+      "name": "Moatize",
+      "id": "s9Mo3L5DpNF"
+    },
+    {
+      "code": "425943",
+      "name": "CS Metomone",
+      "id": "rlgZhshRxXx"
+    },
+    {
+      "code": "201080",
+      "name": "Chinhambuzi",
+      "id": "zM6aH85KIjX"
+    },
+    {
+      "code": "200655 - QtJyTjN5faU",
+      "name": "CS Mutua",
+      "id": "dWJ61DAg5kn"
+    },
+    {
+      "name": "DPM TETE",
+      "id": "vBVM5E3F9fp"
+    },
+    {
+      "code": "200146",
+      "name": "Uncanha (Piripiri)",
+      "id": "DlYoK3ocRLA"
+    },
+    {
+      "code": "200155 - BRlA0HkkMGM",
+      "name": "CS Lichinga",
+      "id": "kTLJHJShXJC"
+    },
+    {
+      "name": "CS Muipite (Mulucu)",
+      "id": "f8cAl2N4IuX"
+    },
+    {
+      "code": "200541",
+      "name": "Nhamagua",
+      "id": "Hu02eEXblW9"
+    },
+    {
+      "code": "200154 - SufFhnSEIKA",
+      "name": "CS Mitande",
+      "id": "mEd88tafLmT"
+    },
+    {
+      "code": "50026 - 22611",
+      "name": "Buzi",
+      "id": "iDSt5FtZblD"
+    },
+    {
+      "code": "338289",
+      "name": "Goi-Goi",
+      "id": "M7q4wlxWp8o"
+    },
+    {
+      "code": "200667 - QvQ5bpVOJDj",
+      "name": "CS Tica CSRII",
+      "id": "TDmBoHHdXcU"
+    },
+    {
+      "code": "200641",
+      "name": "Nhansato",
+      "id": "pFznXPB6f5s"
+    },
+    {
+      "code": "201296",
+      "name": "PS Mepica",
+      "id": "g1Woy9MTPDm"
+    },
+    {
+      "name": "CS Chala",
+      "id": "IR0WYkuJf1z"
+    },
+    {
+      "code": "321333 - rnZaJL4iEBz",
+      "name": "CS Sembezea",
+      "id": "IVMLAFPrwB1"
+    },
+    {
+      "code": "200452 - hWWRAoV26mI",
+      "name": "CS Manje",
+      "id": "cngCCowWdet"
+    },
+    {
+      "code": "372312",
+      "name": "Beia - Peia",
+      "id": "ovDgp0dXBcI"
+    },
+    {
+      "code": "50117 - 22628",
+      "name": "Macanga",
+      "id": "fyVCPNX9bNl"
+    },
+    {
+      "code": "340079",
+      "name": "Banga",
+      "id": "lmH0fGvKruF"
+    },
+    {
+      "code": "200602",
+      "name": "Galinha",
+      "id": "DAf23HDgL0f"
+    },
+    {
+      "code": "201261",
+      "name": "Matambo",
+      "id": "GYa3ktRSTyT"
+    },
+    {
+      "code": "200450",
+      "name": "CS Songo",
+      "id": "uOtcvC7K7ef"
+    },
+    {
+      "code": "321326 - vIB6Ofu2fJp",
+      "name": "CS Chirassicua",
+      "id": "ZEzNCIIh8B2"
+    },
+    {
+      "code": "200489",
+      "name": "Chifunde",
+      "id": "uPVecFYLSAX"
+    },
+    {
+      "code": "200596",
+      "name": "Senga Senga",
+      "id": "B9Cd0uqlv8m"
+    },
+    {
+      "code": "200521 - Nv5WX50ktwr",
+      "name": "CS Nhazonia",
+      "id": "d3aFvsvQ7O2"
+    },
+    {
+      "code": "200614 - EPTS Site",
+      "name": "CS Ponta Gea",
+      "id": "GJwxy5Apew7"
+    },
+    {
+      "code": "200532 - yIcfnuZhejK",
+      "name": "CS IAC",
+      "id": "goKXBs7N5B8"
+    },
+    {
+      "name": "PS Comeia",
+      "id": "hKXcCuZaFsa"
+    },
+    {
+      "name": "Zambézia",
+      "id": "ZDleDgdWEiY"
+    },
+    {
+      "code": "200164",
+      "name": "PS Chiuta",
+      "id": "gteRINjMu8o"
+    },
+    {
+      "code": "50204 - 22608",
+      "name": "Ngauma",
+      "id": "MRl9CCuNwM0"
+    },
+    {
+      "code": "425946",
+      "name": "PS Mugoma",
+      "id": "kEKMfqmHUlP"
+    },
+    {
+      "code": "50146 - 22619",
+      "name": "Maríngue",
+      "id": "gpmjq8OOM4a"
+    },
+    {
+      "code": "200455",
+      "name": "Mpandula",
+      "id": "jTEz5X0Q0Hc"
+    },
+    {
+      "code": "396067",
+      "name": "CS Metarica Lurio",
+      "id": "gMrRBmRVVCU"
+    },
+    {
+      "code": "50234 - 22633",
+      "name": "Tsangano",
+      "id": "bZaymdlht52"
+    },
+    {
+      "code": "50150 - 22601",
+      "name": "Marrupa",
+      "id": "ISBIWtUnCHj"
+    },
+    {
+      "name": "PS Muhurune",
+      "id": "Iw1C3ionhqQ"
+    },
+    {
+      "code": "201297",
+      "name": "CS Mepinha",
+      "id": "ORTLf2JhAm0"
+    },
+    {
+      "code": "200516",
+      "name": "Nhambamba",
+      "id": "RT4FMZRnITw"
+    },
+    {
+      "name": "PS Namirrupa",
+      "id": "WaTUN3bHxw9"
+    },
+    {
+      "code": "201645 - A0e3A15Lh1d",
+      "name": "CS Garagua",
+      "id": "OFV5FvycnU2"
+    },
+    {
+      "code": "200608",
+      "name": "Ndoro",
+      "id": "RZI8ly76k9z"
+    },
+    {
+      "code": "201127",
+      "name": "CS Gulamo",
+      "id": "MV7fwvPVcV6"
+    },
+    {
+      "code": "201698 - pthlRKVLgNp",
+      "name": "CS CFM",
+      "id": "EqSs8Eh9tZl"
+    },
+    {
+      "code": "201291",
+      "name": "CS Megaza",
+      "id": "atZYMr85YW8"
+    },
+    {
+      "code": "200032 - kKsL2QkNR4K",
+      "name": "CS Chaiva",
+      "id": "GY2vnTIADh1"
+    },
+    {
+      "code": "201643",
+      "name": "Chazuca",
+      "id": "LkAnjMTnYKN"
+    },
+    {
+      "code": "200555",
+      "name": "Sambassoca",
+      "id": "At5AaYudCWe"
+    },
+    {
+      "code": "200653",
+      "name": "Chinamacondo",
+      "id": "J4YwgkPhHiS"
+    },
+    {
+      "code": "200163 - wtV2TtEPCCZ",
+      "name": "CS Mecanhelas",
+      "id": "TJhnk83hQLW"
+    },
+    {
+      "code": "201441",
+      "name": "Nhataca",
+      "id": "qDhiHwtQ7pa"
+    },
+    {
+      "code": "200464 - ccixNtjWLkf",
+      "name": "CS Missaua",
+      "id": "vI8pjj6mcAu"
+    },
+    {
+      "code": "321337",
+      "name": "Josina Machel",
+      "id": "fF4lahXasfv"
+    },
+    {
+      "code": "200914 - EPTS Site",
+      "name": "HR Cuamba",
+      "id": "qZAR8aTw3ok"
+    },
+    {
+      "code": "338290 - kny7mdXnSEx",
+      "name": "CS Darue",
+      "id": "VE6gqvIqNNU"
+    },
+    {
+      "code": "200509",
+      "name": "Chitunga",
+      "id": "VZjumcG2Yx9"
+    },
+    {
+      "code": "200719",
+      "name": "Canda",
+      "id": "PtJnc2HTiVc"
+    },
+    {
+      "code": "201585",
+      "name": "Vila Mualadzi",
+      "id": "DHsreTE2Sh0"
+    },
+    {
+      "name": "PS Lussanhando",
+      "id": "EjNRyT71wLn"
+    },
+    {
+      "code": "200560 - pEAFBcOJIVF",
+      "name": "CS Macate",
+      "id": "mNfnkeXdKxY"
+    },
+    {
+      "code": "200161",
+      "name": "CS Nungo",
+      "id": "jVIFwpzc2F7"
+    },
+    {
+      "code": "200173 - v4ZYs2QjOQO",
+      "name": "CS Chisaua",
+      "id": "yLGuFP6jHk4"
+    },
+    {
+      "code": "392265",
+      "name": "CS Tulo",
+      "id": "lRLqwgKtMtu"
+    },
+    {
+      "code": "360170",
+      "name": "CS Catale",
+      "id": "dw6kw39iENN"
+    },
+    {
+      "code": "201409",
+      "name": "PS Napacala",
+      "id": "IQdeuWPb3yR"
+    },
+    {
+      "code": "50193 - 22632",
+      "name": "Mutarara",
+      "id": "p47KNHNIkt7"
+    },
+    {
+      "code": "201597",
+      "name": "Zambue",
+      "id": "AbRWsFWr61F"
+    },
+    {
+      "code": "200453",
+      "name": "Samoa",
+      "id": "PXQgmlCvCbM"
+    },
+    {
+      "code": "50075 - 22617",
+      "name": "Gorongosa",
+      "id": "QMeiF8Z8Fw3"
+    },
+    {
+      "name": "PS Naulala",
+      "id": "OaCm8yWjkfP"
+    },
+    {
+      "code": "200654",
+      "name": "Chibuabuabue",
+      "id": "YaU5Ssr4hZB"
+    },
+    {
+      "code": "372236",
+      "name": "CS Mecaula",
+      "id": "zMu6iTHMyUs"
+    },
+    {
+      "code": "200661 - lYNYlzUvgos",
+      "name": "CS Metuchira Lomaco",
+      "id": "JNpcC8Vmf7o"
+    },
+    {
+      "code": "200503 - p9u7nMWHEgF",
+      "name": "CS Zembe Centro",
+      "id": "JCaOI2EWde3"
+    },
+    {
+      "code": "200657 - ZWAdop7zYgJ",
+      "name": "CS Gorongosa - Sede",
+      "id": "iLe1dgNMg89"
+    },
+    {
+      "code": "200506",
+      "name": "Chicamba",
+      "id": "VdhybquIXtf"
+    },
+    {
+      "code": "200576 - EQs1z4T6WiJ",
+      "name": "CS Guara-Guara",
+      "id": "A6UC3jvbYGo"
+    },
+    {
+      "code": "338288 - DAcTRfO0CNG",
+      "name": "CS 4º Congresso",
+      "id": "rfn0xX7liVL"
+    },
+    {
+      "code": "50190 - 22607",
+      "name": "Muembe",
+      "id": "g0Wcv5S25Ie"
+    },
+    {
+      "code": "201047",
+      "name": "Necungas",
+      "id": "ovswYXGJTNl"
+    },
+    {
+      "code": "201588",
+      "name": "Vila Velha",
+      "id": "dIp1fGOS1LI"
+    },
+    {
+      "code": "200176",
+      "name": "PS Chizimbir",
+      "id": "C0djPJxFksH"
+    },
+    {
+      "code": "201063",
+      "name": "CS Cheia-cheia",
+      "id": "tzbGXEMnJba"
+    },
+    {
+      "code": "200510",
+      "name": "Gundingui",
+      "id": "gwy3arnP07k"
+    },
+    {
+      "name": "PS Chitula",
+      "id": "jPZ87lFL0zi"
+    },
+    {
+      "code": "390474",
+      "name": "Calomue",
+      "id": "K6CNlh9qqQ7"
+    },
+    {
+      "code": "200471 - dYIdx3HoWbL",
+      "name": "CS Zóbue",
+      "id": "xIElA3ybQ9K"
+    },
+    {
+      "name": "PS Matias",
+      "id": "rAWucMzR5SM"
+    },
+    {
+      "code": "200649",
+      "name": "Goonda",
+      "id": "EKyD4t7Tj6N"
+    },
+    {
+      "code": "201198",
+      "name": "CS Lua-Lua",
+      "id": "ydunOMmuKC3"
+    },
+    {
+      "code": "200459 - yVFdJkYsLK5",
+      "name": "CS Furancungo",
+      "id": "RRFBArNZQqU"
+    },
+    {
+      "code": "203747",
+      "name": "PS Nhansenhenge",
+      "id": "Blfl93NeigY"
+    },
+    {
+      "code": "200518",
+      "name": "Buzua",
+      "id": "PlN4kPnAcHY"
+    },
+    {
+      "code": "201537",
+      "name": "CS Sabe",
+      "id": "aLMJW0gNP6R"
+    },
+    {
+      "code": "200544",
+      "name": "Zonue Tabaco",
+      "id": "H77Thhq6kUC"
+    },
+    {
+      "code": "200568",
+      "name": "Mavuzi",
+      "id": "m3eoj2wFZZ0"
+    },
+    {
+      "code": "200174",
+      "name": "CS Mecula",
+      "id": "iqmkAPx9Hlz"
+    },
+    {
+      "code": "200462 - dSuHNzaRaSf",
+      "name": "CS Boroma",
+      "id": "BxkIkDAITR2"
+    },
+    {
+      "name": "CS Muanamunepa",
+      "id": "uibvu19aAkV"
+    },
+    {
+      "code": "200626",
+      "name": "Nhamichindo",
+      "id": "ibgxr1GFElH"
+    },
+    {
+      "code": "200561 - jhngb8KdYU1",
+      "name": "CS Chipopopo",
+      "id": "wXsyilYI7PO"
+    },
+    {
+      "code": "201019",
+      "name": "PS Chamba (Mecanhelas)",
+      "id": "Prj9qkbiIli"
+    },
+    {
+      "code": "201452",
+      "name": "Nsadzu",
+      "id": "iLhJMLl8L9P"
+    },
+    {
+      "code": "200192 - kdUL3XxL1bF",
+      "name": "CS Cuamba",
+      "id": "mY5o8jTjIKb"
+    },
+    {
+      "name": "Mutocoma_Old",
+      "id": "zUi6vPxmttW"
+    },
+    {
+      "code": "200558",
+      "name": "Mussangadzi",
+      "id": "qFBkK6izM4E"
+    },
+    {
+      "code": "200165 - aoJNeHN9JFY",
+      "name": "CS Entre-Lagos",
+      "id": "yDYqmDwiMUu"
+    },
+    {
+      "name": "PS Lupiichi",
+      "id": "iZsRRxhTnBP"
+    },
+    {
+      "code": "200583",
+      "name": "Goe",
+      "id": "vlgf3O5gHGv"
+    },
+    {
+      "code": "200160",
+      "name": "CS Malanga",
+      "id": "iPn9bUoolxW"
+    },
+    {
+      "code": "200578",
+      "name": "Deve",
+      "id": "m1VTP8CaU0c"
+    },
+    {
+      "code": "200545",
+      "name": "Mavonde",
+      "id": "BuLBigrBWIS"
+    },
+    {
+      "code": "200636",
+      "name": "Casa Banana PSA",
+      "id": "oGulBZslCXJ"
+    },
+    {
+      "code": "200610",
+      "name": "Mazamba",
+      "id": "yYf3kmfxmuW"
+    },
+    {
+      "name": "CS Catize",
+      "id": "RJMeSwBTms3"
+    },
+    {
+      "code": "360171",
+      "name": "CS Machindo",
+      "id": "wUYkaYiUQY3"
+    },
+    {
+      "code": "200618 - uUmAJIXkmsO",
+      "name": "CS Dondo Sede",
+      "id": "OOVQmzaYBir"
+    },
+    {
+      "code": "50043 - 22615",
+      "name": "Chibabava",
+      "id": "MdsNO3x3hZS"
+    },
+    {
+      "code": "401445",
+      "name": "Nhaphungo",
+      "id": "yKQYhCTCTm6"
+    },
+    {
+      "code": "338286",
+      "name": "Massangano",
+      "id": "gjFC29RG2DI"
+    },
+    {
+      "code": "201469",
+      "name": "CS Pinda",
+      "id": "yokhRi83sQl"
+    },
+    {
+      "code": "200546 - Kwts2m2rUUp",
+      "name": "CS Munhinga",
+      "id": "QAbnMAYSwNt"
+    },
+    {
+      "name": "PS Mucorria",
+      "id": "NqNKn7PMSkd"
+    },
+    {
+      "name": "PS Matama",
+      "id": "pCdwLVbc9Fz"
+    },
+    {
+      "code": "201658 - QxSfgx5QfT7",
+      "name": "CS Marrocanhe",
+      "id": "SpwE4sMebjN"
+    },
+    {
+      "code": "404396",
+      "name": "CS Sangalaza",
+      "id": "rQ7QarEq47e"
+    },
+    {
+      "name": "PS Cumela",
+      "id": "OQR3hyV89iH"
+    },
+    {
+      "code": "372231",
+      "name": "CS Nzanza",
+      "id": "ONbfK0FvNd8"
+    },
+    {
+      "code": "200184",
+      "name": "CS Maniamba",
+      "id": "nMlhk8LVrHi"
+    },
+    {
+      "code": "200958 ",
+      "name": "HP Chimoio",
+      "id": "oUykqIIWuIb"
+    },
+    {
+      "code": "200461",
+      "name": "Chiwala",
+      "id": "nk9ofeOLfoK"
+    },
+    {
+      "code": "338237",
+      "name": "CS Muerra",
+      "id": "M0M5jngBrtu"
+    },
+    {
+      "name": "Fonte Boa_Old",
+      "id": "FjS5s4vs4Ap"
+    },
+    {
+      "code": "201869 - EPTS Site",
+      "name": "HR Mutarara",
+      "id": "jrv5B2suUiV"
+    },
+    {
+      "code": "200484 - DsuExtGvONG",
+      "name": "CS Mameme II",
+      "id": "RHvxT0kh778"
+    },
+    {
+      "name": "PS Ngofi",
+      "id": "rv1RQ97HOez"
+    },
+    {
+      "code": "50186 - 22567",
+      "name": "Mossurize",
+      "id": "zcey7nDanY9"
+    },
+    {
+      "code": "200648 - d3thFMLEOGr",
+      "name": "HR Inhaminga",
+      "id": "qBXL4ozcMHG"
+    },
+    {
+      "code": "200643 - j7218NqxjYe",
+      "name": "CS Lamego",
+      "id": "Gb6NMzoxJ9y"
+    },
+    {
+      "code": "203746",
+      "name": "CS Lussangasse",
+      "id": "PBbSUi1PXC7"
+    },
+    {
+      "code": "50181",
+      "name": "Morrumbala",
+      "id": "bmMdqBoCXHX"
+    },
+    {
+      "code": "396062",
+      "name": "Cs Kumulike",
+      "id": "Hn6NYEelHxy"
+    },
+    {
+      "code": "200567 - t0KQQSZk9rF",
+      "name": "CS Mude",
+      "id": "B0ndNKYIIDd"
+    },
+    {
+      "code": "200105",
+      "name": "CS Chimbonila",
+      "id": "o5tmk48XV7Z"
+    },
+    {
+      "code": "392263",
+      "name": "Mepessene CS",
+      "id": "dC9uW6feBTv"
+    },
+    {
+      "code": "200588 - i4KTQ0RGK3T",
+      "name": "CS Ceramica",
+      "id": "JWkHE4YUUau"
+    },
+    {
+      "code": "201455",
+      "name": "Ntemangau",
+      "id": "dohvE586A1j"
+    },
+    {
+      "code": "50187 - 22621",
+      "name": "Muanza",
+      "id": "pM9fheTuST3"
+    },
+    {
+      "code": "200500 - bifefa8JnfN",
+      "name": "CS Inchope",
+      "id": "JlUMz2rDy1g"
+    },
+    {
+      "code": "200483 - oJNbeCd6bvb",
+      "name": "CS Mucumbura",
+      "id": "CAszGuhyUnC"
+    },
+    {
+      "code": "50134 - 22565",
+      "name": "Macossa",
+      "id": "sarMboxL0HG"
+    },
+    {
+      "code": "390475",
+      "name": "Cazindira",
+      "id": "oEJKNerNWId"
+    },
+    {
+      "code": "200659",
+      "name": "Pungoe CS",
+      "id": "TcyQ56RNjHk"
+    },
+    {
+      "code": "200617 - TJp862VOKlS",
+      "name": "CS Canhandula",
+      "id": "M3wyiBatqt0"
+    },
+    {
+      "code": "200513 - X6efCWparbb",
+      "name": "CS Gunhe",
+      "id": "djm9ORhcU3X"
+    },
+    {
+      "code": "340076",
+      "name": "Mualadzi",
+      "id": "DxGGe4r18e6"
+    },
+    {
+      "name": "CS Sales",
+      "id": "u5zDfkW5xgt"
+    },
+    {
+      "code": "200550",
+      "name": "Chipindaumwe",
+      "id": "zhD6IzSXAGb"
+    },
+    {
+      "code": "201657 - FdqK3U8rDRX",
+      "name": "CS Manga Loforte",
+      "id": "IOginoM10CL"
+    },
+    {
+      "code": "360175 - WQny6fFqvYX",
+      "name": "CS Adine 3",
+      "id": "L4A4cHnmqCy"
+    },
+    {
+      "code": "50023 - 22561",
+      "name": "Barue",
+      "id": "qP2h6rmZCdS"
+    },
+    {
+      "code": "200569",
+      "name": "Rotanda",
+      "id": "KKsDLwAhG1e"
+    },
+    {
+      "code": "50165 - 22606",
+      "name": "Metarica",
+      "id": "t4QrPL0Kric"
+    },
+    {
+      "code": "201666",
+      "name": "Nhamachire CS",
+      "id": "OWhfnYnxYmg"
+    },
+    {
+      "name": "PS Mussa",
+      "id": "HTyq5U1IeB5"
+    },
+    {
+      "name": "PS Macauae",
+      "id": "KuSoTrWJIFw"
+    },
+    {
+      "code": "201707",
+      "name": "Nhamacala",
+      "id": "dcjxJIyTF6e"
+    },
+    {
+      "code": "200514",
+      "name": "CS Makuu",
+      "id": "DTi3BpwdFAm"
+    },
+    {
+      "code": "396063",
+      "name": "PS Mbamba",
+      "id": "JQJ4rT1rPpi"
+    },
+    {
+      "code": "200563 - RiIZqF2hfqY",
+      "name": "CS Machipanda",
+      "id": "hPqiPGsEYv5"
+    },
+    {
+      "code": "200418",
+      "name": "CS Posto Campo",
+      "id": "ulJ98emXAt4"
+    },
+    {
+      "code": "50123 - 22564",
+      "name": "Machaze",
+      "id": "krfZrkIhMue"
+    },
+    {
+      "code": "200941 - RxHTSbz8VN5",
+      "name": "HR Marromeu",
+      "id": "zQrQsbs6EHX"
+    },
+    {
+      "code": "50068 - 22596",
+      "name": "Cuamba",
+      "id": "CJOiaaXI0vT"
+    },
+    {
+      "code": "200456 - gsIY3JD3iHh",
+      "name": "CS Ulongue",
+      "id": "sPZW2VMVI6B"
+    },
+    {
+      "code": "50156 - 22603",
+      "name": "Mavago",
+      "id": "uJFejmK0xaW"
+    },
+    {
+      "code": "50180",
+      "name": "Mopeia",
+      "id": "L60eM0MNt3N"
+    },
+    {
+      "code": "200527 - e2cMNKCnHOw",
+      "name": "CS Amatongas",
+      "id": "L7TkArEzSdW"
+    },
+    {
+      "code": "201048",
+      "name": "Nhacapiriri",
+      "id": "oox3jyG7otm"
+    },
+    {
+      "code": "321335",
+      "name": "Chinhagore",
+      "id": "mJIyoJPX7bO"
+    },
+    {
+      "code": "444444",
+      "name": "CS Cadeia Central da Beira",
+      "id": "Xh67dwrJBoI"
+    },
+    {
+      "code": "200647",
+      "name": "Catulene",
+      "id": "MC9pEEDY0Jj"
+    },
+    {
+      "code": "200972",
+      "name": "Ancuaze",
+      "id": "nKveCXC0j27"
+    },
+    {
+      "code": "200166",
+      "name": "PS Nacuma (Cuvir)",
+      "id": "TjLpYu0eV9m"
+    },
+    {
+      "code": "200669 - ME9FWjRMe4e",
+      "name": "CS Savane",
+      "id": "ZATPLvkZR0W"
+    },
+    {
+      "code": "200480",
+      "name": "Cazula",
+      "id": "g2yqVKr6gLI"
+    },
+    {
+      "code": "200547",
+      "name": "Sabeta",
+      "id": "E01rAbrxPTP"
+    },
+    {
+      "code": "425940",
+      "name": "CS Mebolache",
+      "id": "jZlZRk1Wmh2"
+    },
+    {
+      "name": "DPM NIASSA",
+      "id": "xHDszILr41X"
+    },
+    {
+      "code": "50233 - 22569",
+      "name": "Tambara",
+      "id": "iEh7uuIp2Sj"
+    },
+    {
+      "code": "200420",
+      "name": "CS Guerissa",
+      "id": "ytqLgBXFVGT"
+    },
+    {
+      "code": "420884 ",
+      "name": "CS Maloera",
+      "id": "EZr2yK5QY9f"
+    },
+    {
+      "code": "200191 - dQk8ubXxXLX",
+      "name": "CS Metarica",
+      "id": "uLXgeGEYPsn"
+    },
+    {
+      "code": "200498",
+      "name": "Panze",
+      "id": "k0Ty1hMWZvV"
+    },
+    {
+      "code": "50066 - 32625",
+      "name": "Cidade de Tete",
+      "id": "aoODxQSAZbv"
+    },
+    {
+      "code": "201663",
+      "name": "Mutondo",
+      "id": "hEdcrMVOgLL"
+    },
+    {
+      "code": "360237",
+      "name": "Rupissi",
+      "id": "BUmjBqewsfR"
+    },
+    {
+      "name": "PS Liziunga",
+      "id": "OxyBYFqlpsa"
+    },
+    {
+      "code": "200631",
+      "name": "Muligue PS",
+      "id": "yDMNPAQzSsx"
+    },
+    {
+      "code": "200531 - UBe2SLdSmxV",
+      "name": "CS Nhamaonha",
+      "id": "g9AT6oQ6Uoi"
+    },
+    {
+      "code": "200181",
+      "name": "PS Liciete",
+      "id": "BIxk8g6ZSfR"
+    },
+    {
+      "code": "201571",
+      "name": "PS Titimane",
+      "id": "flajFPC0PDx"
+    },
+    {
+      "code": "200520",
+      "name": "Barauro",
+      "id": "Cir992arkFt"
+    },
+    {
+      "code": "360172",
+      "name": "CS Reis",
+      "id": "a6xpieWvGv7"
+    },
+    {
+      "code": "200190 - DhPZWGceA1Q",
+      "name": "CS Metangula",
+      "id": "pGcM8SNZ1uD"
+    },
+    {
+      "code": "200638 - T6VbSgxjG4o",
+      "name": "CS Machanga - Sede",
+      "id": "OovZT6YXvH2"
+    },
+    {
+      "code": "200628",
+      "name": "Centro de Saude de Chatala",
+      "id": "tqHEQxBeFTW"
+    },
+    {
+      "code": "200477",
+      "name": "Tsangano",
+      "id": "LTmt5iOHpUJ"
+    },
+    {
+      "code": "200632",
+      "name": "Panja PS",
+      "id": "LF0jlXuKf2q"
+    },
+    {
+      "name": "PS Nbetazigone",
+      "id": "xAKLB3JdPbg"
+    },
+    {
+      "code": "200598",
+      "name": "Chupanga",
+      "id": "MR8k4hTG9AM"
+    },
+    {
+      "name": "PS Marrangira",
+      "id": "B7roUL69Y79"
+    },
+    {
+      "code": "200479 - nvJQYEQIFFM",
+      "name": "CS Mazoe- Ponte",
+      "id": "Toljlj09adn"
+    },
+    {
+      "name": "PS Luambala",
+      "id": "nR2O2TyCp6t"
+    },
+    {
+      "code": "201017",
+      "name": "Catandica",
+      "id": "iXoO0iz8zNd"
+    },
+    {
+      "code": "372232",
+      "name": "CS Cumbapo",
+      "id": "FNSbRc9nZDj"
+    },
+    {
+      "code": "200175",
+      "name": "CS Muembe",
+      "id": "AtZoH9nfy8V"
+    },
+    {
+      "code": "372235",
+      "name": "CS Mureremba",
+      "id": "ALGdyTDH7K6"
+    },
+    {
+      "code": "425945",
+      "name": "CS N'tembo",
+      "id": "QIoyjEgSg8h"
+    },
+    {
+      "name": "PS Riate",
+      "id": "Pq9NyBTBcBv"
+    },
+    {
+      "code": "200607",
+      "name": "Murrema PS",
+      "id": "BcELr6ZGmqE"
+    },
+    {
+      "code": "200634",
+      "name": "Nhamissongora PS",
+      "id": "qorRSxJbjiM"
+    },
+    {
+      "code": "201435",
+      "name": "Nhamaiga",
+      "id": "I5B2SLkMAWF"
+    },
+    {
+      "code": "200023 - KCPICjUZcE4",
+      "name": "CS Chitima",
+      "id": "e8wv3acHddB"
+    },
+    {
+      "code": "200028",
+      "name": "Penhalonga",
+      "id": "XMhCCFN1mMx"
+    },
+    {
+      "code": "200189",
+      "name": "CS Lurio",
+      "id": "xn7xIrUR0eI"
+    },
+    {
+      "name": "PS Luica",
+      "id": "tXZ6xx5VCMM"
+    },
+    {
+      "code": "200195 - KujnNfVcY2N",
+      "name": "CS Massangulo",
+      "id": "i9cfzJGXjve"
+    },
+    {
+      "code": "201662",
+      "name": "Mutocoma",
+      "id": "Vf05myAHZeY"
+    },
+    {
+      "code": "390477",
+      "name": "Mussenguezi",
+      "id": "XlPJcqhlZbo"
+    },
+    {
+      "code": "200589",
+      "name": "CS Chingussura",
+      "id": "wlOxINMguVH"
+    },
+    {
+      "code": "50038 - 22624",
+      "name": "Cahora Bassa",
+      "id": "YlN5erihKa8"
+    },
+    {
+      "code": "201205 - Ui58kwN6uQ0",
+      "name": "CS Lulimire",
+      "id": "rA2XtLlH4ZB"
+    },
+    {
+      "name": "PS Ntimbo",
+      "id": "mzhWBybeOb4"
+    },
+    {
+      "name": "PS Queta",
+      "id": "aUDWSvhqBzp"
+    },
+    {
+      "code": "200936 - qiBueINJbti",
+      "name": "HD Catandica",
+      "id": "omMGWeMjO27"
+    },
+    {
+      "name": "PS Lipusia",
+      "id": "oOSFossVDga"
+    },
+    {
+      "code": "201653",
+      "name": "Bunga",
+      "id": "pArZTQhpdp4"
+    },
+    {
+      "code": "200592 - KQYxmgQNUSD",
+      "name": "CS Nhangau",
+      "id": "wHarKyfDUwa"
+    },
+    {
+      "code": "200978",
+      "name": "Barada",
+      "id": "ypCN495dRmv"
+    },
+    {
+      "code": "201342",
+      "name": "Muda",
+      "id": "xyGAKogemrB"
+    },
+    {
+      "code": "381420",
+      "name": "Chinhanda",
+      "id": "Fx22lMzIGWu"
+    },
+    {
+      "code": "201648",
+      "name": "Inhamudima",
+      "id": "vsAukkCnXT5"
+    },
+    {
+      "code": "200651",
+      "name": "Revue PS",
+      "id": "XPnqhqMZA1Z"
+    },
+    {
+      "code": "201218",
+      "name": "CS Madal",
+      "id": "habg4vQ8D5Y"
+    },
+    {
+      "code": "200612 - aoY0wrz6qBF",
+      "name": "CS Chota",
+      "id": "AG0Ij65tpL5"
+    },
+    {
+      "code": "200954 - EPTS Site",
+      "name": "HP Lichinga",
+      "id": "VKP8A0OwApk"
+    },
+    {
+      "code": "201851 - XLt8l1uPicg",
+      "name": "CS Nº 3 - Bairro Manyanga",
+      "id": "ris2tuYoYtW"
+    },
+    {
+      "name": "PS Lupapane",
+      "id": "TY4luYDsRqT"
+    },
+    {
+      "code": "340078 - cGvhZR5kDxQ",
+      "name": "CS 25 de Setembro",
+      "id": "GpVP3Er8tHH"
+    },
+    {
+      "code": "321338",
+      "name": "Choa",
+      "id": "ZingWKfV2CS"
+    },
+    {
+      "name": "Wiriquize",
+      "id": "OaNWOIAfIEC"
+    },
+    {
+      "name": "PS Muehemela",
+      "id": "czz5ZEDStuG"
+    },
+    {
+      "code": "50155 - 22602",
+      "name": "Maua",
+      "id": "kelSglvBBrX"
+    },
+    {
+      "code": "200162",
+      "name": "PS Maiaca A",
+      "id": "MsANMOw9dIq"
+    },
+    {
+      "code": "32902",
+      "name": "Macate",
+      "id": "WcEWe2sD0QE"
+    },
+    {
+      "code": "200517 - RovRnV9RWFd",
+      "name": "CS Sussundenga-Sede",
+      "id": "hzMMspjctBN"
+    },
+    {
+      "name": "HPL - LBM (Laboratorio Clinico)",
+      "id": "SzfPc6BMqVV"
+    },
+    {
+      "code": "200027",
+      "name": "Mutefo",
+      "id": "ysIZHVYY9Sy"
+    },
+    {
+      "name": "PS Chicoco",
+      "id": "g0UDSb4x2ne"
+    },
+    {
+      "code": "200542 - admxsO3fTtq",
+      "name": "CS Chigodore",
+      "id": "RZSIFguHtRn"
+    },
+    {
+      "code": "338235",
+      "name": "CS Fabrica",
+      "id": "u9WfNBvThx4"
+    },
+    {
+      "code": "200474",
+      "name": "Doa",
+      "id": "QpTIXdACGx3"
+    },
+    {
+      "code": "201649",
+      "name": "Vinho",
+      "id": "VOxkkFnxjtJ"
+    },
+    {
+      "code": "200559 - xf9Q4yYDlq5",
+      "name": "CS Dombe",
+      "id": "gucAF89KSPW"
+    },
+    {
+      "code": "392267",
+      "name": "PS Muaquia",
+      "id": "hgt37IyjmCP"
+    },
+    {
+      "code": "201200",
+      "name": "PS Luelele",
+      "id": "M2BmT3WcIBH"
+    },
+    {
+      "name": "PS Gomba",
+      "id": "RptaOdF3oL7"
+    },
+    {
+      "name": "PS Mucuapa",
+      "id": "E3hBm7gNiuF"
+    },
+    {
+      "name": "PS Nanlicha (Marrupa)",
+      "id": "rgtPqMfcFms"
+    },
+    {
+      "code": "200064",
+      "name": "Canxixe",
+      "id": "iaCwy73XWW6"
+    },
+    {
+      "name": "CS Mitava",
+      "id": "TUwrN7odNn9"
+    },
+    {
+      "code": "200664",
+      "name": "Jasse Manguena",
+      "id": "Hh8AMgJ0sF9"
+    },
+    {
+      "code": "200501 - t3snPDHuVBW",
+      "name": "CS Marera",
+      "id": "tkLybDtDdo0"
+    },
+    {
+      "code": "392260",
+      "name": "PS Cholue",
+      "id": "L7J2tlSiZl4"
+    },
+    {
+      "code": "99999",
+      "name": "CS Penitenciario Cabeca de Velho",
+      "id": "kuc35LlO53Y"
+    },
+    {
+      "code": "398330 - KxEa3dXzAYv",
+      "name": "CS Vila Nova",
+      "id": "lR0tDnUzHdB"
+    },
+    {
+      "code": "999999",
+      "name": "Arijuane",
+      "id": "rUoa7KPJmEn"
+    },
+    {
+      "code": "201448",
+      "name": "Nkantha",
+      "id": "q2h0Fv3TlfW"
+    },
+    {
+      "code": "50039 - 22612",
+      "name": "Caia",
+      "id": "AiRKbumMtGK"
+    },
+    {
+      "code": "50205 - 22622",
+      "name": "Nhamatanda",
+      "id": "wyGYYS8eSMN"
+    },
+    {
+      "code": "200574 - XvVmyn071HT",
+      "name": "CS Bandua",
+      "id": "enNmUo4i8I7"
+    },
+    {
+      "code": "201043",
+      "name": "PS Mucuaiaia",
+      "id": "hwdjlSw2Z9B"
+    },
+    {
+      "code": "372233",
+      "name": "CS Gaute",
+      "id": "M3PaSFz3MaQ"
+    },
+    {
+      "name": "PS Muandeze",
+      "id": "dwB6YYR0DBQ"
+    },
+    {
+      "code": "200605 - VqeMGiX9sMV",
+      "name": "CS Ampara",
+      "id": "barctDO0AlZ"
+    },
+    {
+      "name": "PS Mulir (Mecomera)",
+      "id": "DaDHkndq9Ik"
+    },
+    {
+      "code": "425965",
+      "name": " CS Francisco Manyanga",
+      "id": "nRvVnnUQX25"
+    },
+    {
+      "name": "PS Napalavi",
+      "id": "nwu7Ie49tZh"
+    },
+    {
+      "code": "200535 - aUMEQzUKI0K",
+      "name": "CS Bassane",
+      "id": "Sqry0ikIChZ"
+    },
+    {
+      "code": "321327",
+      "name": "Salone",
+      "id": "voGZsk85yP9"
+    },
+    {
+      "code": "200613 - U6Mo4GsQKwT",
+      "name": "CS Manga Mascarenha",
+      "id": "JEcWd2ZtbXW"
+    },
+    {
+      "code": "381402",
+      "name": "CS Djasse",
+      "id": "IIgpfXmNcHn"
+    },
+    {
+      "code": "200611",
+      "name": "Nhango",
+      "id": "PBqhiTzkZxt"
+    },
+    {
+      "code": "381412",
+      "name": "PS Lumbiza",
+      "id": "er46z7n0HWg"
+    },
+    {
+      "name": "PS Nampaquesso",
+      "id": "FFwb7eYey6X"
+    },
+    {
+      "code": "372234",
+      "name": "CS Goro",
+      "id": "XPgacboaVIz"
+    },
+    {
+      "code": "200572 - hCuRPOStRLU",
+      "name": "CS Mafambisse",
+      "id": "QtNLat7uQMf"
+    },
+    {
+      "name": "PS Mepapa",
+      "id": "DRdAbgZ82zu"
+    },
+    {
+      "code": "200419",
+      "name": "CS Morrumbala",
+      "id": "nhYSjYctulq"
+    },
+    {
+      "code": "320612",
+      "name": "CS Jorge",
+      "id": "GLuYllvSkJo"
+    },
+    {
+      "code": "200522 - IJwB2CRmy7D",
+      "name": "CS Chissui",
+      "id": "aUtB6n9lhl4"
+    },
+    {
+      "code": "390476",
+      "name": "Mulanguene",
+      "id": "wV7D7dlOnQh"
+    },
+    {
+      "code": "321325",
+      "name": "Khamande",
+      "id": "mbvS2x6uyRL"
+    },
+    {
+      "code": "201380",
+      "name": "Mavudzi Ponte",
+      "id": "zaEBEVwT9ZR"
+    },
+    {
+      "code": "32904",
+      "name": "Vanduzi",
+      "id": "IPM8CN38cQn"
+    },
+    {
+      "code": "200587",
+      "name": "Mucheve CS",
+      "id": "unybi7IQ321"
+    },
+    {
+      "code": "50231 - 22610",
+      "name": "Sanga",
+      "id": "vaznVnPV7hh"
+    },
+    {
+      "code": "200099",
+      "name": "Thanda",
+      "id": "AmPbQozeM36"
+    },
+    {
+      "code": "50149 - 22620",
+      "name": "Marromeu",
+      "id": "xT5ozaRM7eo"
+    },
+    {
+      "code": "321329",
+      "name": "Thundane",
+      "id": "zCf91ombLrl"
+    },
+    {
+      "code": "201706",
+      "name": "Maringué-Sede",
+      "id": "v3fwOrbjLf8"
+    },
+    {
+      "code": "200556 - c6yCKEAemfr",
+      "name": "CS Mazwissanga",
+      "id": "MfZ8vUFX3fM"
+    },
+    {
+      "name": "PS Chiguaja",
+      "id": "kXnLEBQBsHA"
+    },
+    {
+      "code": "368019",
+      "name": "CS Ilha Salia",
+      "id": "u1cy2gaNfXN"
+    },
+    {
+      "code": "200167",
+      "name": "PS Nanlicha (Nipepe)",
+      "id": "LS8hAbjpHTH"
+    },
+    {
+      "code": "200633 - GTQqEhUUV1F",
+      "name": "CS Maxorote",
+      "id": "j0ccY4zL81U"
+    },
+    {
+      "code": "200169 - elnT3rmS6qj",
+      "name": "CS Mitucue",
+      "id": "IHO6FqT2VCc"
+    },
+    {
+      "name": "DREAMS - LBM (Laboratorio de biologia molecular)",
+      "id": "q3T14a1vf26"
+    },
+    {
+      "name": "PS Lugenda (Majune)",
+      "id": "EGbyfA8qkFq"
+    },
+    {
+      "code": "200622",
+      "name": "Divinhe",
+      "id": "lbAr4LQUuB7"
+    },
+    {
+      "code": "90909",
+      "name": "EP Provincial de Tete",
+      "id": "JB4bdcVdhDJ"
+    },
+    {
+      "code": "200671",
+      "name": "Chemba-Sede",
+      "id": "zva6nDo94X4"
+    },
+    {
+      "name": "DPM MANICA",
+      "id": "RCT5meHdDsY"
+    },
+    {
+      "code": "200149",
+      "name": "Nhamayabwe",
+      "id": "AoDqknAeQau"
+    },
+    {
+      "name": "PS Silva",
+      "id": "THMZJa3FSyB"
+    },
+    {
+      "name": "PS Necuto",
+      "id": "SJEtX6lk0ue"
+    },
+    {
+      "code": "395980",
+      "name": "PS Nkalapa",
+      "id": "E3vvkEknvLS"
+    },
+    {
+      "code": "200460 - F42k81lXXMO",
+      "name": "CS Moatize",
+      "id": "K3zTWxyKzE5"
+    },
+    {
+      "name": "PS Chiconono",
+      "id": "UTArImSePxV"
+    },
+    {
+      "code": "50060 - 32562",
+      "name": "Cidade de Chimoio",
+      "id": "gMzz8MMy5v0"
+    },
+    {
+      "code": "200183",
+      "name": "PS Muitetere",
+      "id": "TzQJboD4Gxk"
+    },
+    {
+      "code": "200454 - CpZyeEzz39h",
+      "name": "CS Domue",
+      "id": "MfZ1FGglCMh"
+    },
+    {
+      "code": "381423",
+      "name": "Bolimo",
+      "id": "mT4dHeO8AgR"
+    },
+    {
+      "code": "200543",
+      "name": "Jecua Missao",
+      "id": "aXm8hPDv4W1"
+    },
+    {
+      "code": "401446",
+      "name": "Chicanga",
+      "id": "xyyvJwOwPiU"
+    },
+    {
+      "code": "321331 - YBG39jGSV17",
+      "name": "CS Mutindire",
+      "id": "Zb6ryBo3GmN"
+    },
+    {
+      "code": "404361",
+      "name": "Centro de Saúde de Gandali",
+      "id": "BPejbRHUTQU"
+    },
+    {
+      "code": "390479",
+      "name": "Sese",
+      "id": "Q8aZ60nofj6"
+    },
+    {
+      "code": "66666 - wmXdfKNX0qT",
+      "name": "CS Inhamizua",
+      "id": "VnnwcG90OEt"
+    },
+    {
+      "code": "200486",
+      "name": "Miwanda",
+      "id": "APDGYKQ0WBO"
+    },
+    {
+      "name": "Tete",
+      "id": "ucyvbWDIlII"
+    },
+    {
+      "code": "425941",
+      "name": "CS Namicova",
+      "id": "J7LJw8Wl6zQ"
+    },
+    {
+      "name": "PS Tobue",
+      "id": "RfXEVM6ZtFu"
+    },
+    {
+      "code": "321339",
+      "name": "Sengo",
+      "id": "wjurRuUK376"
+    },
+    {
+      "code": "381404",
+      "name": "CS Balicholo",
+      "id": "JMfgsncLY0t"
+    },
+    {
+      "code": "50232 - 22568",
+      "name": "Sussundenga",
+      "id": "ZNL8AbfBEd8"
+    },
+    {
+      "code": "200644",
+      "name": "Mecuzi Puazi",
+      "id": "A7K5tS8mwwf"
+    },
+    {
+      "code": "200022",
+      "name": "Chirodzi",
+      "id": "NLCqnXwJtvR"
+    },
+    {
+      "code": "201282",
+      "name": "Mbibiri",
+      "id": "D5VMc8EgJFU"
+    },
+    {
+      "code": "200383",
+      "name": "CS Chinde - Sede",
+      "id": "PW538knUDVj"
+    },
+    {
+      "name": "PS Macalange",
+      "id": "JSbOXBIgxDq"
+    },
+    {
+      "code": "201086",
+      "name": "CS Chire",
+      "id": "Q3AowJFgFCH"
+    },
+    {
+      "code": "201194",
+      "name": "PS Lione",
+      "id": "r8NghyHwbkx"
+    },
+    {
+      "code": "201307",
+      "name": "CS Micaune",
+      "id": "oN9kEMcKi93"
+    },
+    {
+      "code": "338236",
+      "name": "CS Chilomo",
+      "id": "rn2XHRiz6l0"
+    },
+    {
+      "code": "200488",
+      "name": "Marara CS III",
+      "id": "hWdvFXF14Dn"
+    },
+    {
+      "code": "372313",
+      "name": "Cado",
+      "id": "YSmqvHjDawH"
+    },
+    {
+      "code": "50207 - 22609",
+      "name": "Nipepe",
+      "id": "LRSJ0CyoFV5"
+    },
+    {
+      "code": "200566 - yYG52aLO1GK",
+      "name": "CS Dacata",
+      "id": "pdtUKo1EQzR"
+    },
+    {
+      "code": "200548 - DVF2BNdSzV9",
+      "name": "CS Cruzamento de Macossa",
+      "id": "rsZpZwTAPq1"
+    },
+    {
+      "code": "200539 - z8UkGdr2xNs",
+      "name": "CS Mavende",
+      "id": "oi1t1JPUViW"
+    },
+    {
+      "code": "200549 - Z6ZZLw50mAM",
+      "name": "CS Nhassacara",
+      "id": "GsYcZ9h9BUK"
+    },
+    {
+      "code": "50111 - 22598",
+      "name": "Lichinga",
+      "id": "MiwQxsc9dqE"
+    },
+    {
+      "code": "200590 - I2tQnsS7wn6",
+      "name": "CS Manga Nhaconjo",
+      "id": "TulcwtPpnb8"
+    },
+    {
+      "code": "200938 - KjMGcLd3XXd",
+      "name": "HD Manica",
+      "id": "lT5Qs9ETV9s"
+    },
+    {
+      "code": "200511",
+      "name": "CS Munene",
+      "id": "uLbk589LSSW"
+    },
+    {
+      "name": "Centro Polivalente Dreams",
+      "id": "Oq4XTugyGjd"
+    },
+    {
+      "code": "404359",
+      "name": "Centro de Saúde Mufa Caconde",
+      "id": "N1ruoA5pm2D"
+    },
+    {
+      "name": "PS Mbemba",
+      "id": "aJ3hCBXIHyg"
+    },
+    {
+      "code": "200582",
+      "name": "Chiramba",
+      "id": "Dc8Cp6k7xnb"
+    },
+    {
+      "code": "201077",
+      "name": "CS Chimuara",
+      "id": "Gb5V3HLvWmD"
+    },
+    {
+      "code": "200472 - dRcaKumSx2h",
+      "name": "CS Caphirizange",
+      "id": "eeXvku5d78S"
+    },
+    {
+      "code": "200595",
+      "name": "Chinhuque CS",
+      "id": "GczCYUi3itn"
+    },
+    {
+      "code": "200158",
+      "name": "PS Mujawa",
+      "id": "YulAJh743tj"
+    },
+    {
+      "name": "Sofala",
+      "id": "wSUC3jecUPB"
+    },
+    {
+      "code": "200507",
+      "name": "Mundunguara",
+      "id": "rxTg6oXGfKk"
+    },
+    {
+      "name": "PS Nanhumba",
+      "id": "cYvtzl1cI9X"
+    },
+    {
+      "name": "PS Matondovela",
+      "id": "WRwQsIwUJ5K"
+    },
+    {
+      "code": "200584",
+      "name": "Mulima",
+      "id": "IkMnAXCUIL3"
+    },
+    {
+      "code": "200670",
+      "name": "Muanza Baixo",
+      "id": "TmYZUG5WF8M"
+    },
+    {
+      "code": "50242 - 22634",
+      "name": "Zumbo",
+      "id": "ZY83XZLWJcH"
+    },
+    {
+      "code": "200943 -nmdSUueCjti",
+      "name": "HR Nhamatanda Sede",
+      "id": "bOa7m01wjCc"
+    },
+    {
+      "code": "201326",
+      "name": "PS Muapula",
+      "id": "iXroKhs0yms"
+    },
+    {
+      "name": "CS Chitsama",
+      "id": "Toh39VZkUgl"
+    },
+    {
+      "name": "PS Namuanica",
+      "id": "oZBZHJGOtb3"
+    },
+    {
+      "name": "CS Sapura ",
+      "id": "pKByYCICNas"
+    },
+    {
+      "code": "200485",
+      "name": "Chivano",
+      "id": "qfUifEZ0WrX"
+    },
+    {
+      "name": "PS Nvite",
+      "id": "YGfwUsRMVRf"
+    },
+    {
+      "name": "Bandula",
+      "id": "wGrvfmrBGrW"
+    },
+    {
+      "code": "200473",
+      "name": "Charre",
+      "id": "Fhxt8mJ6UNO"
+    },
+    {
+      "code": "200448",
+      "name": "Fonte Boa",
+      "id": "zpY0Tr6FFWI"
+    },
+    {
+      "code": "200159",
+      "name": "PS Machomane",
+      "id": "u3vC7lOqGml"
+    },
+    {
+      "code": "200603",
+      "name": "Estaquinha",
+      "id": "oulEnXYswd8"
+    },
+    {
+      "code": "200538 - dZrjKdqCi1w",
+      "name": "CS Chipodji",
+      "id": "MdN1RqeBzCP"
+    },
+    {
+      "code": "200177 - i4KTQ0RGK3T",
+      "name": "CS Ngauma",
+      "id": "CoapQX1lgA6"
+    },
+    {
+      "code": "201003",
+      "name": "PS Caronga",
+      "id": "e81VuAvW11U"
+    },
+    {
+      "code": "50158 - 22604",
+      "name": "Mecanhelas",
+      "id": "BTvwTtniMm7"
+    },
+    {
+      "code": "201647 - EPTS Site",
+      "name": "HR Songo",
+      "id": "IMtx8G5tq4u"
+    },
+    {
+      "code": "381433",
+      "name": "Chueza",
+      "id": "L9pHJSfLc08"
+    },
+    {
+      "code": "200665",
+      "name": "Inharingue",
+      "id": "Jg6tGLp3uQu"
+    },
+    {
+      "code": "201321",
+      "name": "Phalamabue",
+      "id": "E02pu3GXVEz"
+    },
+    {
+      "code": "200449",
+      "name": "Mpenha",
+      "id": "dfPprmhtH1u"
+    },
+    {
+      "code": "50162 - 22605",
+      "name": "Mecula",
+      "id": "iwyiAUEYYrS"
+    },
+    {
+      "code": "360232",
+      "name": "Mufa",
+      "id": "A09Rjcthwhd"
+    },
+    {
+      "code": "425944",
+      "name": "CS Mezito",
+      "id": "UxfDmKPtKAK"
+    },
+    {
+      "code": "200188",
+      "name": "CS 7 de Setembro",
+      "id": "QHMj4gngEHx"
+    },
+    {
+      "code": "55555",
+      "name": "Luabo",
+      "id": "UOFOB8MCQNf"
+    },
+    {
+      "name": "PS Mechumua",
+      "id": "RRk8HZDTP7l"
+    },
+    {
+      "code": "201298",
+      "name": "CS Meponda",
+      "id": "Wd6a6KlzFXy"
+    },
+    {
+      "code": "200157 - MzafLLW5jpx",
+      "name": "CS Meripo",
+      "id": "uSOgQiIsgwu"
+    },
+    {
+      "code": "200193",
+      "name": "CS Etarara",
+      "id": "Stw52gtLDJI"
+    },
+    {
+      "code": "200573",
+      "name": "Vunduzi",
+      "id": "OnAwXZ4LUkP"
+    },
+    {
+      "code": "404364",
+      "name": "Centro de Saúde de Mphandzu",
+      "id": "u09tB0tD61Z"
+    },
+    {
+      "name": "PS OUA (Lichinga)",
+      "id": "Ay034Er7MwD"
+    },
+    {
+      "name": "PS Machemba",
+      "id": "GiTPGGsAWdo"
+    },
+    {
+      "code": "404363",
+      "name": "Centro de Saúde de Bawe",
+      "id": "R2zSTWIKXzQ"
+    },
+    {
+      "code": "200557 - ZifoCg4OvIj",
+      "name": "CS Save",
+      "id": "HZVnPphSXDJ"
+    },
+    {
+      "code": "201569",
+      "name": "Thequese",
+      "id": "wHrhB6qSOXr"
+    },
+    {
+      "code": "201661",
+      "name": "Mussianharo",
+      "id": "MmuOMbmM1IE"
+    },
+    {
+      "name": "CS Sambula",
+      "id": "LfRnwdj1sEJ"
+    },
+    {
+      "code": "200937 - awoAlwC06Go",
+      "name": "CS Gondola Sede",
+      "id": "pELuhX7Rgup"
+    },
+    {
+      "code": "201553",
+      "name": "Sinjal",
+      "id": "qof0urRleIS"
+    },
+    {
+      "code": "201148",
+      "name": "Inhamitanga",
+      "id": "mM4s5XDjokE"
+    },
+    {
+      "name": "CS M pacura",
+      "id": "ODhgmp82npV"
+    },
+    {
+      "code": "401517",
+      "name": "HD Morrumbala",
+      "id": "pvvgoxUDqJl"
+    },
+    {
+      "code": "200591 - webeuXrveDi",
+      "name": "CS Munhava",
+      "id": "bcmSNr2mpCs"
+    },
+    {
+      "name": "PS Melulucas (Lagos)",
+      "id": "PiYycwLBGrL"
+    },
+    {
+      "code": "201110 - X7deWPhTiIy",
+      "name": "CS Dzunga",
+      "id": "DPpYRj17uV1"
+    },
+    {
+      "code": "200581",
+      "name": "3 de Fevereiro",
+      "id": "M5A52wPFKqa"
+    },
+    {
+      "name": "PS Muhumbua",
+      "id": "ZRGyA8rDb8M"
+    },
+    {
+      "code": "200552 - VsFXXXagVmp",
+      "name": "CS Guro-Sede",
+      "id": "X8TLq4JNXju"
+    },
+    {
+      "name": "PS Centro Educacional",
+      "id": "gKuOUwYi4mJ"
+    },
+    {
+      "code": "201646",
+      "name": "Nhacolo",
+      "id": "SekITIuVaZ8"
+    },
+    {
+      "name": "PS Nhacatundo",
+      "id": "E7VwkfH8V6J"
+    },
+    {
+      "code": "200940 - QCY2lUMpt7f",
+      "name": "HR Buzi Sede",
+      "id": "a4N0oupiD9t"
+    },
+    {
+      "code": "200554",
+      "name": "Nhansana",
+      "id": "yqfWI557VTx"
+    },
+    {
+      "code": "200623",
+      "name": "Chueza",
+      "id": "bDT6UJjt2tD"
+    },
+    {
+      "code": "50118 - 22618",
+      "name": "Machanga",
+      "id": "IW3OyEMDEUG"
+    },
+    {
+      "name": "PS Colongo",
+      "id": "Rl4tctKm4xR"
+    },
+    {
+      "code": "200939 - ZrUjQFzR1gM",
+      "name": "HD Espungabera",
+      "id": "A4fQVrJD7Zd"
+    },
+    {
+      "code": "200565 - srTptJGYtcK",
+      "name": "CS Vandúzi",
+      "id": "KImmzT8DzJ7"
+    },
+    {
+      "code": "201046",
+      "name": "Namadende",
+      "id": "h7prsJ0FtaK"
+    },
+    {
+      "name": "PS Chimbazo",
+      "id": "TdySI1IAnZE"
+    },
+    {
+      "code": "200451 - n5SZuEC3O1j",
+      "name": "CS Ncondedzi",
+      "id": "eydYBmar8my"
+    },
+    {
+      "code": "338287",
+      "name": "Dunda",
+      "id": "n6jdngupu7O"
+    },
+    {
+      "code": "321328",
+      "name": "Amambos",
+      "id": "G9wrjEU3kdv"
+    },
+    {
+      "code": "200599 - euFWewBZ5Xr",
+      "name": "CS Nensa",
+      "id": "olAdg7i0qDZ"
+    },
+    {
+      "code": "44444",
+      "name": "Derre",
+      "id": "H7VZ6dE93br"
+    },
+    {
+      "code": "200156",
+      "name": "PS Malapa",
+      "id": "l1wJf5k7TPM"
+    },
+    {
+      "name": "HPC - LBM (Laboratorio de biologia molecular)",
+      "id": "zgKxKjLkbqM"
+    },
+    {
+      "name": "PS Entre-Rios",
+      "id": "WX1ZWSdNDSw"
+    },
+    {
+      "code": "200502 - xfxtwRZ7Ejp",
+      "name": "CS Muda Serração",
+      "id": "UzFYRpkVqN2"
+    },
+    {
+      "code": "50040 - 22625",
+      "name": "Changara",
+      "id": "icrt2i2CJ5Q"
+    },
+    {
+      "code": "50073 - 22562",
+      "name": "Gondola",
+      "id": "Zss1S4U8K48"
+    },
+    {
+      "code": "200579 - PPb3XMcCAf3",
+      "name": "CS Murraça",
+      "id": "zHiDaFKNWdi"
+    },
+    {
+      "code": "200620",
+      "name": "Mucodza",
+      "id": "gu88nGFKnwJ"
+    },
+    {
+      "name": "PS Lisombe",
+      "id": "rmqWDQrNrKl"
+    },
+    {
+      "code": "200152 - AEZgWxwdbd9",
+      "name": "CS Chiuaula",
+      "id": "jHlNl7FzWw1"
+    },
+    {
+      "code": "50079 - 22563",
+      "name": "Guro",
+      "id": "krdA7kId7s3"
+    },
+    {
+      "code": "200564 - IRD5QXalHtJ",
+      "name": "CS Pungue Sul",
+      "id": "vtKfiT3Z1Co"
+    },
+    {
+      "code": "77777",
+      "name": "EP Distrital de Cuamba",
+      "id": "cIgZxteWXIW"
+    },
+    {
+      "code": "200147 - qr4pPLTe6Ki",
+      "name": "CS Cateme",
+      "id": "HMVJTsa8OXT"
+    },
+    {
+      "code": "200491 - f0WCSs2fwvv",
+      "name": "CS Mpadue",
+      "id": "CjbDec4FkeU"
+    },
+    {
+      "code": "200600 - lKLoN95Lufh",
+      "name": "CS Nharuchonga",
+      "id": "SGBoKQCD9yI"
+    },
+    {
+      "code": "50053 - 22627",
+      "name": "Chiuta",
+      "id": "L8VRmLrKwr9"
+    },
+    {
+      "code": "200963 - EPTS Site",
+      "name": "HC Beira",
+      "id": "UuulAHWKfk9"
+    },
+    {
+      "name": "PS Wikihi",
+      "id": "Aimcqx3LJbf"
+    },
+    {
+      "code": "338291",
+      "name": "Sanguze Muana",
+      "id": "jC9OSjSPaXx"
+    },
+    {
+      "code": "200443",
+      "name": "CS Mopeia-Sede",
+      "id": "BCkRL2vr9sp"
+    },
+    {
+      "code": "201106",
+      "name": "CS Derre",
+      "id": "NZ4skHuSqiW"
+    },
+    {
+      "code": "200995",
+      "name": "Cambulatsissi",
+      "id": "AqtIhCjQUHU"
+    },
+    {
+      "code": "201064",
+      "name": "Chiadeia",
+      "id": "LT11u8zxdwL"
+    },
+    {
+      "code": "201267",
+      "name": "CS Matilde",
+      "id": "CzWB0n5ZWZ3"
+    },
+    {
+      "code": "200580 - tfEtbnUgkGv",
+      "name": "CS Nhambalo",
+      "id": "ARq3tEA0xTJ"
+    },
+    {
+      "code": "200530 - wgqFTVU7Iky",
+      "name": "CS Honde",
+      "id": "XOhxRL9w3Jt"
+    },
+    {
+      "code": "200637",
+      "name": "Chiloane",
+      "id": "RC72Mmh3RVZ"
+    },
+    {
+      "code": "200942 - TWJPFfCeHES",
+      "name": "HR Muxungue",
+      "id": "LWmmJvxx1Gu"
+    },
+    {
+      "code": "201189",
+      "name": "PS Licole",
+      "id": "MLNsrGGFS6h"
+    },
+    {
+      "name": "CS Ponta Gea - LBM (Laboratorio de biologia molecular)",
+      "id": "xpPVxWf8CUz"
+    },
+    {
+      "code": "200153",
+      "name": "PS Cobue",
+      "id": "QTIIZq9F44g"
+    },
+    {
+      "name": "PS Mecomera",
+      "id": "ChRfzXVyx9H"
+    },
+    {
+      "name": "PS Milepa",
+      "id": "yB3n3ubje0u"
+    },
+    {
+      "code": "201382",
+      "name": "Nachinanga",
+      "id": "SGP2X37gsAd"
+    },
+    {
+      "code": "200490 - MAtmMxsNpeZ",
+      "name": "CS Lifidzi",
+      "id": "gkGCB2QSrvm"
+    },
+    {
+      "code": "200575",
+      "name": "Chissinguana",
+      "id": "P6BBgWZvTeT"
+    },
+    {
+      "name": "PS Macorocua",
+      "id": "NZI8UtHGAAb"
+    },
+    {
+      "code": "200616 - QTFJClMfP8c",
+      "name": "CS Matadoro",
+      "id": "ZQyVTqYwqi6"
+    },
+    {
+      "code": "50055 - 32616",
+      "name": "Cidade da Beira",
+      "id": "hFV1HgtO3gH"
+    },
+    {
+      "code": "392264",
+      "name": "PS Chiulugo",
+      "id": "tVZxYNnDSsQ"
+    },
+    {
+      "code": "200533 - z8MwD6T43n2",
+      "name": "CS Mandie",
+      "id": "wdaQR3Yk6ji"
+    },
+    {
+      "code": "200650",
+      "name": "Mangunde",
+      "id": "SBIatly7w5C"
+    },
+    {
+      "code": "200494 - YIxt0WtezdT",
+      "name": "CS Nº 2 - Bairro Matundo",
+      "id": "BEIqK4935Si"
+    },
+    {
+      "code": "200178 - TM31sX4CThP",
+      "name": "CS Namacula",
+      "id": "v8IcierBRV0"
+    },
+    {
+      "code": "200660",
+      "name": "Macorococho",
+      "id": "kr0zYOed8go"
+    },
+    {
+      "code": "200625 - d9VvJxm3TX0",
+      "name": "CS Bura",
+      "id": "BDXebOcXCzA"
+    },
+    {
+      "code": "201119",
+      "name": "Goba",
+      "id": "xJBjJexeCQQ"
+    },
+    {
+      "code": "200447 - t0V5NCdjdPi",
+      "name": "CS Cachembe",
+      "id": "hkIFBir1IrX"
+    },
+    {
+      "code": "201249",
+      "name": "CS Marcação",
+      "id": "Eg7usD2eIRq"
+    },
+    {
+      "code": "200468",
+      "name": "Chidzilomondo",
+      "id": "zJf3o1MYrxd"
+    },
+    {
+      "code": "200525 - rlAmYWNUTnR",
+      "name": "CS Eduardo Mondlane",
+      "id": "nT0RSdagl3c"
+    },
+    {
+      "code": "200524 - VSHfWQyhzUu",
+      "name": "CS Nhampassa",
+      "id": "xpFEJzy6IXt"
+    },
+    {
+      "code": "200529 - NJKcpotvrAQ",
+      "name": "CS Mupengo",
+      "id": "U7iWzT5xo5X"
+    },
+    {
+      "code": "201025",
+      "name": "Chiro",
+      "id": "BhzYOceq8dY"
+    },
+    {
+      "code": "338281",
+      "name": "Munene",
+      "id": "M3qxVVm4bqu"
+    },
+    {
+      "code": "50144 - 22566",
+      "name": "Manica",
+      "id": "T0ohxFSD4Xz"
+    },
+    {
+      "code": "396064",
+      "name": "PS Lutuezi",
+      "id": "lRB1KHdXjhg"
+    },
+    {
+      "code": "200187",
+      "name": "PS Chiuanjota",
+      "id": "XDlmu2YMvgC"
+    },
+    {
+      "name": "PS Mecunica",
+      "id": "aZjZWxUkeBx"
+    },
+    {
+      "code": "200658",
+      "name": "Pungue",
+      "id": "u0mfO6hvLRe"
+    },
+    {
+      "name": "PS Candulo",
+      "id": "iZq8qPxCtmT"
+    },
+    {
+      "code": "201201",
+      "name": "PS Lugenda (Mecula)",
+      "id": "z2z7vMb9fhk"
+    },
+    {
+      "code": "201453",
+      "name": "PS Msawize",
+      "id": "rXicbCQFW3I"
+    },
+    {
+      "code": "201082",
+      "name": "Chipembere",
+      "id": "CSAfDQ3Aqg6"
+    },
+    {
+      "code": "360233",
+      "name": "Kanga",
+      "id": "bZYdCtAcpkw"
+    },
+    {
+      "code": "50021 - 22623",
+      "name": "Angonia",
+      "id": "bHEt6dJdq8A"
+    },
+    {
+      "code": "201015",
+      "name": "Benga",
+      "id": "Dol4E598zkL"
+    },
+    {
+      "code": "201456",
+      "name": "Ntengombalame",
+      "id": "Bz6kvFEr9sW"
+    },
+    {
+      "code": "321330 - I6v4GYaXpQC",
+      "name": "CS Igreja Baptista",
+      "id": "CHxnHTfZupS"
+    },
+    {
+      "code": "200457 - DW7NajJs9ry",
+      "name": "CS Nº 4 - Bairro Muthemba",
+      "id": "LoiUO8sLgRA"
+    },
+    {
+      "code": "50048",
+      "name": "Chinde",
+      "id": "gq6aHl7Z8g5"
+    },
+    {
+      "code": "200505",
+      "name": "Nhamassonge",
+      "id": "A7BsSlhFbAf"
+    },
+    {
+      "code": "200478",
+      "name": "Zumbo CSI",
+      "id": "L7dZkeRL62r"
+    },
+    {
+      "code": "200604 - JnsP1SLvvsw",
+      "name": "CS Chibabava -Sede",
+      "id": "mlOXv0OHQvf"
+    },
+    {
+      "code": "200073",
+      "name": "Chinete",
+      "id": "mby6UiYchvY"
+    },
+    {
+      "code": "425942",
+      "name": "CS Massenger",
+      "id": "mC1Ll7eKlQM"
+    },
+    {
+      "code": "200469 - Uih0KGtvZeo",
+      "name": "CS Magoe",
+      "id": "zo9yOvNADO0"
+    },
+    {
+      "name": "ECHO",
+      "id": "zQUKoh5WmJt"
+    },
+    {
+      "code": "200185",
+      "name": "PS Malica",
+      "id": "y5pj1jioH9U"
+    },
+    {
+      "code": "200981",
+      "name": "Bloco 9",
+      "id": "zva18uhpl5P"
+    },
+    {
+      "code": "404360",
+      "name": "Centro de Saúde de Ntsendeza",
+      "id": "eKRo8HUPJGm"
+    }
+  ]
+}

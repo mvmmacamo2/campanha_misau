@@ -30,7 +30,7 @@
                 "id": "RIB00000002"
             },
             "openingDate": "2025-10-05",
-            "code": "zVIAjMTsYT4",
+            "code": "",
             "level": 6
         },
         {
@@ -294,7 +294,7 @@
                 "id": "RIB00000002"
             },
             "openingDate": "2025-10-05",
-            "code": "kcKKbJDGFTQ",
+            "code": "",
             "level": 6
         },
         {
@@ -727,14 +727,14 @@
             "level": 5
         },
         {
-            "id": "W0A4ZV6jwU4",
+            "id": "RqoMfI0nyMg",
             "name": "CS Namiconha",
             "shortName": "CS Namiconha",
             "parent": {
                 "id": "RIB00000066"
             },
             "openingDate": "2025-10-05",
-            "code": "1032015",
+            "code": "1032110",
             "level": 6
         },
         {
@@ -742,7 +742,7 @@
             "name": "Acordo de Incomate",
             "shortName": "Acordo de Incomate",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -753,7 +753,7 @@
             "name": "Acordo de Roma",
             "shortName": "Acordo de Roma",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -764,7 +764,7 @@
             "name": "B.Moç. Novo",
             "shortName": "B.Moç. Novo",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -775,7 +775,7 @@
             "name": "B. Roieque",
             "shortName": "B. Roieque",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -786,7 +786,7 @@
             "name": "Mihecane",
             "shortName": "Mihecane",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -797,7 +797,7 @@
             "name": "Monapo",
             "shortName": "Monapo",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -808,7 +808,7 @@
             "name": "Nanhotho",
             "shortName": "Nanhotho",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -819,7 +819,7 @@
             "name": "Ayariuaro",
             "shortName": "Ayariuaro",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -830,7 +830,7 @@
             "name": "B. 2000",
             "shortName": "B. 2000",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -841,7 +841,7 @@
             "name": "Locone",
             "shortName": "Locone",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -852,7 +852,7 @@
             "name": "Triangulo",
             "shortName": "Triangulo",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -863,7 +863,7 @@
             "name": "Nacuculo",
             "shortName": "Nacuculo",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -874,7 +874,7 @@
             "name": "Sinite",
             "shortName": "Sinite",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -885,7 +885,7 @@
             "name": "Erevo 1",
             "shortName": "Erevo 1",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -896,7 +896,7 @@
             "name": "Erevo 2",
             "shortName": "Erevo 2",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -907,7 +907,7 @@
             "name": "Puita",
             "shortName": "Puita",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -918,7 +918,7 @@
             "name": "Meparara",
             "shortName": "Meparara",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -929,7 +929,7 @@
             "name": "Pecuaria",
             "shortName": "Pecuaria",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -940,7 +940,7 @@
             "name": "Mopiha",
             "shortName": "Mopiha",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -951,7 +951,7 @@
             "name": "4 de Outrubro",
             "shortName": "4 de Outrubro",
             "parent": {
-                "id": "W0A4ZV6jwU4"
+                "id": "RqoMfI0nyMg"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -1922,7 +1922,7 @@
                 "id": "RIB00000174"
             },
             "openingDate": "2025-10-05",
-            "code": "HekUOcMXA2s",
+            "code": "",
             "level": 6
         },
         {
@@ -2340,7 +2340,7 @@
                 "id": "RIB00000212"
             },
             "openingDate": "2025-10-05",
-            "code": "PZJadYc1os9",
+            "code": "",
             "level": 6
         },
         {
@@ -2593,7 +2593,7 @@
                 "id": "RIB00000235"
             },
             "openingDate": "2025-10-05",
-            "code": "PZJadYc1os9",
+            "code": "",
             "level": 6
         },
         {

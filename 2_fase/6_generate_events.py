@@ -51,7 +51,7 @@ def create_events_from_merged(path, destiny_name):
         event_list.append(new_event)
 
     save_json(event_list, f"events/{destiny_name}.json")
-    print(f"✅ {len(event_list)} eventos criados em events/{destiny_name}.json")
+    print(f"✅ {len(event_list)} eventos criados em events_metas/{destiny_name}.json")
     return event_list
 
 

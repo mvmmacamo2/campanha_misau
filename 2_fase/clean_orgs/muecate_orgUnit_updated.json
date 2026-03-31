@@ -30,7 +30,7 @@
                 "id": "MUE00000002"
             },
             "openingDate": "2025-10-05",
-            "code": "nNJv4MR9VLh",
+            "code": "",
             "level": 6
         },
         {
@@ -287,14 +287,14 @@
             "level": 7
         },
         {
-            "id": "MUE00000027",
-            "name": "C.S Minicane",
-            "shortName": "C.S Minicane",
+            "id": "i5emejJoV0f",
+            "name": "CS Minicane",
+            "shortName": "CS Minicane",
             "parent": {
                 "id": "MUE00000002"
             },
             "openingDate": "2025-10-05",
-            "code": "i5emejJoV0f",
+            "code": "1031516",
             "level": 6
         },
         {
@@ -302,7 +302,7 @@
             "name": "Minicane",
             "shortName": "Minicane",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -313,7 +313,7 @@
             "name": "Namachilo",
             "shortName": "Namachilo",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -324,7 +324,7 @@
             "name": "Tulua",
             "shortName": "Tulua",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -335,7 +335,7 @@
             "name": "Tequeleliuane",
             "shortName": "Tequeleliuane",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -346,7 +346,7 @@
             "name": "Canlima",
             "shortName": "Canlima",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -357,7 +357,7 @@
             "name": "Nahadje",
             "shortName": "Nahadje",
             "parent": {
-                "id": "MUE00000027"
+                "id": "i5emejJoV0f"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -382,7 +382,7 @@
                 "id": "MUE00000034"
             },
             "openingDate": "2025-10-05",
-            "code": "YZQlEyGxGIG",
+            "code": "",
             "level": 6
         },
         {
@@ -602,7 +602,7 @@
                 "id": "MUE00000054"
             },
             "openingDate": "2025-10-05",
-            "code": "F9YHQ3iSRTd",
+            "code": "",
             "level": 6
         },
         {
@@ -866,7 +866,7 @@
                 "id": "MUE00000078"
             },
             "openingDate": "2025-10-05",
-            "code": "a68GXh8WZrL",
+            "code": "",
             "level": 6
         },
         {
@@ -965,7 +965,7 @@
                 "id": "MUE00000087"
             },
             "openingDate": "2025-10-05",
-            "code": "mHb2St8Ee4U",
+            "code": "",
             "level": 6
         },
         {
@@ -1141,7 +1141,7 @@
                 "id": "MUE00000103"
             },
             "openingDate": "2025-10-05",
-            "code": "lc5z7MAC90c",
+            "code": "",
             "level": 6
         },
         {
@@ -1240,7 +1240,7 @@
                 "id": "MUE00000112"
             },
             "openingDate": "2025-10-05",
-            "code": "Aapbd7ddqn3",
+            "code": "",
             "level": 6
         },
         {
@@ -1361,7 +1361,7 @@
                 "id": "MUE00000112"
             },
             "openingDate": "2025-10-05",
-            "code": "fmTBc9rBnMI",
+            "code": "",
             "level": 6
         },
         {
@@ -1460,7 +1460,7 @@
                 "id": "MUE00000112"
             },
             "openingDate": "2025-10-05",
-            "code": "NFWD77XY99A",
+            "code": "",
             "level": 6
         },
         {
@@ -1504,7 +1504,7 @@
                 "id": "MUE00000112"
             },
             "openingDate": "2025-10-05",
-            "code": "lvqRM1cr9OM",
+            "code": "",
             "level": 6
         },
         {

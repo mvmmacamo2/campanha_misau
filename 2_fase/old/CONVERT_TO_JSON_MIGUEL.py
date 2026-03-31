@@ -31,8 +31,8 @@ if __name__ == '__main__':
     # data_nacala = read_csv_file('origin/clean/rapale_clean.csv')
     # save_json(data_nacala, 'data/rapale.json')
 
-    mapping = read_csv_file('../../origin/mapping.csv')
-    save_json(mapping, '../../data/mapping.json')
+    mapping = read_csv_file('../../old/old/mapping.csv')
+    save_json(mapping, '../../data/old/mapping.json')
 
 
     print("Adding Data")

@@ -668,7 +668,7 @@
                 "id": "ERA00000060"
             },
             "openingDate": "2025-10-05",
-            "code": "r2knPwVdIR7",
+            "code": "",
             "level": 6
         },
         {
@@ -954,7 +954,7 @@
                 "id": "ERA00000060"
             },
             "openingDate": "2025-10-05",
-            "code": "n78TImq1O2C",
+            "code": "",
             "level": 6
         },
         {
@@ -1350,7 +1350,7 @@
                 "id": "ERA00000122"
             },
             "openingDate": "2025-10-05",
-            "code": "L1HkhrbrBW6",
+            "code": "",
             "level": 6
         },
         {
@@ -1845,7 +1845,7 @@
                 "id": "ERA00000167"
             },
             "openingDate": "2025-10-05",
-            "code": "L1HkhrbrBW6",
+            "code": "",
             "level": 6
         },
         {
@@ -2054,7 +2054,7 @@
                 "id": "ERA00000167"
             },
             "openingDate": "2025-10-05",
-            "code": "eiP7hT6LQLF",
+            "code": "",
             "level": 6
         },
         {
@@ -2278,14 +2278,14 @@
             "level": 5
         },
         {
-            "id": "ERA00000208",
-            "name": "C.S. Samora Machel",
-            "shortName": "C.S. Samora Machel",
+            "id": "JrAHL3Yq9WT",
+            "name": "CS Samora Machel",
+            "shortName": "CS Samora Machel",
             "parent": {
                 "id": "ERA00000207"
             },
             "openingDate": "2025-10-05",
-            "code": "QozMCJCISBx",
+            "code": "1020404",
             "level": 6
         },
         {
@@ -2293,7 +2293,7 @@
             "name": "Namijamua",
             "shortName": "Namijamua",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2304,7 +2304,7 @@
             "name": "Comala",
             "shortName": "Comala",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2315,7 +2315,7 @@
             "name": "Maluma",
             "shortName": "Maluma",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2326,7 +2326,7 @@
             "name": "Mujoumera",
             "shortName": "Mujoumera",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2337,7 +2337,7 @@
             "name": "Namiphaca",
             "shortName": "Namiphaca",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2348,7 +2348,7 @@
             "name": "Nathithi",
             "shortName": "Nathithi",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2359,7 +2359,7 @@
             "name": "Namango",
             "shortName": "Namango",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2370,7 +2370,7 @@
             "name": "Napueia",
             "shortName": "Napueia",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2381,7 +2381,7 @@
             "name": "Mualala",
             "shortName": "Mualala",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2392,7 +2392,7 @@
             "name": "Pacala",
             "shortName": "Pacala",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2403,7 +2403,7 @@
             "name": "1º de Maio",
             "shortName": "1º de Maio",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2414,7 +2414,7 @@
             "name": "Muapaza",
             "shortName": "Muapaza",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2425,7 +2425,7 @@
             "name": "Mphovo",
             "shortName": "Mphovo",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2436,7 +2436,7 @@
             "name": "Muinama",
             "shortName": "Muinama",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2447,7 +2447,7 @@
             "name": "Napila",
             "shortName": "Napila",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2458,7 +2458,7 @@
             "name": "Mugama",
             "shortName": "Mugama",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2469,7 +2469,7 @@
             "name": "Mucarupia",
             "shortName": "Mucarupia",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2480,7 +2480,7 @@
             "name": "Namulima",
             "shortName": "Namulima",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2491,7 +2491,7 @@
             "name": "Napai",
             "shortName": "Napai",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2502,7 +2502,7 @@
             "name": "Sipria",
             "shortName": "Sipria",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2513,7 +2513,7 @@
             "name": "Lonkhoni",
             "shortName": "Lonkhoni",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2524,7 +2524,7 @@
             "name": "Nikhope",
             "shortName": "Nikhope",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2535,7 +2535,7 @@
             "name": "Zona Verde",
             "shortName": "Zona Verde",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2546,7 +2546,7 @@
             "name": "Samora Machel",
             "shortName": "Samora Machel",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2557,7 +2557,7 @@
             "name": "Niove",
             "shortName": "Niove",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2568,7 +2568,7 @@
             "name": "Mariphi",
             "shortName": "Mariphi",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2579,7 +2579,7 @@
             "name": "Naquittatta",
             "shortName": "Naquittatta",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2590,7 +2590,7 @@
             "name": "Nacokhola",
             "shortName": "Nacokhola",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2601,7 +2601,7 @@
             "name": "Nahala",
             "shortName": "Nahala",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2612,7 +2612,7 @@
             "name": "Cucuttuco",
             "shortName": "Cucuttuco",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2623,7 +2623,7 @@
             "name": "Namiluco",
             "shortName": "Namiluco",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2634,7 +2634,7 @@
             "name": "Napheo",
             "shortName": "Napheo",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2645,7 +2645,7 @@
             "name": "Mattoro",
             "shortName": "Mattoro",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2656,7 +2656,7 @@
             "name": "Muanona",
             "shortName": "Muanona",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2667,7 +2667,7 @@
             "name": "Namirotto",
             "shortName": "Namirotto",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2678,7 +2678,7 @@
             "name": "Nahavara",
             "shortName": "Nahavara",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2689,7 +2689,7 @@
             "name": "Niwaro",
             "shortName": "Niwaro",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2700,7 +2700,7 @@
             "name": "Pakala",
             "shortName": "Pakala",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2711,7 +2711,7 @@
             "name": "Magoma",
             "shortName": "Magoma",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2722,7 +2722,7 @@
             "name": "Phirira",
             "shortName": "Phirira",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2733,7 +2733,7 @@
             "name": "Nihequehi",
             "shortName": "Nihequehi",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2744,7 +2744,7 @@
             "name": "Mujavunha",
             "shortName": "Mujavunha",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2755,7 +2755,7 @@
             "name": "Mulovola",
             "shortName": "Mulovola",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2766,7 +2766,7 @@
             "name": "Namige",
             "shortName": "Namige",
             "parent": {
-                "id": "ERA00000208"
+                "id": "JrAHL3Yq9WT"
             },
             "openingDate": "2025-10-05",
             "code": "",
@@ -2802,7 +2802,7 @@
                 "id": "ERA00000254"
             },
             "openingDate": "2025-10-05",
-            "code": "q2nzC06nS99",
+            "code": "",
             "level": 6
         },
         {
@@ -3154,7 +3154,7 @@
                 "id": "ERA00000254"
             },
             "openingDate": "2025-10-05",
-            "code": "v54wxtNKat0",
+            "code": "",
             "level": 6
         },
         {
@@ -3374,7 +3374,7 @@
                 "id": "ERA00000306"
             },
             "openingDate": "2025-10-05",
-            "code": "m41ABWvv62p",
+            "code": "",
             "level": 6
         },
         {
@@ -3550,7 +3550,7 @@
                 "id": "ERA00000322"
             },
             "openingDate": "2025-10-05",
-            "code": "VWu9dfHWErg",
+            "code": "",
             "level": 6
         },
         {
