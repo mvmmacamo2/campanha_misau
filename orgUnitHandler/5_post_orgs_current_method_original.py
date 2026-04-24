@@ -2,19 +2,12 @@ import os
 import json
 import requests
 from helpers import read_json, save_json
+from orgUnitHandler.headers.generic_headers import api_headers
 
 
 def post_orgunits_from_folder(folder_path="generated_org_units_source", response_folder="response"):
-    # url = "https://ccu.misau.gov.mz/dev/api/metadata"
-    # url = "https://ccu.misau.gov.mz/treino/api/metadata"
     url = "https://ccu.misau.gov.mz/prod/api/metadata"
     os.makedirs(response_folder, exist_ok=True)
-
-    api_headers = {
-        'Authorization': 'Basic c2RndHM6c2Q0RXZlciE=',
-        'Accept': 'application/json',
-        'Content-Type': 'application/json'
-    }
 
     files = [f for f in os.listdir(folder_path) if f.endswith(".json")]
     if not files:
@@ -32,7 +25,7 @@ def post_orgunits_from_folder(folder_path="generated_org_units_source", response
             continue
 
         try:
-            res = requests.post(url, data=json.dumps(org_units), headers=api_headers, verify=False)
+            res = requests.post(url, data=json.dumps(org_units), headers=api_headers, verify=True)
             res_json = res.json()
         except Exception as e:
             print(f"❌ Erro ao enviar {file_name}: {e}")
@@ -79,5 +72,6 @@ def post_orgunits_from_folder(folder_path="generated_org_units_source", response
 
 
 if __name__ == "__main__":
-    post_orgunits_from_folder("generated_org_units_source", "response")
+    # post_orgunits_from_folder("generated_org_units_source", "response")
+    post_orgunits_from_folder("orgunits", "response_orgs")
 

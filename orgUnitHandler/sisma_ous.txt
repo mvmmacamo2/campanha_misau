@@ -34325,6 +34325,26 @@
       },
       "openingDate": "1970-01-01T00:00:00.000",
       "id": "oK4si75t3oe"
-    }
+    },
+    {
+  "code": "1070805",
+  "name": "CS Nhabirira",
+  "shortName": "CS Nhabirira",
+  "parent": {
+    "id": "B9NS6Ost0ca"
+  },
+  "openingDate": "2025-11-20T00:00:00.000",
+  "id": "hIchi3opXGl"
+},
+{
+  "code": "1071309",
+  "name": "CS Metuchira Ressentamento",
+  "shortName": "CS Metuchira Ressentamento",
+  "parent": {
+    "id": "MZgPjOAjapt"
+  },
+  "openingDate": "2020-01-01T00:00:00.000",
+  "id": "yuiiztg5AQn"
+}
   ]
 }

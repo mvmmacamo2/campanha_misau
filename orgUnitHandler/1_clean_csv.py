@@ -1,7 +1,7 @@
 import os
 import pandas as pd
 
-INPUT_DIR = "/home/miguel/PycharmProjects/medicina/orgUnitHandler/source/zambezia/origin/"
+INPUT_DIR = "/home/miguel/PycharmProjects/medicina/orgUnitHandler/source/sofala/origin/"
 OUTPUT_DIR = os.path.join(INPUT_DIR, "clean")
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)

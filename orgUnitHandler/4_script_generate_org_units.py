@@ -17,7 +17,7 @@ def create_ou_payload(row, id_key, name_key, parent_id):
         }
     }
 
-SOURCE_DIR = "source/zambezia/origin/clean"
+SOURCE_DIR = "source/sofala/origin/clean"
 
 # files = os.listdir("source/zambezia/origin/clean/")
 files = os.listdir(f"{SOURCE_DIR}")
@@ -104,7 +104,8 @@ for index, file in enumerate(files):
     result.extend(aldeias)
 
 
-    with open(f"generated_org_units_source/{file}.json", "w", encoding="utf8") as f:
+    # with open(f"generated_org_units_source/{file}.json", "w", encoding="utf8") as f:
+    with open(f"orgunits/{file}.json", "w", encoding="utf8") as f:
         f.write(json.dumps({'organisationUnits': result}))
 
 

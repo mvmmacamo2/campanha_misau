@@ -1,0 +1,1321 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "message": "Import was successful.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "SUCCESS",
+        "imported": 91,
+        "updated": 0,
+        "deleted": 0,
+        "ignored": 0,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00001",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00002",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00003",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00004",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00005",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00006",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00007",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00008",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00009",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00010",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00011",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00012",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00013",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00014",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00015",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00016",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00017",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00018",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00019",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00020",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00021",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00022",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00023",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00024",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00025",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00026",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00027",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00028",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00029",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00030",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00031",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00032",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00033",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00034",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00035",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00036",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00037",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00038",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00039",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00040",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00041",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00042",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00043",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00044",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00045",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00046",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00047",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00048",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00049",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00050",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00051",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00052",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00053",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00053"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00054",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00054"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00055",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00055"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00056",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00056"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00057",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00057"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00058",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00058"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00059",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00059"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00060",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00060"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00061",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00061"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00062",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00062"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00063",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00063"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00064",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00064"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00065",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00065"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00066",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00066"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00067",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00067"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00068",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00068"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00069",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00069"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00070",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00070"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00071",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00071"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00072",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00072"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00073",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00073"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00074",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00074"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00075",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00075"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00076",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00076"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00077",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00077"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00078",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00078"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00079",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00079"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00080",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00080"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00081",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00081"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00082",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00082"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00083",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00083"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00084",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00084"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00085",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00085"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00086",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00086"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00087",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00087"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00088",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00088"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00089",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00089"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00090",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00090"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 1,
+                    "updated": 0,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "cherin00091",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/cherin00091"
+            }
+        ],
+        "total": 91
+    }
+}

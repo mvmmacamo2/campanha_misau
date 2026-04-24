@@ -1,0 +1,2845 @@
+{
+  "organisationUnits": [
+    {
+      "id": "A9GttVXCC2L",
+      "name": "Nhamatanda Sede",
+      "shortName": "Nhamatanda Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "rVpIjA5IDiX"
+      }
+    },
+    {
+      "id": "Yt1foGspY7V",
+      "name": "Tica",
+      "shortName": "Tica",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "rVpIjA5IDiX"
+      }
+    },
+    {
+      "id": "ARhzZNmpo3D",
+      "name": "Chirassicua",
+      "shortName": "Chirassicua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "M2h8KROyrBz",
+      "name": "Siluvo",
+      "shortName": "Siluvo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "yZM7JteUDSA",
+      "name": "Tica Sede",
+      "shortName": "Tica Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Yt1foGspY7V"
+      }
+    },
+    {
+      "id": "MZgPjOAjapt",
+      "name": "Metuchira",
+      "shortName": "Metuchira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "kRMNHWvCf0M",
+      "name": "Nhamatanda Sede",
+      "shortName": "Nhamatanda Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "LGb7t8CU8kD",
+      "name": "Bebedo",
+      "shortName": "Bebedo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "VJPVjbNWnE6",
+      "name": "Nhampoca",
+      "shortName": "Nhampoca",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Yt1foGspY7V"
+      }
+    },
+    {
+      "id": "I6oxH9giwmi",
+      "name": "Matenga",
+      "shortName": "Matenga",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "rggUXsmikFJ",
+      "name": "Cheadeia",
+      "shortName": "Cheadeia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "fAdchYBpeiQ",
+      "name": "Lamego",
+      "shortName": "Lamego",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Yt1foGspY7V"
+      }
+    },
+    {
+      "id": "IqVdJ6rP1Rt",
+      "name": "Vila Sede",
+      "shortName": "Vila Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "id": "Ual9OGn54nC",
+      "name": "Macorococho",
+      "shortName": "Macorococho",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "A9GttVXCC2L"
+      }
+    },
+    {
+      "code": "1071321",
+      "name": "CS Chirassicua",
+      "shortName": "CS Chirassicua",
+      "parent": {
+        "id": "ARhzZNmpo3D"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.15683,
+          -19.40225
+        ]
+      },
+      "id": "Mc8RAHbrGbq"
+    },
+    {
+      "code": "1071314",
+      "name": "CS Mecuzi-Puaze",
+      "shortName": "CS Mecuzi",
+      "parent": {
+        "id": "M2h8KROyrBz"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.05804,
+          -19.34343
+        ]
+      },
+      "id": "qKVzljYYhIB"
+    },
+    {
+      "code": "1071318",
+      "name": "CS Tica",
+      "shortName": "CS Tica",
+      "parent": {
+        "id": "yZM7JteUDSA"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.43615,
+          -19.40456
+        ]
+      },
+      "id": "q0ZxACWV34U"
+    },
+    {
+      "code": "1071307",
+      "name": "CS Metuchira Lomaco",
+      "shortName": "CS Metuchira Lomaco",
+      "parent": {
+        "id": "MZgPjOAjapt"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.19609,
+          -19.16755
+        ]
+      },
+      "id": "QdlMeJOmGZd"
+    },
+    {
+      "code": "1071309",
+      "name": "CS Metuchira Ressentamento",
+      "shortName": "CS Metuchira Ressentamento",
+      "openingDate": "2020-01-01T00:00:00.000",
+      "parent": {
+        "id": "MZgPjOAjapt"
+      },
+      "id": "yuiiztg5AQn"
+    },
+    {
+      "code": "1071303",
+      "name": "PS Isapol",
+      "shortName": "Isapol",
+      "parent": {
+        "id": "MZgPjOAjapt"
+      },
+      "openingDate": "2020-01-01T00:00:00.000",
+      "id": "j0CphESg8Zo"
+    },
+    {
+      "code": "1071322",
+      "name": "CS Mapalanhanga",
+      "shortName": "CS Mapalanhanga",
+      "parent": {
+        "id": "kRMNHWvCf0M"
+      },
+      "openingDate": "2020-06-01T00:00:00.000",
+      "id": "z3jazqxQYc9"
+    },
+    {
+      "code": "1071305",
+      "name": "CS Mutondo",
+      "shortName": "CS Mutondo",
+      "parent": {
+        "id": "LGb7t8CU8kD"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.27347,
+          -19.06772
+        ]
+      },
+      "id": "PPQktySUnJj"
+    },
+    {
+      "code": "1071357",
+      "name": "CS Vinho",
+      "shortName": "CS Vinho",
+      "parent": {
+        "id": "LGb7t8CU8kD"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.34457,
+          -19.00358
+        ]
+      },
+      "id": "eW4fB2puFZ0"
+    },
+    {
+      "code": "1071311",
+      "name": "CS Nhampoca",
+      "shortName": "CS Nhampoca",
+      "parent": {
+        "id": "VJPVjbNWnE6"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.46313,
+          -19.23229
+        ]
+      },
+      "id": "UG7j7qONvI3"
+    },
+    {
+      "code": "1071312",
+      "name": "CS Nharchonga",
+      "shortName": "CS Nharchonga",
+      "parent": {
+        "id": "M2h8KROyrBz"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.96419,
+          -19.56313
+        ]
+      },
+      "id": "WC2073QYTdY"
+    },
+    {
+      "code": "1071313",
+      "name": "CS Siluvo",
+      "shortName": "CS Siluvo",
+      "parent": {
+        "id": "M2h8KROyrBz"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.02808,
+          -19.24104
+        ]
+      },
+      "id": "qoPsXd5S2f4"
+    },
+    {
+      "code": "1071316",
+      "name": "CS Jasse Manguena",
+      "shortName": "CS Jasse Manguena",
+      "parent": {
+        "id": "M2h8KROyrBz"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.9874,
+          -19.2892
+        ]
+      },
+      "id": "PaH6TuweRVP"
+    },
+    {
+      "code": "1071304",
+      "name": "CS Chiro",
+      "shortName": "CS Chiro",
+      "parent": {
+        "id": "I6oxH9giwmi"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.10201,
+          -19.04966
+        ]
+      },
+      "id": "YH3LSqv6w9Q"
+    },
+    {
+      "code": "1071319",
+      "name": "CS Chiadeia",
+      "shortName": "CS Chiadeia",
+      "parent": {
+        "id": "rggUXsmikFJ"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.30179,
+          -19.64036
+        ]
+      },
+      "id": "Jksv1IykLFP"
+    },
+    {
+      "code": "1071310",
+      "name": "PS Muda",
+      "shortName": "PS Muda",
+      "parent": {
+        "id": "yZM7JteUDSA"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.40712,
+          -19.38114
+        ]
+      },
+      "id": "Fj275WZuIB5"
+    },
+    {
+      "code": "1071302",
+      "name": " CS Ndeja",
+      "shortName": "CS Ndeja",
+      "parent": {
+        "id": "fAdchYBpeiQ"
+      },
+      "openingDate": "2019-07-01T00:00:00.000",
+      "id": "lj2iWByu4ly"
+    },
+    {
+      "code": "1071308",
+      "name": "CS Lamego",
+      "shortName": "CS Lamego",
+      "parent": {
+        "id": "fAdchYBpeiQ"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.31461,
+          -19.33465
+        ]
+      },
+      "id": "lbp9AAxIbfk"
+    },
+    {
+      "code": "1071301",
+      "name": "HR Nhamatanda",
+      "shortName": "HR Nhamatanda",
+      "parent": {
+        "id": "IqVdJ6rP1Rt"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.20363,
+          -19.27097
+        ]
+      },
+      "id": "vH7k60413Bv"
+    },
+    {
+      "code": "1071320",
+      "name": "CS Cura",
+      "shortName": "CS Cura",
+      "parent": {
+        "id": "IqVdJ6rP1Rt"
+      },
+      "openingDate": "2022-03-01T00:00:00.000",
+      "id": "oTRY8CpWg9t"
+    },
+    {
+      "code": "1071306",
+      "name": "PS Mbimbir",
+      "shortName": "PS Mbimbir",
+      "parent": {
+        "id": "Ual9OGn54nC"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.05441,
+          -19.53037
+        ]
+      },
+      "id": "saJVsbDDlej"
+    },
+    {
+      "code": "1071315",
+      "name": "CS Macarorocho",
+      "shortName": "CS Macarorocho",
+      "parent": {
+        "id": "Ual9OGn54nC"
+      },
+      "openingDate": "1970-01-01T00:00:00.000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.12415,
+          -19.24463
+        ]
+      },
+      "id": "F7AYLWPjx7z"
+    },
+    {
+      "id": "ceZCclG3261",
+      "name": "Biepie",
+      "shortName": "Biepie",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3262",
+      "name": "Mutua",
+      "shortName": "Mutua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3263",
+      "name": "Amical Cabral",
+      "shortName": "Amical Cabral",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3264",
+      "name": "Chissanda",
+      "shortName": "Chissanda",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3265",
+      "name": "Chirrassicua 2",
+      "shortName": "Chirrassicua 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3266",
+      "name": "Mutambarico2",
+      "shortName": "Mutambarico2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3267",
+      "name": "Maconde",
+      "shortName": "Maconde",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3268",
+      "name": "Armando Emilio Guebuza",
+      "shortName": "Armando Emilio Guebuza",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3269",
+      "name": "25 de Setembro",
+      "shortName": "25 de Setembro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3270",
+      "name": "Maponesse",
+      "shortName": "Maponesse",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3271",
+      "name": "Mauio",
+      "shortName": "Mauio",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3272",
+      "name": "Bombamite",
+      "shortName": "Bombamite",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3273",
+      "name": "Mutambarico1",
+      "shortName": "Mutambarico1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3274",
+      "name": "Mecuzi 2",
+      "shortName": "Mecuzi 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3275",
+      "name": "Mecuzi 1",
+      "shortName": "Mecuzi 1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3276",
+      "name": "ADPP",
+      "shortName": "ADPP",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3277",
+      "name": "Nhansenguere1",
+      "shortName": "Nhansenguere1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3278",
+      "name": "Nhansenguere2",
+      "shortName": "Nhansenguere2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Mc8RAHbrGbq"
+      }
+    },
+    {
+      "id": "ceZCclG3279",
+      "name": "Sequeira",
+      "shortName": "Sequeira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3280",
+      "name": "Barragem",
+      "shortName": "Barragem",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3281",
+      "name": "EPC Mafufo",
+      "shortName": "EPC Mafufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3282",
+      "name": "Chicomo",
+      "shortName": "Chicomo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3283",
+      "name": "Nhamalenja",
+      "shortName": "Nhamalenja",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3284",
+      "name": "Phuazi Mecuze",
+      "shortName": "Phuazi Mecuze",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3285",
+      "name": "25 de setembro",
+      "shortName": "25 de setembro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qKVzljYYhIB"
+      }
+    },
+    {
+      "id": "ceZCclG3286",
+      "name": "Samora Machel",
+      "shortName": "Samora Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3287",
+      "name": "Josina Machel",
+      "shortName": "Josina Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3288",
+      "name": "Chaia nhamaA",
+      "shortName": "Chaia nhamaA",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3289",
+      "name": "Chaia nhamaB",
+      "shortName": "Chaia nhamaB",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3290",
+      "name": "4 de Outubro",
+      "shortName": "4 de Outubro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3291",
+      "name": "Machongo",
+      "shortName": "Machongo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3292",
+      "name": "Macuio A",
+      "shortName": "Macuio A",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3293",
+      "name": "Macuio B Muda Mufo",
+      "shortName": "Macuio B Muda Mufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3294",
+      "name": "Mabawa Muda mufo",
+      "shortName": "Mabawa Muda mufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3295",
+      "name": "Massequessa Muda mufo",
+      "shortName": "Massequessa Muda mufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3296",
+      "name": "Massequessa",
+      "shortName": "Massequessa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3297",
+      "name": "Madangua",
+      "shortName": "Madangua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3298",
+      "name": "Magoe",
+      "shortName": "Magoe",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3299",
+      "name": "Mandagua Muda Mufo",
+      "shortName": "Mandagua Muda Mufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3300",
+      "name": "Magoe Muda Mufo",
+      "shortName": "Magoe Muda Mufo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3301",
+      "name": "Macaraure",
+      "shortName": "Macaraure",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3302",
+      "name": "ChaianhamaC",
+      "shortName": "ChaianhamaC",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3303",
+      "name": "Vila Nova",
+      "shortName": "Vila Nova",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3304",
+      "name": "Chicuacaha",
+      "shortName": "Chicuacaha",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3305",
+      "name": "25 de setembro",
+      "shortName": "25 de setembro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3306",
+      "name": "Changuco",
+      "shortName": "Changuco",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3307",
+      "name": "Chizizira",
+      "shortName": "Chizizira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3308",
+      "name": "Eduardo Mondlane( MOSCA DE SONO",
+      "shortName": "Eduardo Mondlane( MOSCA DE SONO",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3309",
+      "name": "Mavhongo Brada",
+      "shortName": "Mavhongo Brada",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "q0ZxACWV34U"
+      }
+    },
+    {
+      "id": "ceZCclG3310",
+      "name": "S. Machaque",
+      "shortName": "S. Machaque",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3311",
+      "name": "Kenete Kaunda",
+      "shortName": "Kenete Kaunda",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3312",
+      "name": "Marca\u00e7\u00e3o 3\u00ba",
+      "shortName": "Marca\u00e7\u00e3o 3\u00ba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3313",
+      "name": "Jone Issa 4\u00ba Bairro",
+      "shortName": "Jone Issa 4\u00ba Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3314",
+      "name": "Tsangua",
+      "shortName": "Tsangua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3315",
+      "name": "Retuso A",
+      "shortName": "Retuso A",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3316",
+      "name": "Retuso B",
+      "shortName": "Retuso B",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3317",
+      "name": "Avi\u00e1rio",
+      "shortName": "Avi\u00e1rio",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3318",
+      "name": "Dambachawia",
+      "shortName": "Dambachawia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3319",
+      "name": "Armando E. Guebuza",
+      "shortName": "Armando E. Guebuza",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3320",
+      "name": "Tavambir",
+      "shortName": "Tavambir",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3321",
+      "name": "Maguimba B",
+      "shortName": "Maguimba B",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3322",
+      "name": "Maguimba C",
+      "shortName": "Maguimba C",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3323",
+      "name": "Chimuto",
+      "shortName": "Chimuto",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "QdlMeJOmGZd"
+      }
+    },
+    {
+      "id": "ceZCclG3324",
+      "name": "Acordos de Lusaca",
+      "shortName": "Acordos de Lusaca",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3325",
+      "name": "Samora Machel",
+      "shortName": "Samora Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3326",
+      "name": "Talavaleta",
+      "shortName": "Talavaleta",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3327",
+      "name": "Madangua",
+      "shortName": "Madangua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3328",
+      "name": "Nhassalaze A",
+      "shortName": "Nhassalaze A",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3329",
+      "name": "Nhassalaze B",
+      "shortName": "Nhassalaze B",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3330",
+      "name": "Nhachirinde",
+      "shortName": "Nhachirinde",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3331",
+      "name": "Micorua",
+      "shortName": "Micorua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "yuiiztg5AQn"
+      }
+    },
+    {
+      "id": "ceZCclG3332",
+      "name": "7 Bairro",
+      "shortName": "7 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "j0CphESg8Zo"
+      }
+    },
+    {
+      "id": "ceZCclG3333",
+      "name": "8 Bairro",
+      "shortName": "8 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "j0CphESg8Zo"
+      }
+    },
+    {
+      "id": "ceZCclG3334",
+      "name": "9 Bairro",
+      "shortName": "9 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "j0CphESg8Zo"
+      }
+    },
+    {
+      "id": "ceZCclG3335",
+      "name": "10 Bairro",
+      "shortName": "10 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "j0CphESg8Zo"
+      }
+    },
+    {
+      "id": "ceZCclG3336",
+      "name": "11 Bairro Nhansuco",
+      "shortName": "11 Bairro Nhansuco",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "j0CphESg8Zo"
+      }
+    },
+    {
+      "id": "ceZCclG3337",
+      "name": "Metuchira Pita",
+      "shortName": "Metuchira Pita",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "z3jazqxQYc9"
+      }
+    },
+    {
+      "id": "ceZCclG3338",
+      "name": "Maguimba A",
+      "shortName": "Maguimba A",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "z3jazqxQYc9"
+      }
+    },
+    {
+      "id": "ceZCclG3339",
+      "name": "Chereze",
+      "shortName": "Chereze",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "z3jazqxQYc9"
+      }
+    },
+    {
+      "id": "ceZCclG3340",
+      "name": "Mapapanga",
+      "shortName": "Mapapanga",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "z3jazqxQYc9"
+      }
+    },
+    {
+      "id": "ceZCclG3341",
+      "name": "6 Bairro Mapalanhanga Sede",
+      "shortName": "6 Bairro Mapalanhanga Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "z3jazqxQYc9"
+      }
+    },
+    {
+      "id": "ceZCclG3342",
+      "name": "1 Bairro -Antoninho",
+      "shortName": "1 Bairro -Antoninho",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3343",
+      "name": "2 Bairro centa",
+      "shortName": "2 Bairro centa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3344",
+      "name": "3 B airro Nhamacaza",
+      "shortName": "3 B airro Nhamacaza",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3345",
+      "name": "8 Bairro Bebedo Sede",
+      "shortName": "8 Bairro Bebedo Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3346",
+      "name": "10 bairro Mutopiro",
+      "shortName": "10 bairro Mutopiro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3347",
+      "name": "11 Bairro Mangaubozi",
+      "shortName": "11 Bairro Mangaubozi",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3348",
+      "name": "12 Bairro Mulongoziwa",
+      "shortName": "12 Bairro Mulongoziwa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3349",
+      "name": "13  Bairro",
+      "shortName": "13  Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3350",
+      "name": "15 Bairro",
+      "shortName": "15 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3351",
+      "name": "16 Bairro",
+      "shortName": "16 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PPQktySUnJj"
+      }
+    },
+    {
+      "id": "ceZCclG3352",
+      "name": "Micheu",
+      "shortName": "Micheu",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3353",
+      "name": "Madangua",
+      "shortName": "Madangua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3354",
+      "name": "Malenve",
+      "shortName": "Malenve",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3355",
+      "name": "Tico Tico",
+      "shortName": "Tico Tico",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3356",
+      "name": "Vinho sede",
+      "shortName": "Vinho sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3357",
+      "name": "14 Bairro",
+      "shortName": "14 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3358",
+      "name": "18 Bairro",
+      "shortName": "18 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3359",
+      "name": "Nhartuzo",
+      "shortName": "Nhartuzo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3360",
+      "name": "Dutuma",
+      "shortName": "Dutuma",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3361",
+      "name": "Mussapassua",
+      "shortName": "Mussapassua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3362",
+      "name": "Catrapilha",
+      "shortName": "Catrapilha",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "eW4fB2puFZ0"
+      }
+    },
+    {
+      "id": "ceZCclG3363",
+      "name": "Nhanjera",
+      "shortName": "Nhanjera",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3364",
+      "name": "Mapanda",
+      "shortName": "Mapanda",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3365",
+      "name": "Nhatiquirique",
+      "shortName": "Nhatiquirique",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3366",
+      "name": "Mucharuenhe",
+      "shortName": "Mucharuenhe",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3367",
+      "name": "Momba",
+      "shortName": "Momba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3368",
+      "name": "Dutuma",
+      "shortName": "Dutuma",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3369",
+      "name": "Chiguedeia",
+      "shortName": "Chiguedeia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3370",
+      "name": "Nhansalaze",
+      "shortName": "Nhansalaze",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3371",
+      "name": "Mutamba",
+      "shortName": "Mutamba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3372",
+      "name": "Nhampoca sede",
+      "shortName": "Nhampoca sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3373",
+      "name": "Barragimo",
+      "shortName": "Barragimo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3374",
+      "name": "Madanngua",
+      "shortName": "Madanngua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3375",
+      "name": "Zimbingue",
+      "shortName": "Zimbingue",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3376",
+      "name": "Nhahuro",
+      "shortName": "Nhahuro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3377",
+      "name": "Nhantsine",
+      "shortName": "Nhantsine",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3378",
+      "name": "Mabungua",
+      "shortName": "Mabungua",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "UG7j7qONvI3"
+      }
+    },
+    {
+      "id": "ceZCclG3379",
+      "name": "Nharconza 1",
+      "shortName": "Nharconza 1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3380",
+      "name": "Nharconza 2",
+      "shortName": "Nharconza 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3381",
+      "name": "Rua domingos",
+      "shortName": "Rua domingos",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3382",
+      "name": "5 bairro",
+      "shortName": "5 bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3383",
+      "name": "4 bairro",
+      "shortName": "4 bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3384",
+      "name": "2 bairo",
+      "shortName": "2 bairo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3385",
+      "name": "3 Bairro",
+      "shortName": "3 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3386",
+      "name": "Muzingazi",
+      "shortName": "Muzingazi",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3387",
+      "name": "6 Bairro Nharichoga sede",
+      "shortName": "6 Bairro Nharichoga sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "WC2073QYTdY"
+      }
+    },
+    {
+      "id": "ceZCclG3388",
+      "name": "1 Bairro",
+      "shortName": "1 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3389",
+      "name": "2 Bairro",
+      "shortName": "2 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3390",
+      "name": "5 Bairro",
+      "shortName": "5 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3391",
+      "name": "Pedreira",
+      "shortName": "Pedreira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3392",
+      "name": "Mecuze Bia",
+      "shortName": "Mecuze Bia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3393",
+      "name": "Nhamassonja",
+      "shortName": "Nhamassonja",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3394",
+      "name": "Jasse",
+      "shortName": "Jasse",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3395",
+      "name": "Tsunguza",
+      "shortName": "Tsunguza",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3396",
+      "name": "Met. Ermoc",
+      "shortName": "Met. Ermoc",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3397",
+      "name": "Serraccao Portuguesa",
+      "shortName": "Serraccao Portuguesa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3398",
+      "name": "Rua domingos",
+      "shortName": "Rua domingos",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "qoPsXd5S2f4"
+      }
+    },
+    {
+      "id": "ceZCclG3399",
+      "name": "Mecuze Manguena",
+      "shortName": "Mecuze Manguena",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3400",
+      "name": "Nhamakamba",
+      "shortName": "Nhamakamba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3401",
+      "name": "Chicomo",
+      "shortName": "Chicomo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3402",
+      "name": "Nhamalenja",
+      "shortName": "Nhamalenja",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3403",
+      "name": "Chicomo 2",
+      "shortName": "Chicomo 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3404",
+      "name": "Nhamabawa",
+      "shortName": "Nhamabawa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "PaH6TuweRVP"
+      }
+    },
+    {
+      "id": "ceZCclG3405",
+      "name": "1 Bairro",
+      "shortName": "1 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3406",
+      "name": "2 Bairro",
+      "shortName": "2 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3407",
+      "name": "3 Bairro",
+      "shortName": "3 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3408",
+      "name": "4 Bairro",
+      "shortName": "4 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3409",
+      "name": "5 Bairro",
+      "shortName": "5 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3410",
+      "name": "6 Bairro",
+      "shortName": "6 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3411",
+      "name": "7 Bairro",
+      "shortName": "7 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3412",
+      "name": "8 Bairro",
+      "shortName": "8 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3413",
+      "name": "9 Bairro",
+      "shortName": "9 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3414",
+      "name": "10 Bairro",
+      "shortName": "10 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3415",
+      "name": "11 Bairro",
+      "shortName": "11 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3416",
+      "name": "12 Bairro",
+      "shortName": "12 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3417",
+      "name": "13 Bairro",
+      "shortName": "13 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3418",
+      "name": "14 Bairro",
+      "shortName": "14 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3419",
+      "name": "15 Bairro",
+      "shortName": "15 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3420",
+      "name": "16 Bairro",
+      "shortName": "16 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "YH3LSqv6w9Q"
+      }
+    },
+    {
+      "id": "ceZCclG3421",
+      "name": "Chapage",
+      "shortName": "Chapage",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3422",
+      "name": "Djochoe",
+      "shortName": "Djochoe",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3423",
+      "name": "Nhangula fo",
+      "shortName": "Nhangula fo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3424",
+      "name": "Bomba",
+      "shortName": "Bomba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3425",
+      "name": "Chiwato",
+      "shortName": "Chiwato",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3426",
+      "name": "Sovim",
+      "shortName": "Sovim",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3427",
+      "name": "Gambulene2",
+      "shortName": "Gambulene2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3428",
+      "name": "Chipue",
+      "shortName": "Chipue",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3429",
+      "name": "Nhaone",
+      "shortName": "Nhaone",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3430",
+      "name": "Gambulene 1",
+      "shortName": "Gambulene 1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3431",
+      "name": "Bismite",
+      "shortName": "Bismite",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3432",
+      "name": "Zizi",
+      "shortName": "Zizi",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3433",
+      "name": "Impolio",
+      "shortName": "Impolio",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3434",
+      "name": "Cheadeia Sede",
+      "shortName": "Cheadeia Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3435",
+      "name": "Njanje",
+      "shortName": "Njanje",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3436",
+      "name": "Nhaone 2",
+      "shortName": "Nhaone 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Jksv1IykLFP"
+      }
+    },
+    {
+      "id": "ceZCclG3437",
+      "name": "Mutamarega",
+      "shortName": "Mutamarega",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3438",
+      "name": "13 Bairro",
+      "shortName": "13 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3439",
+      "name": "Njove",
+      "shortName": "Njove",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3440",
+      "name": "15 Bairro",
+      "shortName": "15 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3441",
+      "name": "Nhafimbe Chaulane",
+      "shortName": "Nhafimbe Chaulane",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3442",
+      "name": "17 Bairro",
+      "shortName": "17 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3443",
+      "name": "Nhanguco",
+      "shortName": "Nhanguco",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3444",
+      "name": "Chingoja",
+      "shortName": "Chingoja",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3445",
+      "name": "Matombo",
+      "shortName": "Matombo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3446",
+      "name": "Tave",
+      "shortName": "Tave",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3447",
+      "name": "Recentamento NHAN",
+      "shortName": "Recentamento NHAN",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3448",
+      "name": "Paz",
+      "shortName": "Paz",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3449",
+      "name": "Nhansato",
+      "shortName": "Nhansato",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "Fj275WZuIB5"
+      }
+    },
+    {
+      "id": "ceZCclG3450",
+      "name": "6 Bairro Magueia",
+      "shortName": "6 Bairro Magueia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3451",
+      "name": "7 Bairro Jone Segredo Cheia",
+      "shortName": "7 Bairro Jone Segredo Cheia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3452",
+      "name": "8  Bairro Castanheira",
+      "shortName": "8  Bairro Castanheira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3453",
+      "name": "Reassentamento",
+      "shortName": "Reassentamento",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3454",
+      "name": "10 Bairro 25 de Setembro",
+      "shortName": "10 Bairro 25 de Setembro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3455",
+      "name": "11 Bairro",
+      "shortName": "11 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3456",
+      "name": "12 Bairro Ndeja",
+      "shortName": "12 Bairro Ndeja",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3457",
+      "name": "13 Bairro Belita",
+      "shortName": "13 Bairro Belita",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3458",
+      "name": "14 Bairro Josina Machel",
+      "shortName": "14 Bairro Josina Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3459",
+      "name": "15 Bairro Massalacuenda",
+      "shortName": "15 Bairro Massalacuenda",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3460",
+      "name": "16 Bairro Mazongoro",
+      "shortName": "16 Bairro Mazongoro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3461",
+      "name": "17 Bairro Nhazimpingue",
+      "shortName": "17 Bairro Nhazimpingue",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3462",
+      "name": "nguenia1",
+      "shortName": "nguenia1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3463",
+      "name": "Mangomo2",
+      "shortName": "Mangomo2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lj2iWByu4ly"
+      }
+    },
+    {
+      "id": "ceZCclG3464",
+      "name": "1 Bairro Josina Machel",
+      "shortName": "1 Bairro Josina Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3465",
+      "name": "2 Bairro E. Mondlane",
+      "shortName": "2 Bairro E. Mondlane",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3466",
+      "name": "3  Bairro Pecuaria",
+      "shortName": "3  Bairro Pecuaria",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3467",
+      "name": "4 Bairro Maceia",
+      "shortName": "4 Bairro Maceia",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3468",
+      "name": "5 Bairro Chicuacha",
+      "shortName": "5 Bairro Chicuacha",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3469",
+      "name": "34 Bairro F.J Nhusi",
+      "shortName": "34 Bairro F.J Nhusi",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3470",
+      "name": "Mangomo1",
+      "shortName": "Mangomo1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3471",
+      "name": "22 Haruma",
+      "shortName": "22 Haruma",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3472",
+      "name": "23 Massequeca",
+      "shortName": "23 Massequeca",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3473",
+      "name": "24 Nha birira",
+      "shortName": "24 Nha birira",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3474",
+      "name": "25 Nhamindimo",
+      "shortName": "25 Nhamindimo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3475",
+      "name": "26 Bairro Samora Machel",
+      "shortName": "26 Bairro Samora Machel",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3476",
+      "name": "27 Bairro 7 Abril",
+      "shortName": "27 Bairro 7 Abril",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3477",
+      "name": "Macumba",
+      "shortName": "Macumba",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3478",
+      "name": "Macumba China",
+      "shortName": "Macumba China",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3479",
+      "name": "Macumba Chinawa",
+      "shortName": "Macumba Chinawa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3480",
+      "name": "Nhampiripiri",
+      "shortName": "Nhampiripiri",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3481",
+      "name": "Matombo",
+      "shortName": "Matombo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3482",
+      "name": "Nhandulo",
+      "shortName": "Nhandulo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "lbp9AAxIbfk"
+      }
+    },
+    {
+      "id": "ceZCclG3483",
+      "name": "1 Bairro",
+      "shortName": "1 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3484",
+      "name": "2 Bairro",
+      "shortName": "2 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3485",
+      "name": "3  Bairro",
+      "shortName": "3  Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3486",
+      "name": "4 Bairro",
+      "shortName": "4 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3487",
+      "name": "5 Bairro",
+      "shortName": "5 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3488",
+      "name": "9 Bairro",
+      "shortName": "9 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3489",
+      "name": "10 Bairro",
+      "shortName": "10 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3490",
+      "name": "11Bairro",
+      "shortName": "11Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3491",
+      "name": "12 Bairro",
+      "shortName": "12 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3492",
+      "name": "14  Bairro",
+      "shortName": "14  Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3493",
+      "name": "15 Bairro",
+      "shortName": "15 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3494",
+      "name": "16 Bairro",
+      "shortName": "16 Bairro",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3495",
+      "name": "Maloa",
+      "shortName": "Maloa",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3496",
+      "name": "Kobola",
+      "shortName": "Kobola",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "vH7k60413Bv"
+      }
+    },
+    {
+      "id": "ceZCclG3497",
+      "name": "7 Bairro Kura",
+      "shortName": "7 Bairro Kura",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "oTRY8CpWg9t"
+      }
+    },
+    {
+      "id": "ceZCclG3498",
+      "name": "13 Bairro Recentamento",
+      "shortName": "13 Bairro Recentamento",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "oTRY8CpWg9t"
+      }
+    },
+    {
+      "id": "ceZCclG3499",
+      "name": "Kamassaca",
+      "shortName": "Kamassaca",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "oTRY8CpWg9t"
+      }
+    },
+    {
+      "id": "ceZCclG3500",
+      "name": "8 Bairro Johane",
+      "shortName": "8 Bairro Johane",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "oTRY8CpWg9t"
+      }
+    },
+    {
+      "id": "ceZCclG3501",
+      "name": "Nsave",
+      "shortName": "Nsave",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "oTRY8CpWg9t"
+      }
+    },
+    {
+      "id": "ceZCclG3502",
+      "name": "Mbimbir 1",
+      "shortName": "Mbimbir 1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3503",
+      "name": "Mbimbir 2",
+      "shortName": "Mbimbir 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3504",
+      "name": "Mutarara",
+      "shortName": "Mutarara",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3505",
+      "name": "Mataute",
+      "shortName": "Mataute",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3506",
+      "name": "Mandinde",
+      "shortName": "Mandinde",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3507",
+      "name": "Muchamba 1",
+      "shortName": "Muchamba 1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3508",
+      "name": "Muchamba 2",
+      "shortName": "Muchamba 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3509",
+      "name": "Mussicave Viega",
+      "shortName": "Mussicave Viega",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3510",
+      "name": "Massonjoa 3",
+      "shortName": "Massonjoa 3",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3511",
+      "name": "Manga",
+      "shortName": "Manga",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "saJVsbDDlej"
+      }
+    },
+    {
+      "id": "ceZCclG3512",
+      "name": "Massonjoa1",
+      "shortName": "Massonjoa1",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3513",
+      "name": "Massanga Matope",
+      "shortName": "Massanga Matope",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3514",
+      "name": "Mussanga",
+      "shortName": "Mussanga",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3515",
+      "name": "Massonjoa 2",
+      "shortName": "Massonjoa 2",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3516",
+      "name": "Mandigo",
+      "shortName": "Mandigo",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3517",
+      "name": "Nguenhi",
+      "shortName": "Nguenhi",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3518",
+      "name": "Nhamacuio Sede",
+      "shortName": "Nhamacuio Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3519",
+      "name": "Mugogui",
+      "shortName": "Mugogui",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3520",
+      "name": "Marongamisse",
+      "shortName": "Marongamisse",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3521",
+      "name": "Ndirindir",
+      "shortName": "Ndirindir",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3522",
+      "name": "Macorococho Sede",
+      "shortName": "Macorococho Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3523",
+      "name": "Bairro 7 Abril",
+      "shortName": "Bairro 7 Abril",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    },
+    {
+      "id": "ceZCclG3524",
+      "name": "Mussicavo Sede",
+      "shortName": "Mussicavo Sede",
+      "openingDate": "1970-01-01",
+      "parent": {
+        "id": "F7AYLWPjx7z"
+      }
+    }
+  ]
+}

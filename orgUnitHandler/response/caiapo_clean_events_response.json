@@ -1,0 +1,2617 @@
+{
+    "httpStatus": "Conflict",
+    "httpStatusCode": 409,
+    "status": "ERROR",
+    "message": "An error occurred, please check import summary.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "ERROR",
+        "imported": 0,
+        "updated": 181,
+        "deleted": 0,
+        "ignored": 2,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "ERROR",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 0,
+                    "ignored": 1,
+                    "deleted": 0
+                },
+                "conflicts": [
+                    {
+                        "object": "Rz7oN2rR69P",
+                        "value": "value_not_numeric"
+                    }
+                ],
+                "rejectedIndexes": [],
+                "reference": "caiapo00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "ERROR",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 0,
+                    "ignored": 1,
+                    "deleted": 0
+                },
+                "conflicts": [
+                    {
+                        "object": "Rz7oN2rR69P",
+                        "value": "value_not_numeric"
+                    }
+                ],
+                "rejectedIndexes": [],
+                "reference": "caiapo00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00001",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00002",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00003",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00004",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00005",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00006",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00007",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00008",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00009",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00010",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00011",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00012",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00013",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00014",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00015",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00016",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00017",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00018",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00019",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00020",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00021",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00022",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00023",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00024",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00025",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00026",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00027",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00028",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00029",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00030",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00031",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00032",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00033",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00034",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00035",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00036",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00038",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00039",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00040",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00041",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00042",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00043",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00044",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00045",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00046",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00048",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00049",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00050",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00051",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00052",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00053",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00053"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00054",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00054"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00055",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00055"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00056",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00056"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00057",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00057"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00058",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00058"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00059",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00059"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00060",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00060"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00061",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00061"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00062",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00062"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00063",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00063"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00064",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00064"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00065",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00065"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00066",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00066"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00067",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00067"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00068",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00068"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00069",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00069"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00070",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00070"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00071",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00071"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00072",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00072"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00073",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00073"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00074",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00074"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00075",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00075"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00076",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00076"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00077",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00077"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00078",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00078"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00079",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00079"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00080",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00080"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00081",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00081"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00082",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00082"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00083",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00083"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00084",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00084"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00085",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00085"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00086",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00086"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00087",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00087"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00088",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00088"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00089",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00089"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00090",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00090"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00091",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00091"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00092",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00092"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00093",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00093"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00094",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00094"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00095",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00095"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00096",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00096"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00097",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00097"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00098",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00098"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00099",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00099"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00100",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00100"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00101",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00101"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00102",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00102"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00103",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00103"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00104",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00104"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00105",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00105"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00106",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00106"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00107",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00107"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00108",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00108"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00109",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00109"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00110",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00110"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00111",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00111"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00112",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00112"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00113",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00113"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00114",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00114"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00115",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00115"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00116",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00116"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00117",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00117"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00118",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00118"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00119",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00119"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00120",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00120"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00121",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00121"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00122",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00122"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00123",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00123"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00124",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00124"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00125",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00125"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00126",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00126"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00127",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00127"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00128",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00128"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00129",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00129"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00130",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00130"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00131",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00131"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00132",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00132"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00133",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00133"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00134",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00134"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00135",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00135"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00136",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00136"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00137",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00137"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00138",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00138"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00139",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00139"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00140",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00140"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00141",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00141"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00142",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00142"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00143",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00143"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00144",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00144"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00145",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00145"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00146",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00146"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00147",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00147"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00148",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00148"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00149",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00149"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00150",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00150"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00151",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00151"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00152",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00152"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00153",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00153"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00154",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00154"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00155",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00155"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00156",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00156"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00157",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00157"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00158",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00158"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00159",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00159"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00160",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00160"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00161",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00161"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00162",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00162"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00163",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00163"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00164",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00164"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00165",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00165"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00166",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00166"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00167",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00167"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00168",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00168"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00169",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00169"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00170",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00170"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00171",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00171"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00172",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00172"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00173",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00173"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00174",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00174"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00175",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00175"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00176",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00176"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00177",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00177"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00178",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00178"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00179",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00179"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00180",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00180"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00181",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00181"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00182",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00182"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "caiapo00183",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/caiapo00183"
+            }
+        ],
+        "total": 183
+    }
+}

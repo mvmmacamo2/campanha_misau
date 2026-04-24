@@ -1,0 +1,1965 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "message": "Import was successful.",
+    "response": {
+        "responseType": "ImportSummaries",
+        "status": "SUCCESS",
+        "imported": 0,
+        "updated": 137,
+        "deleted": 0,
+        "ignored": 0,
+        "importOptions": {
+            "idSchemes": {},
+            "dryRun": false,
+            "async": false,
+            "importStrategy": "CREATE_AND_UPDATE",
+            "mergeMode": "REPLACE",
+            "reportMode": "FULL",
+            "skipExistingCheck": false,
+            "sharing": false,
+            "skipNotifications": false,
+            "skipAudit": false,
+            "datasetAllowsPeriods": false,
+            "strictPeriods": false,
+            "strictDataElements": false,
+            "strictCategoryOptionCombos": false,
+            "strictAttributeOptionCombos": false,
+            "strictOrganisationUnits": false,
+            "strictDataSetApproval": false,
+            "strictDataSetLocking": false,
+            "strictDataSetInputPeriods": false,
+            "requireCategoryOptionCombo": false,
+            "requireAttributeOptionCombo": false,
+            "skipPatternValidation": false,
+            "ignoreEmptyCollection": false,
+            "force": false,
+            "firstRowIsHeader": true,
+            "skipLastUpdated": false,
+            "mergeDataValues": false,
+            "skipCache": false
+        },
+        "importSummaries": [
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00001",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00001"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00002",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00002"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00003",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00003"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00004",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00004"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00005",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00005"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00006",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00006"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00007",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00007"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00008",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00008"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00009",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00009"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00010",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00010"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00011",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00011"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00012",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00012"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00013",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00013"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00014",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00014"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00015",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00015"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00016",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00016"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00017",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00017"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00018",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00018"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00019",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00019"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00020",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00020"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00021",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00021"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00022",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00022"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00023",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00023"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00024",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00024"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00025",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00025"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00026",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00026"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00027",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00027"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00028",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00028"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00029",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00029"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00030",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00030"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00031",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00031"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00032",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00032"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00033",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00033"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00034",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00034"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00035",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00035"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00036",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00036"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00037",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00037"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00038",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00038"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00039",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00039"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00040",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00040"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00041",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00041"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00042",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00042"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00043",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00043"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00044",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00044"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00045",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00045"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00046",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00046"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00047",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00047"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00048",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00048"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00049",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00049"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00050",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00050"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00051",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00051"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00052",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00052"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00053",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00053"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00054",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00054"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00055",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00055"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00056",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00056"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00057",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00057"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00058",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00058"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00059",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00059"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00060",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00060"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00061",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00061"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00062",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00062"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00063",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00063"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00064",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00064"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00065",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00065"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00066",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00066"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00067",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00067"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00068",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00068"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00069",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00069"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00070",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00070"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00071",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00071"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00072",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00072"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00073",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00073"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00074",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00074"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00075",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00075"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00076",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00076"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00077",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00077"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00078",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00078"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00079",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00079"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00080",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00080"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00081",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00081"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00082",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00082"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00083",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00083"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00084",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00084"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00085",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00085"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00086",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00086"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00087",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00087"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00088",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00088"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00089",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00089"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00090",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00090"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00091",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00091"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00092",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00092"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00093",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00093"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00094",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00094"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00095",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00095"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00096",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00096"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00097",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00097"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00098",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00098"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00099",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00099"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00100",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00100"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00101",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00101"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00102",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00102"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00103",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00103"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00104",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00104"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00105",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00105"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00106",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00106"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00107",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00107"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00108",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00108"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00109",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00109"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00110",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00110"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00111",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00111"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00112",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00112"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00113",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00113"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00114",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00114"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00115",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00115"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00116",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00116"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00117",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00117"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00118",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00118"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00119",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00119"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00120",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00120"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00121",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00121"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00122",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00122"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00123",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00123"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00124",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00124"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00125",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00125"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00126",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00126"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00127",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00127"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00128",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00128"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00129",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00129"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00130",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00130"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00131",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00131"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00132",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00132"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00133",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00133"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00134",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00134"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00135",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00135"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00136",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00136"
+            },
+            {
+                "responseType": "ImportSummary",
+                "status": "SUCCESS",
+                "importCount": {
+                    "imported": 0,
+                    "updated": 1,
+                    "ignored": 0,
+                    "deleted": 0
+                },
+                "conflicts": [],
+                "rejectedIndexes": [],
+                "reference": "dondod00137",
+                "href": "https://ccu.misau.gov.mz/prod/api/events/dondod00137"
+            }
+        ],
+        "total": 137
+    }
+}

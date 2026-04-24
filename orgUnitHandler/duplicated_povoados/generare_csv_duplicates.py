@@ -12,9 +12,7 @@ NATIONAL_CSV = CSV_DIR / "duplicates_nacional.csv"
 
 # Mapeamento opcional de nomes de distritos
 DISTRICT_NAME_MAP_OLD = {
-    "WTTiCec41WV": "Maganja da Costa",
-    "tio92Vh9nTX": "Angoche",
-    "Oo8zGki9sf8": "Outro Distrito"
+    "hIchi3opXGl": "Gorongosa",
 }
 # DISTRICT_NAME_MAP = {
 #     "WTTiCec41WV": "Maganja da Costa",
@@ -31,7 +29,7 @@ DISTRICT_NAME_MAP_OLD = {
 # }
 
 DISTRICT_NAME_MAP = {
-    "pCHHjrIRkNH": "Memba",
+    "hIchi3opXGl": "Gorongosa",
 }
 
 FIELDS = [

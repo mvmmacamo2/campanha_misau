@@ -1,0 +1,29 @@
+{
+    "httpStatus": "OK",
+    "httpStatusCode": 200,
+    "status": "OK",
+    "response": {
+        "responseType": "ImportReport",
+        "status": "OK",
+        "stats": {
+            "created": 188,
+            "updated": 15,
+            "deleted": 0,
+            "ignored": 0,
+            "total": 203
+        },
+        "typeReports": [
+            {
+                "klass": "org.hisp.dhis.organisationunit.OrganisationUnit",
+                "stats": {
+                    "created": 188,
+                    "updated": 15,
+                    "deleted": 0,
+                    "ignored": 0,
+                    "total": 203
+                },
+                "objectReports": []
+            }
+        ]
+    }
+}

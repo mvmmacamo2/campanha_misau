@@ -3,17 +3,11 @@ import requests
 import json
 from pathlib import Path
 from helpers import read_json, save_json
+from orgUnitHandler.headers import generic_headers
 
 
 def post_events(origin_file: Path, destination_response_name: str):
-    # url = f'https://ccu.misau.gov.mz/treino/api/events'
     url = f'https://ccu.misau.gov.mz/prod/api/events'
-
-    api_headers = {
-        'Authorization': 'Basic ' + 'c2RndHM6c2Q0RXZlciE=',
-        'Accept': 'application/json',
-        'Content-Type': 'application/json'
-    }
 
     new_events_final_result = read_json(origin_file)
 
@@ -21,7 +15,7 @@ def post_events(origin_file: Path, destination_response_name: str):
         res = requests.post(
             url,
             data=json.dumps({'events': new_events_final_result}),
-            headers=api_headers,
+            headers=generic_headers.api_headers,
             verify=True,
             timeout=60
         )

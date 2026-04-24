@@ -3,7 +3,7 @@ import pandas as pd
 import re
 from helpers import save_json
 
-ORIGIN_DIR = "source/zambezia/origin/clean/"
+ORIGIN_DIR = "source/sofala/origin/clean/"
 OUTPUT_DIR = "metas"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
